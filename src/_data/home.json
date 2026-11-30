@@ -252,7 +252,14 @@
   "instagram": {
     "eyebrow": "Follow along",
     "text": "Behind-the-scenes setups, planning tips and the little details, on Instagram and TikTok.",
-    "posts": []
+    "posts": [
+      { "image": "/images/insta-1.jpg", "link": "https://www.instagram.com/allurecoevents/reel/DZYIzQnRrMB/", "caption": "Proposal setup with a rose heart arch, candles and red balloons" },
+      { "image": "/images/insta-2.jpg", "link": "https://www.instagram.com/allurecoevents/reel/DZYHJyDxFDN/", "caption": "Rooftop proposal dome with fairy lights and a candlelit path" },
+      { "image": "/images/insta-3.webp", "link": "https://www.instagram.com/allurecoevents/p/DZkq05vqz_h/", "caption": "We are Allure & Co Events: weddings, proposals and baby showers" },
+      { "image": "/images/insta-4.jpg", "link": "https://www.instagram.com/allurecoevents/reel/DZP8WTXqFod/", "caption": "Our services: proposals, baby showers, weddings and more" },
+      { "image": "/images/insta-5.webp", "link": "https://www.instagram.com/allurecoevents/p/DZXeWhuigrC/", "caption": "Our packages: Final Touch, Signature and Luxe" },
+      { "image": "/images/insta-6.webp", "link": "https://www.instagram.com/allurecoevents/p/DaLXbWECnA1/", "caption": "5 things your wedding planner does that you don't see" }
+    ]
   },
   "checklist": {
     "eyebrow": "Free download",
