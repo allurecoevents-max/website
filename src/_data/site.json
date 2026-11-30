@@ -3,6 +3,9 @@
   "tagline": "From the proposal to the wedding day, one planner for every moment. Based in London, planning across the UK.",
   "availability": "Now taking enquiries for 2026 and 2027",
   "email": "allurecoevents@gmail.com",
+  "phone": "07847 531995",
+  "phoneInternational": "+447847531995",
+  "whatsappNumber": "447337140958",
   "whatsappMessage": "Hi Allure & Co! I'd love to chat about an event I'm planning.",
   "calendlyUrl": "https://calendly.com/allurecoevents/30min",
   "instagramUrl": "https://www.instagram.com/allurecoevents",
@@ -12,6 +15,7 @@
   "hitchedUrl": "https://www.hitched.co.uk/empresa.php?id_empresa=419779",
   "analyticsToken": "7cc5c056bd0246ff9a378ae7e216da2a",
   "formspreeId": "mnjkjvog",
+  "guidePdf": "/downloads/allure-services-guide.pdf",
   "checklistPdf": "/downloads/wedding-checklist.pdf",
   "url": "https://allurecoevents.netlify.app"
 }

@@ -53,6 +53,7 @@
     "image": site.url + "/images/img-010.jpg",
     "logo": site.url + "/images/img-001.jpg",
     "email": site.email,
+    "telephone": site.phoneInternational or "",
     "description": site.tagline,
     "address": { "@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB" },
     "areaServed": ["London", "Surrey", "Kent", "Essex", "United Kingdom"],
@@ -157,6 +158,8 @@
           <p class="footer-heading">Get in touch</p>
           <ul>
             <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+            {%- if site.phone %}<li><a href="tel:{{ site.phoneInternational }}">Call {{ site.phone }}</a></li>{% endif %}
+            {%- if site.whatsappNumber %}<li><a href="https://wa.me/{{ site.whatsappNumber }}" target="_blank" rel="noopener">WhatsApp us</a></li>{% endif %}
             <li><a href="{{ site.instagramUrl }}" target="_blank" rel="noopener">Instagram</a></li>
             <li><a href="{{ site.tiktokUrl }}" target="_blank" rel="noopener">TikTok</a></li>
             {%- if site.hitchedUrl %}<li><a href="{{ site.hitchedUrl }}" target="_blank" rel="noopener">Hitched</a></li>{% endif %}

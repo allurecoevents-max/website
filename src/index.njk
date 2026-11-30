@@ -259,6 +259,12 @@ permalink: /index.html
       <p class="lead">{{ home.contact.text }}</p>
       <ul class="contact-list">
         <li><span>Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        {%- if site.phone %}
+        <li><span>Call</span><a href="tel:{{ site.phoneInternational }}">{{ site.phone }}</a></li>
+        {%- endif %}
+        {%- if site.whatsappNumber %}
+        <li><span>WhatsApp</span><a href="https://wa.me/{{ site.whatsappNumber }}" target="_blank" rel="noopener">Message us on WhatsApp</a></li>
+        {%- endif %}
         <li><span>Instagram</span><a href="{{ site.instagramUrl }}" target="_blank" rel="noopener">{{ site.instagramHandle }}</a></li>
         <li><span>TikTok</span><a href="{{ site.tiktokUrl }}" target="_blank" rel="noopener">{{ site.tiktokHandle }}</a></li>
         <li><span>Based in</span>London, planning across the UK</li>
