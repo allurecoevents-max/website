@@ -5,6 +5,13 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Old address forwards to the real domain (keeps every old link working)
+[[redirects]]
+  from = "https://allurecoevents.netlify.app/*"
+  to = "https://allurecoevents.co.uk/:splat"
+  status = 301
+  force = true
+
 # Server code for "Create my event" (netlify/functions/create-event.mjs)
 [functions]
   directory = "netlify/functions"
