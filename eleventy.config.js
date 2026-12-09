@@ -6,6 +6,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy("src/downloads");
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
+  eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" }); // Cloudflare Pages security headers
 
   // Turn plain text with blank lines into paragraphs
   eleventyConfig.addFilter("paras", (text = "") =>
