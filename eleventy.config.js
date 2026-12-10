@@ -60,7 +60,19 @@ export default function (eleventyConfig) {
     return `<img src="${cdn(src, 1200)}" srcset="${srcset}" sizes="${sizes}" ${attrs.join(" ")}>`;
   });
 
-  const byOrder = (a, b) => (a.data.order ?? 99) - (b.data.order ?? 99);
+  // Clean addresses: Cloudflare Pages serves /proposals.html at /proposals (and redirects the .html
+  // version there), so links, canonical tags and the sitemap use the address without ".html".
+  // The files themselves keep their .html names.
+  eleventyConfig.addTransform("cleanUrls", function (content) {
+    const out = this.page.outputPath || "";
+    if (!/\.(html|xml)$/.test(out)) return content;
+    return content.replace(
+      /(["'>])((?:https:\/\/allurecoevents\.co\.uk)?\/[A-Za-z0-9\/_-]*?)(index)?\.html(?=[#?"'<])/g,
+      "$1$2" // "/index.html" becomes "/", "/proposals.html" becomes "/proposals"
+    );
+  });
+
+  const byOrder =(a, b) => (a.data.order ?? 99) - (b.data.order ?? 99);
   eleventyConfig.addCollection("servicePages", (api) => api.getFilteredByGlob("src/services/*.md").sort(byOrder));
   eleventyConfig.addCollection("seasonalPages", (api) => api.getFilteredByGlob("src/seasonal/*.md").sort(byOrder));
   eleventyConfig.addCollection("areaPages", (api) => api.getFilteredByGlob("src/areas/*.md").sort(byOrder));
