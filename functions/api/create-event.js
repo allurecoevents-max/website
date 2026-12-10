@@ -77,8 +77,10 @@ function buildPrompt(d) {
 }
 
 export async function onRequest({ request, env }) {
+  // Preferred: the "AI" Workers AI binding (Pages → Settings → Bindings), which needs no key.
+  // Fallback: an account ID and API token, as on Netlify.
   const account = env.CF_ACCOUNT_ID, token = env.CF_API_TOKEN;
-  if (!account || !token) return json({ error: "not_set_up" }, 503);
+  if (!env.AI && (!account || !token)) return json({ error: "not_set_up" }, 503);
   if (request.method !== "POST") return json({ error: "method" }, 405);
 
   // Only this website may use it
@@ -89,6 +91,16 @@ export async function onRequest({ request, env }) {
   try {
     const d = await request.json().catch(() => ({}));
     const model = env.CF_MODEL || "@cf/black-forest-labs/flux-1-schnell";
+    if (env.AI) {
+      try {
+        const out = await env.AI.run(model, { prompt: buildPrompt(d), steps: 4 });
+        if (!out || !out.image) return json({ error: "provider" }, 502);
+        return json({ done: true, url: `data:image/jpeg;base64,${out.image}` });
+      } catch (e) {
+        const busy = /429|capacity|rate/i.test(String(e && e.message));
+        return json({ error: busy ? "busy" : "provider" }, busy ? 429 : 502);
+      }
+    }
     const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(account)}/ai/run/${model}`, {
       method: "POST",
       headers: { Authorization: `Bearer ${token}`, "content-type": "application/json" },
