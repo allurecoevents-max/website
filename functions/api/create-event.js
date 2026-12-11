@@ -65,6 +65,12 @@ function buildPrompt(d) {
   const guests = Math.max(occ.minGuests, Math.min(occ.maxGuests, parseInt(d.guests, 10) || occ.defaultGuests));
   const extras = (Array.isArray(d.extras) ? d.extras : []).map((x) => EXTRA[x]).filter(Boolean).slice(0, 6);
   const scale = guests <= 2 ? "an intimate set-up for two" : guests <= 30 ? `an intimate set-up for ${guests} guests` : `a set-up for ${guests} guests`;
+  // Small events: one table only, framed close, so the model doesn't fill the room with extra tables.
+  const view = guests <= 2
+    ? "A single small table set for exactly two people is the only table in the space, framed close so the table and its styling fill the picture."
+    : guests <= 12
+      ? `One single table set for ${guests} guests is the only table in the space, framed to show that table and its styling.`
+      : "Wide-angle view of the whole room.";
   return [
     `Professional event photography of a beautifully styled ${occ.label.toLowerCase()}, ${scale}, in ${VENUE[d.venue] || VENUE.ballroom}.`,
     `Colour palette: ${PALETTE[d.palette] || PALETTE["blush-sage"]}.`,
@@ -72,7 +78,9 @@ function buildPrompt(d) {
     `${LEVEL[d.level] || LEVEL.lush} centrepieces of ${FLOWER[d.flower] || FLOWER.roses} in the palette colours.`,
     BACKDROP[d.backdrop] || "",
     extras.length ? `Also: ${extras.join(", ")}.` : "",
-    "Luxury London event styling, wide-angle view of the whole room, warm and inviting lighting, photorealistic, magazine quality, empty room before guests arrive, no people, no text, no words, no logos.",
+    view,
+    // This model has no negative prompt, so describe what should be there: plain, unbranded surfaces.
+    "Luxury London event styling, warm and inviting lighting, photorealistic, magazine quality, before guests arrive, no people. Plain blank walls and clean unbranded surfaces, with no signs, lettering or logos anywhere.",
   ].filter(Boolean).map((s) => s[0].toUpperCase() + s.slice(1)).join(" ");
 }
 
