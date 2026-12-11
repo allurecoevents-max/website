@@ -74,7 +74,11 @@ function buildPrompt(d) {
   return [
     `Professional event photography of a beautifully styled ${occ.label.toLowerCase()}, ${scale}, in ${VENUE[d.venue] || VENUE.ballroom}.`,
     `Colour palette: ${PALETTE[d.palette] || PALETTE["blush-sage"]}.`,
-    d.table === "lounge" ? `Furniture: ${TABLE.lounge}.` : `${TABLE[d.table] || TABLE.round} with ${CHAIR[d.chair] || CHAIR.chiavari}.`,
+    d.table === "lounge" ? `Furniture: ${TABLE.lounge}.`
+      : guests <= 12
+        // Singular wording for small events: "round tables" (plural) made the model add extra tables.
+        ? `Exactly one ${(TABLE[d.table] || TABLE.round).replace(/^(round|long banquet) tables/, (m, k) => `${k} table`)}, with exactly ${guests} ${CHAIR[d.chair] || CHAIR.chiavari} around it.`
+        : `${TABLE[d.table] || TABLE.round} with ${CHAIR[d.chair] || CHAIR.chiavari}.`,
     `${LEVEL[d.level] || LEVEL.lush} centrepieces of ${FLOWER[d.flower] || FLOWER.roses} in the palette colours.`,
     BACKDROP[d.backdrop] || "",
     extras.length ? `Also: ${extras.join(", ")}.` : "",
