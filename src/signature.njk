@@ -1,0 +1,94 @@
+---
+permalink: /signature.html
+# A private helper page for copying the Gmail signature. Not linked anywhere,
+# kept out of Google and the sitemap.
+noindex: true
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Email signature · Allure &amp; Co Events</title>
+<style>
+  body{margin:0;padding:24px 18px 48px;background:#f6f1ea;font:16px/1.5 Arial,Helvetica,sans-serif;color:#1b1714}
+  main{max-width:640px;margin:0 auto}
+  h1{font:400 26px/1.2 Georgia,'Times New Roman',serif;margin:0 0 6px}
+  .card{background:#fff;border-radius:14px;padding:22px 18px;margin:18px 0}
+  button{font:inherit;font-size:16px;background:#1b1714;color:#f6f1ea;border:0;border-radius:999px;padding:12px 22px;min-height:44px;cursor:pointer}
+  #msg{margin-left:10px;color:#8c6656}
+  ol{padding-left:20px}li{margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+  <h1>Your email signature</h1>
+  <p>Tap <b>Copy signature</b>, then paste it into Gmail.</p>
+
+  <div class="card">
+<!-- SIGNATURE START -->
+<div id="sig">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#1b1714">
+  <tr>
+    <td style="padding:0 16px 0 0;vertical-align:middle;border-right:1px solid #1b1714">
+      <a href="https://allurecoevents.co.uk" style="text-decoration:none">
+        <img src="https://allurecoevents.co.uk/images/signature-logo.png" width="64" height="64" alt="A&amp;Co Events" style="display:block;border:0;width:64px;height:64px">
+      </a>
+    </td>
+    <td style="padding:0 0 0 16px;vertical-align:middle">
+      <div style="font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.2;color:#1b1714">Allure &amp; Co Events</div>
+      <div style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:13px;line-height:1.4;color:#8c6656;margin:2px 0 8px">From the proposal to the wedding day, one planner for every moment.</div>
+      <div style="font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#4a423d;line-height:1.6">Proposals · Celebrations · Weddings · London &amp; UK</div>
+      <div style="font-size:12px;line-height:1.7;margin-top:4px">
+        <a href="https://allurecoevents.co.uk" style="color:#1b1714;text-decoration:none">allurecoevents.co.uk</a>
+        <span style="color:#c9a493">&nbsp;|&nbsp;</span>
+        <a href="https://www.instagram.com/allurecoevents" style="color:#1b1714;text-decoration:none">@allurecoevents</a>
+        <span style="color:#c9a493">&nbsp;|&nbsp;</span>
+        <a href="https://wa.me/447337140958" style="color:#1b1714;text-decoration:none">WhatsApp 07337 140958</a>
+      </div>
+      <div style="margin-top:8px">
+        <a href="https://calendly.com/allurecoevents/30min" style="display:inline-block;background:#1b1714;color:#f6f1ea;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;padding:7px 14px">Book a free consultation</a>
+      </div>
+    </td>
+  </tr>
+</table>
+</div>
+<!-- SIGNATURE END -->
+  </div>
+
+  <p><button id="copy" type="button">Copy signature</button><span id="msg" role="status"></span></p>
+
+  <div class="card">
+    <b>Then, in Gmail</b>
+    <ol>
+      <li>In Chrome, open mail.google.com, tap ⋮ and tick <b>Desktop site</b>.</li>
+      <li>Tap ⚙ → <b>See all settings</b> → scroll to <b>Signature</b>.</li>
+      <li>Delete everything in the old signature box.</li>
+      <li>Press and hold in the box, tap <b>Paste</b>.</li>
+      <li>Scroll to the bottom and tap <b>Save changes</b>.</li>
+    </ol>
+  </div>
+</main>
+<script>
+{
+  const sig = document.getElementById("sig"), msg = document.getElementById("msg");
+  const selectSig = () => { const r = document.createRange(); r.selectNodeContents(sig); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+  document.getElementById("copy").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        "text/html": new Blob([sig.innerHTML], { type: "text/html" }),
+        "text/plain": new Blob([sig.innerText], { type: "text/plain" })
+      })]);
+      msg.textContent = "Copied. Now paste it into Gmail.";
+    } catch (e) {
+      selectSig();
+      let ok = false; try { ok = document.execCommand("copy"); } catch (e2) {}
+      msg.textContent = ok ? "Copied. Now paste it into Gmail." : "Selected: tap Copy in the menu that appears.";
+    }
+  });
+}
+</script>
+</body>
+</html>
