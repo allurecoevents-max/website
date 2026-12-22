@@ -197,6 +197,37 @@
     "linkText": "See our work on Instagram",
     "items": []
   },
+  "styled": {
+    "eyebrow": "Our own work",
+    "heading": "Styled by us",
+    "intro": "Real photos of setups we styled ourselves.",
+    "items": [
+      {
+        "image": "/images/img-018.jpg",
+        "alt": "Rose and ivy heart arch with a neon Will you marry me sign, red heart balloons, candles and rose petals",
+        "type": "Proposal",
+        "title": "The rose heart",
+        "text": "A heart of roses and ivy, “Will you marry me?” in lights, and a floor of petals and candles.",
+        "link": "/proposals.html"
+      },
+      {
+        "image": "/images/img-014.jpg",
+        "alt": "Clear dome on a rooftop at night with fairy lights and a candlelit petal path",
+        "type": "Proposal",
+        "title": "The rooftop dome",
+        "text": "A clear dome, fairy lights and a petal path lit by candles.",
+        "link": "/proposals.html"
+      },
+      {
+        "image": "/images/img-016.jpg",
+        "alt": "Bridal shower table with pastel flowers, peach napkins, balloons and a fringed parasol",
+        "type": "Bridal shower",
+        "title": "The pastel shower",
+        "text": "Pastel balloons, garden flowers and a long table dressed in peach and gold.",
+        "link": "/celebrations.html"
+      }
+    ]
+  },
   "gallery": {
     "eyebrow": "Inspiration",
     "heading": "Styles we love",
@@ -204,21 +235,11 @@
       {
         "image": "/images/img-035.jpg",
         "alt": "Candlelit outdoor reception with white florals",
-        "size": "wide"
+        "size": "normal"
       },
       {
         "image": "/images/img-010.jpg",
         "alt": "Ballroom reception with chandeliers and white florals",
-        "size": "normal"
-      },
-      {
-        "image": "/images/img-018.jpg",
-        "alt": "Candlelit proposal with a floral heart",
-        "size": "normal"
-      },
-      {
-        "image": "/images/img-014.jpg",
-        "alt": "Rooftop proposal dome with a candlelit path",
         "size": "normal"
       },
       {
@@ -229,7 +250,7 @@
       {
         "image": "/images/img-009.jpg",
         "alt": "Watercolour tablescape with illustrated place cards",
-        "size": "wide"
+        "size": "normal"
       }
     ]
   },

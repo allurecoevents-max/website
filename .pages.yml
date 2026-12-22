@@ -257,6 +257,27 @@ content:
               collapsible:
                 collapsed: true
                 summary: "{name}"
+      - name: styled
+        label: "Styled by us (only photos of your own setups)"
+        type: object
+        fields:
+          - { name: eyebrow, label: Small text, type: string }
+          - { name: heading, label: Heading, type: string }
+          - { name: intro, label: Intro, type: string }
+          - name: items
+            label: Setups
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - { name: image, label: Photo, type: image }
+              - { name: alt, label: Photo description, type: string }
+              - { name: type, label: "Kind of event (e.g. Proposal)", type: string }
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Short text, type: string }
+              - { name: link, label: Page it links to, type: string }
       - name: gallery
         label: Photo gallery
         type: object

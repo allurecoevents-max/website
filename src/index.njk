@@ -198,6 +198,28 @@ permalink: /index.html
 </div>
 {% endif %}
 
+{% if home.styled and home.styled.items.length %}
+<section class="section section--cream" id="styled-by-us">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ home.styled.eyebrow }}</span>
+      <h2>{{ home.styled.heading }}</h2>
+      {% if home.styled.intro %}<p class="lead">{{ home.styled.intro }}</p>{% endif %}
+    </div>
+    <div class="styled">
+      {%- for s in home.styled.items %}
+      <a class="styled__item reveal" href="{{ s.link or '/#contact' }}">
+        <div class="styled__img">{% image s.image, s.alt, "(max-width: 700px) 100vw, 400px" %}</div>
+        <span class="styled__type">{{ s.type }}</span>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section" id="gallery">
   <div class="wrap">
     <div class="section-head reveal">
