@@ -1,5 +1,5 @@
 ---
-title: "Example: Zara's baby shower"
+title: "Example: garden baby shower"
 published: false
 date: 2026-10-01
 eventType: Baby shower
@@ -9,7 +9,7 @@ venue: Private home
 summary: A soft blush and sage afternoon tea for 30 guests.
 coverImage: ""
 coverImageAlt: ""
-brief: "Replace this with what the client wanted. For example: Zara wanted a calm, elegant afternoon that felt like her, with soft colours, lots of flowers and nothing too themed."
+brief: "Replace this with what the client wanted. For example: the client wanted a calm, elegant afternoon that felt like them, with soft colours, lots of flowers and nothing too themed."
 whatWeDid:
   - Designed a blush and sage colour palette
   - Sourced the florist, cake maker and balloon stylist
@@ -18,7 +18,7 @@ whatWeDid:
 details: Two or three sentences about your favourite details and why you chose them.
 gallery: []
 review:
-  name: Zara M.
+  name: Client's first name
   quote: The client's review, in their own words, shared with permission.
 suppliers: "Photography: Name (@instagram) · Flowers: Name · Cake: Name"
 ---

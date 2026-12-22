@@ -41,11 +41,6 @@ included:
     - Venue sourcing and site visits
     - Guest transport and travel timings
     - On-the-day coordination
-reviews:
-  items:
-    - name: Marcus T.
-      event: Proposal · Surrey
-      quote: She planned my surprise proposal and took my idea to a completely different level. My partner cried happy tears all evening. Worth every penny.
 faq:
   heading: "Planning in Surrey: FAQ"
   items:

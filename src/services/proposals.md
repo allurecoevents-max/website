@@ -62,18 +62,6 @@ gallery:
   - image: /images/img-014.jpg
     alt: Candlelit rooftop dome set up for a proposal
     size: normal
-reviews:
-  heading: They said yes
-  items:
-    - name: Marcus T.
-      event: Proposal · Surrey
-      quote: She planned my surprise proposal and took my idea to a completely different level. My partner cried happy tears all evening. Worth every penny.
-    - name: Nadia & Tom
-      event: Engagement · London
-      quote: Our guests were blown away and we genuinely cannot wait to book her again for our wedding next year.
-    - name: Jade K.
-      event: Celebration · London
-      quote: She has a real gift for understanding what you want, sometimes before you even know yourself.
 related:
   eyebrow: Seasonal proposals
   heading: Planning for a special date?
@@ -98,7 +86,7 @@ faq:
     - question: Can you plan a proposal outside London?
       answer: Yes. We plan proposals across the UK and abroad. Travel costs are always discussed upfront.
     - question: Can you plan our wedding too?
-      answer: We'd love to. Many of our couples keep us from the proposal all the way to the wedding day, and every proposal we plan comes with our Proposal-to-Wedding Pass, which includes 10% off wedding planning and a free one-hour planning session.
+      answer: We'd love to. You can keep the same planner from the proposal all the way to the wedding day, and every proposal we plan comes with our Proposal-to-Wedding Pass, which includes 10% off wedding planning and a free one-hour planning session.
 cta:
   heading: Let's plan the perfect moment
   text: Tell us your idea and we'll reply within 24 hours.

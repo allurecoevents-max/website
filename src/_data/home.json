@@ -101,7 +101,7 @@
   },
   "whyUs": {
     "eyebrow": "Why Allure & Co",
-    "heading": "Why clients choose us",
+    "heading": "What you can count on",
     "items": [
       {
         "title": "One dedicated planner",
@@ -112,8 +112,8 @@
         "text": "Every enquiry gets a personal reply within a day, and you will always know what happens next."
       },
       {
-        "title": "Trusted suppliers",
-        "text": "Florists, venues, photographers and caterers we know and recommend, matched to your style and budget."
+        "title": "The right suppliers",
+        "text": "Florists, venues, photographers and caterers, researched for you and matched to your style and budget."
       },
       {
         "title": "Flexible payment plans",
@@ -158,7 +158,7 @@
         "features": [
           "Everything in Final Touch",
           "Budget guidance",
-          "Supplier recommendations and trusted partners",
+          "Supplier research and recommendations",
           "Timeline management throughout planning",
           "Regular check-ins"
         ]
@@ -195,23 +195,7 @@
     "heading": "What our clients say",
     "link": "https://www.instagram.com/allurecoevents",
     "linkText": "See our work on Instagram",
-    "items": [
-      {
-        "name": "Priya & James",
-        "event": "Wedding · London",
-        "quote": "I was completely overwhelmed planning our wedding, and from our first consultation I felt at ease. On the day I didn't have to think about a thing. I just got to enjoy every moment."
-      },
-      {
-        "name": "Marcus T.",
-        "event": "Proposal · Surrey",
-        "quote": "She planned my surprise proposal and took my idea to a completely different level. My partner cried happy tears all evening. Worth every penny."
-      },
-      {
-        "name": "Sophie & Ryan",
-        "event": "Wedding · London",
-        "quote": "She worked within our budget and the result looked like something out of a magazine. I was blown away by what she achieved."
-      }
-    ]
+    "items": []
   },
   "gallery": {
     "eyebrow": "Inspiration",
@@ -289,7 +273,7 @@
       },
       {
         "question": "Can you work with my existing suppliers?",
-        "answer": "Absolutely. Our packages are a starting point. We'll happily coordinate with suppliers you've already booked, or recommend trusted partners where you need them."
+        "answer": "Absolutely. Our packages are a starting point. We'll happily coordinate with suppliers you've already booked, or find new ones where you need them."
       }
     ]
   },

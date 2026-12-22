@@ -1,0 +1,12 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+{%- if not home.reviews.items.length -%}
+/reviews.html / 302
+/reviews / 302
+{% endif -%}
+{%- if not collections.caseStudies.length -%}
+/portfolio.html / 302
+/portfolio / 302
+{% endif -%}

@@ -41,11 +41,6 @@ included:
     - Event styling, backdrops and balloon displays
     - Venue and supplier sourcing
     - On-the-day coordination
-reviews:
-  items:
-    - name: Olivia C.
-      event: Birthday · Essex
-      quote: My mum walked in and burst into tears. That moment will stay with me forever. The attention to detail was incredible.
 faq:
   heading: "Planning in Essex: FAQ"
   items:

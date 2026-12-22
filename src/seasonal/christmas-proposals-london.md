@@ -46,12 +46,6 @@ included:
     - A midnight surprise at home, with champagne
     - A hidden photographer to capture the moment
     - A celebration with family straight afterwards
-reviews:
-  heading: They said yes
-  items:
-    - name: Marcus T.
-      event: Proposal · Surrey
-      quote: She planned my surprise proposal and took my idea to a completely different level. My partner cried happy tears all evening. Worth every penny.
 related:
   eyebrow: Keep reading
   heading: More proposal ideas

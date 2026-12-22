@@ -8,7 +8,7 @@ description: What a wedding planner and an on-the-day coordinator each do, and h
 cardText: What each one does, and how to decide which you need.
 image: /images/img-010.jpg
 imageAlt: Ballroom reception with chandeliers and white florals
-intro: "“Do we need a wedding planner?” is one of the first questions couples ask us. The honest answer is: it depends on how much of the planning you want to do yourselves. Here's how to tell which kind of help is right for you."
+intro: "“Do we need a wedding planner?” is one of the first questions most couples ask. The honest answer is: it depends on how much of the planning you want to do yourselves. Here's how to tell which kind of help is right for you."
 ctaHeading: Let's find the right fit for your wedding
 ctaButton: Book a free consultation
 ctaLink: /#packages

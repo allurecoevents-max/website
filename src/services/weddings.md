@@ -111,18 +111,6 @@ gallery:
   - image: /images/img-035.jpg
     alt: Candlelit outdoor reception with white florals
     size: wide
-reviews:
-  heading: From our couples
-  items:
-    - name: Priya & James
-      event: Wedding · London
-      quote: Every single detail was taken care of and on the day I didn't have to think about a thing. I just got to enjoy every moment.
-    - name: Fatima H.
-      event: Wedding · London
-      quote: The day-of coordination was flawless. She arrived early, took control immediately, and everything ran like clockwork.
-    - name: Sophie & Ryan
-      event: Wedding · London
-      quote: She worked within our budget and the result looked like something out of a magazine.
 faq:
   eyebrow: Wedding FAQ
   heading: Questions couples ask

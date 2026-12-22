@@ -41,11 +41,6 @@ included:
     - Venue sourcing and site visits
     - Wet-weather plans for outdoor events
     - On-the-day coordination
-reviews:
-  items:
-    - name: David & Claire R.
-      event: Christening · Kent
-      quote: We hired Allure & Co for our daughter's christening and it was truly magical. Our guests are still talking about it months later.
 faq:
   heading: "Planning in Kent: FAQ"
   items:

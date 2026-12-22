@@ -72,18 +72,6 @@ included:
     - Content creation on the day
     - Setup and pack-down
     - On-the-day coordination
-reviews:
-  heading: From our clients
-  items:
-    - name: Zara M.
-      event: Baby shower · London
-      quote: "My baby shower was beyond anything I imagined. The florals, the setup, the little details: everything matched my vision perfectly."
-    - name: David & Claire R.
-      event: Christening · Kent
-      quote: We hired Allure & Co for our daughter's christening and it was truly magical. Our guests are still talking about it months later.
-    - name: Olivia C.
-      event: Birthday · Essex
-      quote: My mum walked in and burst into tears. That moment will stay with me forever. The attention to detail was incredible.
 cta:
   heading: Let's celebrate together
   text: Tell us about your event and we'll reply within 24 hours.

@@ -153,7 +153,7 @@ permalink: /index.html
     <div class="packages">
       {%- for p in home.packages.items %}
       <article class="package{% if p.featured %} package--featured{% endif %} reveal">
-        {% if p.featured %}<span class="package__badge">Most popular</span>{% endif %}
+        {% if p.featured %}<span class="package__badge">Recommended</span>{% endif %}
         <span class="package__tier">{{ p.tier }}</span>
         <h3>{{ p.name }}</h3>
         <p class="package__tag">{{ p.tagline }}</p>
@@ -361,7 +361,7 @@ permalink: /index.html
         <select id="f-heard" name="heardAbout">
           <option value="">Please choose</option>
           <option>Instagram</option><option>TikTok</option><option>Google search</option><option>Hitched</option><option>Pinterest</option>
-          <option>A venue or supplier</option><option>A friend or past client</option><option>Other</option>
+          <option>A venue or supplier</option><option>A friend or family member</option><option>Other</option>
         </select>
       </div>
       <div class="full enquiry__send">
