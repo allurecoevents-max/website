@@ -40,8 +40,8 @@
       {
         "title": "The engagement party",
         "text": "Celebrate the yes with the people you love, styled to set the tone for what's coming.",
-        "image": "/images/img-036.jpg",
-        "imageAlt": "Elegant welcome backdrop with burgundy drapery",
+        "image": "/images/img-008.webp",
+        "imageAlt": "Party tables in a glasshouse with green velvet chairs and draping",
         "link": "/celebrations.html"
       },
       {
@@ -214,7 +214,7 @@
     ]
   },
   "gallery": {
-    "eyebrow": "Portfolio",
+    "eyebrow": "Inspiration",
     "heading": "Styles we love",
     "images": [
       {
@@ -233,8 +233,8 @@
         "size": "normal"
       },
       {
-        "image": "/images/img-036.jpg",
-        "alt": "Elegant welcome backdrop with burgundy drapery",
+        "image": "/images/img-014.jpg",
+        "alt": "Rooftop proposal dome with a candlelit path",
         "size": "normal"
       },
       {

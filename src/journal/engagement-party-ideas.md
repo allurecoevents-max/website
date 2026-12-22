@@ -6,8 +6,8 @@ subtitle: From intimate dinners to big celebrations
 readTime: 5 minute read
 description: Engagement party ideas for every style and budget, plus tips on timing, guest lists and who hosts.
 cardText: Ideas for every style and budget, plus tips on timing and guest lists.
-image: /images/img-036.jpg
-imageAlt: Elegant welcome backdrop with burgundy drapery
+image: /images/img-008.webp
+imageAlt: Party tables in a glasshouse with green velvet chairs and draping
 intro: You've said yes, the ring is on, and everyone wants to celebrate with you. An engagement party is a lovely way to bring both families and friends together before the wedding planning really begins. Here are our favourite ideas, and a few things to decide first.
 ctaEyebrow: Planning an engagement party?
 ctaHeading: Let's make it beautiful

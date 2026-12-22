@@ -41,8 +41,8 @@ types:
     imageAlt: Pastel shower table with balloons and florals
   - title: Bridal showers & engagements
     text: A beautiful start to the wedding journey with the people who matter most.
-    image: /images/img-036.jpg
-    imageAlt: Elegant welcome backdrop with burgundy drapery
+    image: /images/img-018.jpg
+    imageAlt: Rose heart arch with candles and red balloons
   - title: Christenings
     text: Meaningful, family-centred celebrations for your little one.
     image: /images/img-007.jpg
