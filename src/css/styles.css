@@ -413,6 +413,8 @@ em.script { font-style: italic; color: var(--accent); }
 .calendly-wrap { margin-top: 56px; }
 .calendly-wrap[hidden] { display: none; }
 .calendly-inline-widget { min-width: 280px; height: 700px; background: var(--white); border: 1px solid var(--line); }
+/* Narrow screens: Calendly stacks its text above the calendar, so give it room to show the dates without scrolling inside the box */
+@media (max-width: 1239px) { .calendly-inline-widget { height: 1070px; } }
 
 /* ==========================================================================
    Editorial magazine theme
