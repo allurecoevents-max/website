@@ -75,5 +75,5 @@ cta:
   heading: Planning to ask this Valentine's?
   text: Tell us your idea and we'll reply within 24 hours.
   button: Plan my Valentine's proposal
-  image: /images/img-035.jpg
+  image: /images/img-010.jpg
 ---

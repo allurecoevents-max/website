@@ -49,8 +49,8 @@ types:
     imageAlt: Elegant table setting
   - title: Graduations
     text: Marking years of hard work with elegance and joy.
-    image: /images/img-035.jpg
-    imageAlt: Candlelit outdoor reception with white florals
+    image: /images/img-010.jpg
+    imageAlt: Candlelit ballroom with chandeliers and round tables
   - title: Milestone birthdays
     text: From candlelit dinners for ten to grand 30th, 40th and 50th parties.
     image: /images/img-008.webp

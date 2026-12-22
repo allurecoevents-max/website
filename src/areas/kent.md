@@ -8,8 +8,8 @@ hero:
   heading: Weddings & celebrations
   headingItalic: in Kent
   text: Orchards, coastline and historic towns in the Garden of England. We plan weddings, christenings and celebrations across Kent.
-  image: /images/img-035.jpg
-  imageAlt: Candlelit outdoor reception with white florals
+  image: /images/img-010.jpg
+  imageAlt: Ballroom wedding reception with chandeliers and white flowers
 intro:
   eyebrow: Planning in Kent
   heading: The Garden of England,
@@ -53,5 +53,5 @@ faq:
 cta:
   heading: Planning an event in Kent?
   text: Tell us about your plans and we'll reply within 24 hours.
-  image: /images/img-010.jpg
+  image: /images/img-009.jpg
 ---

@@ -53,5 +53,5 @@ faq:
 cta:
   heading: Planning an event in Surrey?
   text: Tell us about your plans and we'll reply within 24 hours.
-  image: /images/img-035.jpg
+  image: /images/img-010.jpg
 ---

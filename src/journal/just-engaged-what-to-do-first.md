@@ -6,8 +6,8 @@ subtitle: A calm first-month plan for newly engaged couples in London
 readTime: 5 minute read
 description: Just got engaged? Here's what to do first, from insuring the ring and agreeing a budget to choosing a season and shortlisting London venues, and what can safely wait.
 cardText: A calm first-month plan, and the things that can safely wait.
-image: /images/img-035.jpg
-imageAlt: Candlelit outdoor wedding table with white roses and fairy lights
+image: /images/img-036.jpg
+imageAlt: Burgundy drapes with hand-lettered welcome sign, candles and chandeliers
 intro: Congratulations! Lots of couples get engaged over Christmas and New Year, and January can suddenly feel full of questions about dates, venues and guest lists. The good news is that very little needs deciding straight away. Here's what's worth doing in your first month, in a sensible order, and what can wait until you're ready.
 ctaEyebrow: Newly engaged?
 ctaHeading: Start your planning calmly

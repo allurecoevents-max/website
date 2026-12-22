@@ -3,8 +3,8 @@ title: Weddings
 order: 1
 enquiryType: Wedding
 cardText: Full planning, partial planning or on-the-day coordination for your perfect day.
-cardImage: /images/img-035.jpg
-cardImageAlt: Candlelit outdoor wedding reception with white florals
+cardImage: /images/img-010.jpg
+cardImageAlt: Ballroom wedding reception with chandeliers and white flowers
 seoTitle: Wedding Planner London
 seoDescription: London wedding planner offering full planning, partial planning and on-the-day coordination across the UK. Book a free consultation with Allure & Co Events.
 hero:
@@ -12,8 +12,8 @@ hero:
   heading: Your wedding,
   headingItalic: beautifully handled
   text: From the first venue visit to the last dance, we plan every detail so you can simply be present with the people you love.
-  image: /images/img-035.jpg
-  imageAlt: Candlelit outdoor wedding reception with white florals
+  image: /images/img-008.webp
+  imageAlt: Glasshouse wedding reception with green drapes, chandeliers and hanging lights
   button: Book a free consultation
 intro:
   eyebrow: Wedding planning
@@ -108,8 +108,8 @@ gallery:
   - image: /images/img-008.webp
     alt: Greenhouse wedding venue
     size: wide
-  - image: /images/img-035.jpg
-    alt: Candlelit outdoor reception with white florals
+  - image: /images/img-016.jpg
+    alt: Table styled with pastel flowers, candles and peach napkins
     size: wide
 faq:
   eyebrow: Wedding FAQ

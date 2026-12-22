@@ -76,5 +76,5 @@ cta:
   heading: Planning a small wedding?
   text: Tell us your plans and we'll reply within 24 hours.
   button: Plan my small wedding
-  image: /images/img-035.jpg
+  image: /images/img-010.jpg
 ---
