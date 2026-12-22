@@ -730,3 +730,35 @@ h3 { font-size: 1.75rem; }
 .compare__note { margin-top: 18px; font-size: .9rem; color: var(--ink-soft); }
 
 .compare tbody th { text-transform: none; letter-spacing: normal; color: var(--ink); line-height: 1.25; }
+
+/* ===== Polish pass, Dec 2026 ===== */
+/* Header: nothing wraps onto two lines on a laptop */
+.logo span, .nav a, .nav .btn { white-space: nowrap; }
+@media (min-width: 1081px) and (max-width: 1360px) {
+  .nav { gap: 20px; }
+  .nav a { letter-spacing: .12em; font-size: .74rem; }
+  .logo span { letter-spacing: .22em; }
+}
+/* Phones: show the name next to the monogram, the monogram alone is too small to read */
+@media (max-width: 1080px) { .logo span { display: inline; font-size: .74rem; letter-spacing: .24em; } }
+/* "Issue No. 01" stays on one line */
+.masthead__issue > :last-child { white-space: nowrap; }
+/* Contact section is numbered like the rest */
+.contact-head .eyebrow::before { counter-increment: section; content: counter(section, decimal-leading-zero) "\2002\2014\2002"; color: var(--ink); font-weight: 400; }
+/* Call-to-action band: rich dark background even before its photo loads */
+.cta-band { background: var(--ink, #1d1916); }
+/* Compare table on phones: one card per row, both answers visible, no hidden column */
+@media (max-width: 640px) {
+  .compare table { min-width: 0; }
+  .compare thead { display: none; }
+  .compare tr { display: block; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .compare tbody th, .compare td { display: block; width: auto; border: 0; padding: 4px 0; }
+  .compare tbody th { margin-bottom: 6px; }
+  .compare td::before { content: attr(data-label); display: block; font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-soft); margin-top: 6px; }
+  .compare td:last-child::before { color: var(--accent); }
+}
+/* Photo galleries on phones: no half-empty last row */
+@media (max-width: 760px) {
+  .gallery figure { grid-column: auto !important; grid-row: auto !important; }
+  .gallery figure:last-child:nth-child(odd) { grid-column: 1 / -1 !important; }
+}

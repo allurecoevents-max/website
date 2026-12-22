@@ -65,7 +65,7 @@ layout: base.njk
         <thead><tr><th scope="col"></th><th scope="col">{{ compare.leftLabel or "Venue coordinator" }}</th><th scope="col">{{ compare.rightLabel or "Allure & Co" }}</th></tr></thead>
         <tbody>
           {%- for r in compare.rows %}
-          <tr><th scope="row">{{ r.item }}</th><td>{{ r.left }}</td><td>{{ r.right }}</td></tr>
+          <tr><th scope="row">{{ r.item }}</th><td data-label="{{ compare.leftLabel or 'Venue coordinator' }}">{{ r.left }}</td><td data-label="{{ compare.rightLabel or 'Allure & Co' }}">{{ r.right }}</td></tr>
           {%- endfor %}
         </tbody>
       </table>

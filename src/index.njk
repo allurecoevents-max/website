@@ -253,7 +253,7 @@ permalink: /index.html
 
 <section class="section section--cream" id="contact">
   <div class="wrap contact-grid">
-    <div class="reveal">
+    <div class="reveal contact-head">
       <span class="eyebrow">{{ home.contact.eyebrow }}</span>
       <h2>{{ home.contact.heading }}</h2>
       <p class="lead">{{ home.contact.text }}</p>
@@ -272,7 +272,7 @@ permalink: /index.html
       {% if home.contact.review and home.contact.review.quote %}
       <figure class="contact-review">
         <div class="quote__stars" aria-label="5 stars">★★★★★</div>
-        <blockquote>"{{ home.contact.review.quote }}"</blockquote>
+        <blockquote>“{{ home.contact.review.quote | trim }}”</blockquote>
         <figcaption><strong>{{ home.contact.review.name }}</strong>{% if home.contact.review.event %} · {{ home.contact.review.event }}{% endif %}</figcaption>
       </figure>
       {% endif %}
@@ -330,7 +330,7 @@ permalink: /index.html
       </div>
       <div class="field full" data-show-for="Proposal">
         <label for="f-secret">Is there anything we should know to keep it a secret?</label>
-        <input id="f-secret" name="secretNotes" placeholder="e.g. we share an email, only text me after 6pm">
+        <input id="f-secret" name="secretNotes" placeholder="e.g. text me after 6pm">
       </div>
       <div class="field" data-hide-for="Proposal">
         <label for="f-guests">Number of guests</label>
@@ -349,11 +349,11 @@ permalink: /index.html
 
       <div class="field full">
         <label for="f-inspo">Share your inspiration (optional)</label>
-        <input id="f-inspo" name="inspiration" inputmode="url" placeholder="A Pinterest board, Instagram post or any link you love">
+        <input id="f-inspo" name="inspiration" inputmode="url" placeholder="Pinterest or Instagram link">
       </div>
       <div class="field full">
-        <label for="f-comfort">Anything we should know to make the day comfortable for you or your guests? (optional)</label>
-        <input id="f-comfort" name="comfortNeeds" placeholder="e.g. step-free access, a quiet space, family traditions">
+        <label for="f-comfort">Access or comfort needs (optional)</label>
+        <input id="f-comfort" name="comfortNeeds" placeholder="e.g. step-free access, a quiet space">
       </div>
       <div class="field full"><label for="f-vision">Tell us a little about it</label><textarea id="f-vision" name="vision" placeholder="The feeling you want, colours, ideas, anything you've seen and loved..."></textarea></div>
       <div class="field full">

@@ -18,7 +18,7 @@ description: What clients say about Allure & Co Events, London wedding, proposal
       {%- for q in all %}
       <figure class="quote reveal">
         <div class="quote__stars" aria-label="5 stars">★★★★★</div>
-        <blockquote>"{{ q.quote }}"</blockquote>
+        <blockquote>“{{ q.quote | trim }}”</blockquote>
         <figcaption><strong>{{ q.name }}</strong>{{ q.event }}</figcaption>
       </figure>
       {%- endfor %}
