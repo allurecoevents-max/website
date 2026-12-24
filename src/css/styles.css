@@ -119,9 +119,8 @@ em.script { font-style: italic; color: var(--accent); }
 }
 .site-header.is-scrolled { border-bottom-color: var(--line); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 84px; gap: 24px; }
-.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.logo img { width: 54px; height: 54px; object-fit: contain; mix-blend-mode: multiply; }
-.logo span { font-family: var(--sans); font-size: .82rem; letter-spacing: .3em; text-transform: uppercase; }
+.logo { display: flex; align-items: center; flex: none; text-decoration: none; }
+.logo img { width: 135px; height: 60px; }
 
 .nav { display: flex; align-items: center; gap: 30px; }
 .nav a { text-decoration: none; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; padding: 6px 0; position: relative; }
@@ -152,7 +151,7 @@ em.script { font-style: italic; color: var(--accent); }
   .nav a { font-size: .95rem; }
   .nav-open .nav { transform: none; }
   .nav-open { overflow: hidden; }
-  .logo span { display: none; }
+  .nav-open .announce { display: none; } /* keeps the logo and close button above the open menu */
 }
 
 /* ---------- Hero ---------- */
@@ -735,14 +734,12 @@ h3 { font-size: 1.75rem; }
 
 /* ===== Polish pass, Dec 2026 ===== */
 /* Header: nothing wraps onto two lines on a laptop */
-.logo span, .nav a, .nav .btn { white-space: nowrap; }
+.nav a, .nav .btn { white-space: nowrap; }
 @media (min-width: 1081px) and (max-width: 1360px) {
   .nav { gap: 20px; }
   .nav a { letter-spacing: .12em; font-size: .74rem; }
-  .logo span { letter-spacing: .22em; }
 }
 /* Phones: show the name next to the monogram, the monogram alone is too small to read */
-@media (max-width: 1080px) { .logo span { display: inline; font-size: .74rem; letter-spacing: .24em; } }
 /* "Issue No. 01" stays on one line */
 .masthead__issue > :last-child { white-space: nowrap; }
 /* Contact section is numbered like the rest */

@@ -51,7 +51,7 @@
     "name": site.name,
     "url": site.url + "/",
     "image": site.url + "/images/img-010.jpg",
-    "logo": site.url + "/images/img-001.jpg",
+    "logo": site.url + "/images/icon-512.png",
     "email": site.email,
     "telephone": site.phoneInternational or "",
     "description": site.tagline,
@@ -66,7 +66,7 @@
     {%- set _ = graph.push({ "@type": "Service", "name": title, "serviceType": title, "description": seoDescription or description, "url": site.url + url, "areaServed": "London", "provider": { "@id": site.url + "/#business", "@type": "LocalBusiness", "name": site.name } }) -%}
   {%- endif -%}
   {%- if "/journal-" in url %}
-    {%- set _ = graph.push({ "@type": "BlogPosting", "headline": title, "description": description, "image": site.url + (image or ""), "datePublished": page.date | isoDate, "url": site.url + url, "author": { "@type": "Organization", "name": site.name }, "publisher": { "@type": "Organization", "name": site.name, "logo": { "@type": "ImageObject", "url": site.url + "/images/img-001.jpg" } } }) -%}
+    {%- set _ = graph.push({ "@type": "BlogPosting", "headline": title, "description": description, "image": site.url + (image or ""), "datePublished": page.date | isoDate, "url": site.url + url, "author": { "@type": "Organization", "name": site.name }, "publisher": { "@type": "Organization", "name": site.name, "logo": { "@type": "ImageObject", "url": site.url + "/images/icon-512.png" } } }) -%}
   {%- endif -%}
   {%- if faqItems and faqItems.length %}
     {%- set qa = [] -%}
@@ -92,8 +92,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="logo" href="/" aria-label="{{ site.name }} home">
-        {% logo "/images/img-001.jpg" %}
-        <span>Allure &amp; Co</span>
+        <img src="/images/logo-a-and-co.svg" width="135" height="60" alt="">
       </a>
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
       <nav class="nav" id="nav" aria-label="Main">
