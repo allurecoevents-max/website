@@ -14,7 +14,6 @@ hero:
   text: From the first venue visit to the last dance, we plan every detail so you can simply be present with the people you love.
   image: /images/img-008.webp
   imageAlt: Glasshouse wedding reception with green drapes, chandeliers and hanging lights
-  button: Book a free consultation
 intro:
   eyebrow: Wedding planning
   heading: Planned with precision,
@@ -49,7 +48,7 @@ related:
       text: Planned your proposal with us? Save 10% on your wedding.
       link: /proposal-to-wedding-pass.html
     - title: How much does a wedding planner cost?
-      text: What London couples pay, and what you get.
+      text: What planners charge, and what you get.
       link: /journal-wedding-planner-cost-london.html
 compare:
   eyebrow: Already have a venue coordinator?
@@ -94,7 +93,7 @@ included:
     - Ceremony and reception setup supervision
     - On-the-day coordination of guests and suppliers
   button: Compare packages
-  buttonLink: /#packages
+  buttonLink: /packages.html
 gallery:
   - image: /images/img-010.jpg
     alt: Luxury wedding reception ballroom
@@ -113,7 +112,7 @@ gallery:
     size: wide
 faq:
   eyebrow: Wedding FAQ
-  heading: Questions couples ask
+  heading: Good questions to ask
   items:
     - question: When should we book a wedding planner?
       answer: Ideally 9 to 12 months before your wedding for full planning, so we can help secure the best venues and suppliers. For on-the-day coordination, 2 to 3 months ahead is usually fine.
@@ -126,6 +125,5 @@ faq:
 cta:
   heading: Let's plan your wedding together
   text: Tell us about your day and we'll reply within 24 hours.
-  button: Book a free consultation
   image: /images/img-036.jpg
 ---

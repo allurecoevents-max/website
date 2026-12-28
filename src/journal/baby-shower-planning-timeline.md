@@ -1,5 +1,6 @@
 ---
 title: "Baby shower planning timeline: what to do and when"
+seoTitle: "Baby Shower Planning Timeline & Checklist"
 date: 2026-10-30
 category: Celebrations
 subtitle: A week-by-week checklist
@@ -8,9 +9,8 @@ description: A week-by-week baby shower planning checklist, from eight weeks bef
 cardText: What to do and when, from eight weeks out to the day itself.
 image: /images/img-016.jpg
 imageAlt: Pastel shower table with balloons and florals
-intro: A baby shower should feel calm and joyful, for the parent-to-be and for whoever is hosting. The secret is starting early enough that nothing is a rush. Here's the timeline we use when we plan baby showers.
+intro: A baby shower should feel calm and joyful, for the parent-to-be and for whoever is hosting. The secret is starting early enough that nothing is a rush. Here's a simple timeline to follow.
 ctaHeading: Let's plan a beautiful baby shower
-ctaButton: Plan my celebration
 ctaLink: /celebrations.html
 ctaLinkText: Our celebrations service
 ---
@@ -59,4 +59,4 @@ ctaLinkText: Our celebrations service
 
 ## Want someone else to handle it?
 
-If you're hosting and would rather enjoy the day than run it, we can help, whether that's styling and setup only or planning the whole celebration from start to finish.
+If you're hosting and would rather enjoy the day than run it, we can help, whether that's styling and setup only or [planning the whole celebration](/celebrations.html) from start to finish.

@@ -11,13 +11,12 @@ hero:
   text: A registry office ceremony, a long lunch with the people you love and not a single detail to worry about. We plan and style intimate London weddings for up to 40 guests.
   image: /images/img-009.jpg
   imageAlt: Watercolour tablescape with illustrated place cards
-  button: Plan my small wedding
 intro:
   eyebrow: Intimate weddings
   heading: Everything that matters,
   headingItalic: nothing you don't need
   text: |-
-    More couples than ever are choosing a smaller wedding: a town hall ceremony, a private dining room, a weekday date and only their closest people. It's personal, relaxed and often far kinder to the budget.
+    A smaller wedding can be everything you want: a town hall ceremony, a private dining room, a weekday date and only their closest people. It's personal, relaxed and often far kinder to the budget.
 
     But a small wedding still has a lot of moving parts, and there's usually no venue coordinator to hold it together. That's where we come in. We help you choose the ceremony and celebration spaces, book the right suppliers, style the table, and run the day so you can simply enjoy it.
   image: /images/img-007.jpg
@@ -25,7 +24,7 @@ intro:
 steps:
   eyebrow: How it works
   heading: Your small wedding, step by step
-  intro: Most small weddings come together in two to four months.
+  intro: Here's how it works, from your first message to the last toast.
   items:
     - title: Free consultation
       text: We talk through your date, guest list, budget and the feeling you want.
@@ -75,6 +74,5 @@ faq:
 cta:
   heading: Planning a small wedding?
   text: Tell us your plans and we'll reply within 24 hours.
-  button: Plan my small wedding
   image: /images/img-010.jpg
 ---

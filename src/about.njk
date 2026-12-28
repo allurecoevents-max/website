@@ -1,0 +1,123 @@
+---
+layout: base.njk
+permalink: /about.html
+title: About
+seoTitle: About Our London Event Planning Studio
+description: Meet Allure & Co Events, a London planning studio for proposals, showers and weddings. One planner from your first call to your final dance.
+notAService: true
+hero:
+  eyebrow: About Allure & Co
+  heading: One planner,
+  headingItalic: every moment
+  text: A London planning studio for proposals, showers and weddings, for couples and families who want something beautiful without carrying the weight of it.
+  image: /images/img-016.jpg
+  imageAlt: Bridal shower table we styled with pastel flowers, balloons and peach napkins
+story:
+  eyebrow: Our story
+  heading: It started with
+  headingItalic: my own wedding
+  text: |-
+    I planned my own events, and then my own wedding, and realised something unexpected: I loved the planning even more than the day itself. That feeling told me everything I needed to know, and Allure & Co is what came next.
+
+    When you work with us, you work with me personally, from our first call to your final dance. You won't be passed from person to person, and you won't have to explain your plans twice.
+
+    I'm based in London and plan events across the UK and beyond, always with one goal: that you get to enjoy every single moment.
+  image: /images/img-009.jpg
+  imageAlt: Watercolour tablescape with illustrated place cards
+promises:
+  eyebrow: How we work
+  heading: What you can expect from us
+  items:
+    - title: You tell your story once
+      text: The planner on your first call is the planner on the day. If we plan your proposal, we already know you by the wedding.
+    - title: A written quote first
+      text: You see a clear quote, in writing, before you commit to anything. Payment plans are agreed upfront too.
+    - title: One timeline, shared
+      text: Every supplier works from the same plan, so you always know what happens next.
+    - title: Secrets stay secret
+      text: For a surprise, we only ever contact you, and we help with a believable cover story.
+    - title: Everyone is welcome
+      text: Tell us about access needs, quiet spaces, faith or family traditions at the start, and we'll plan around them.
+    - title: A reply within 24 hours
+      text: Every enquiry gets a personal reply within a day.
+work:
+  eyebrow: Our own work
+  heading: Styled by us
+  intro: These three setups are ours. Other pictures on this site are there for inspiration, to help you picture the style you love.
+nextSteps:
+  eyebrow: Where to next
+  heading: See how we can help
+  items:
+    - title: Compare our packages
+      text: What each level of help includes, side by side.
+      link: /packages.html
+    - title: The Proposal-to-Wedding Pass
+      text: Plan your proposal with us and get 10% off wedding planning.
+      link: /proposal-to-wedding-pass.html
+    - title: Why one planner for both
+      text: What changes when the planner who knows your proposal also plans your wedding.
+      link: /journal-proposal-to-wedding-one-planner.html
+cta:
+  heading: Tell us what you're planning
+  text: A few lines is plenty. We'll reply within 24 hours.
+  image: /images/img-010.jpg
+---
+{%- from "macros.njk" import hero as heroSection, split, styledGrid, relatedLinks, cta as ctaSection -%}
+{{ heroSection(hero, true, site.calendlyUrl) }}
+
+{% call split(story) %}
+  <p>We plan <a href="/proposals.html">surprise proposals</a>, <a href="/celebrations.html">showers and parties</a>, and <a href="/weddings.html">weddings</a> of every size.</p>
+{% endcall %}
+
+<section class="section section--ink">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ promises.eyebrow }}</span>
+      <h2>{{ promises.heading }}</h2>
+    </div>
+    <div class="why-us__grid why-us__grid--ink">
+      {%- for item in promises.items %}
+      <div class="why-us__item reveal">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% if home.styled and home.styled.items.length %}
+<section class="section section--cream">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ work.eyebrow }}</span>
+      <h2>{{ work.heading }}</h2>
+      <p class="lead">{{ work.intro }}</p>
+    </div>
+    {{ styledGrid(home.styled.items) }}
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ nextSteps.eyebrow }}</span>
+      <h2>{{ nextSteps.heading }}</h2>
+    </div>
+    {{ relatedLinks(nextSteps.items) }}
+  </div>
+</section>
+
+<div class="find-us">
+  <div class="wrap">
+    <span class="eyebrow">Find us on</span>
+    {%- for l in [[site.instagramUrl, "Instagram"], [site.tiktokUrl, "TikTok"], [site.pinterestUrl, "Pinterest"], [site.hitchedUrl, "Hitched"]] %}
+    {%- if l[0] %}
+    <a href="{{ l[0] }}" target="_blank" rel="noopener">{{ l[1] }} <span aria-hidden="true">↗</span></a>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+</div>
+
+{{ ctaSection(cta, site.calendlyUrl) }}

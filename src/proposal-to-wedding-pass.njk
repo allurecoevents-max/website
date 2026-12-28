@@ -2,7 +2,7 @@
 layout: base.njk
 permalink: /proposal-to-wedding-pass.html
 title: The Proposal-to-Wedding Pass
-seoTitle: Proposal-to-Wedding Pass | Proposal & Wedding Planner London
+seoTitle: Proposal-to-Wedding Pass, London
 description: Plan your proposal with Allure & Co Events and get the Proposal-to-Wedding Pass, with 10% off wedding planning, a free planning session and more.
 enquiryType: Proposal
 hero:
@@ -10,10 +10,9 @@ hero:
   heading: The yes is
   headingItalic: just the beginning
   text: Plan your proposal with us and you'll receive the Proposal-to-Wedding Pass, our thank-you for letting us be part of your story. It follows you from the question to the "I do".
-  image: /images/img-018.jpg
+  image: /images/rose-heart.jpg
   imageAlt: Candlelit proposal with a floral heart
-  button: Plan my proposal
-intro: Most couples meet a new planner for every milestone. With the Pass, the planner who helped you ask the question is ready for everything that comes next, and you're rewarded for coming back.
+intro: With the Pass, the planner who helped you ask the question is ready for everything that comes next, and you're rewarded for coming back.
 benefits:
   - title: 10% off wedding planning
     text: On any of our wedding packages, from on-the-day coordination to full planning.
@@ -43,7 +42,7 @@ cta:
   image: /images/img-010.jpg
 ---
 {%- from "macros.njk" import hero as heroSection, faq as faqSection, cta as ctaSection -%}
-{{ heroSection(hero) }}
+{{ heroSection(hero, true, site.calendlyUrl) }}
 
 <section class="section">
   <div class="wrap narrow center reveal">

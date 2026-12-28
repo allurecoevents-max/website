@@ -1,17 +1,17 @@
 ---
 title: "Wedding planner or on-the-day coordinator: which do you need?"
+seoTitle: "Wedding Planner or On-the-Day Coordinator?"
 date: 2026-10-31
 category: Weddings
 subtitle: A simple guide for couples
 readTime: 5 minute read
 description: What a wedding planner and an on-the-day coordinator each do, and how to decide which one you need for your wedding.
 cardText: What each one does, and how to decide which you need.
-image: /images/img-010.jpg
-imageAlt: Ballroom reception with chandeliers and white florals
-intro: "“Do we need a wedding planner?” is one of the first questions most couples ask. The honest answer is: it depends on how much of the planning you want to do yourselves. Here's how to tell which kind of help is right for you."
+image: /images/journal-ceremony-aisle.jpg
+imageAlt: Outdoor ceremony aisle lined with flowers, leading to a stone archway
+intro: "“Do we need a wedding planner?” is a good question to ask early. The honest answer is: it depends on how much of the planning you want to do yourselves. Here's how to tell which kind of help is right for you."
 ctaHeading: Let's find the right fit for your wedding
-ctaButton: Book a free consultation
-ctaLink: /#packages
+ctaLink: /packages.html
 ctaLinkText: Compare packages
 ---
 ## What a full wedding planner does
@@ -60,4 +60,4 @@ Many couples want to plan their own wedding but would like an expert on hand to 
 
 ## Still not sure?
 
-That's exactly what our free consultation is for. We'll talk through your plans and your budget, and tell you honestly which level of help makes sense, even if it's the smallest one.
+That's exactly what our free consultation is for. We'll talk through your plans and your budget, and tell you honestly which level of help makes sense, even if it's the smallest one. You can also [compare our packages side by side](/packages.html), or read [what a wedding planner costs in London](/journal-wedding-planner-cost-london.html).

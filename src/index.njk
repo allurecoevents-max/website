@@ -2,8 +2,8 @@
 layout: base.njk
 permalink: /index.html
 ---
-{%- from "macros.njk" import hero, heading, gallery, reviews, faq, marquee -%}
-{{ hero(home.hero, false) }}
+{%- from "macros.njk" import hero, heading, gallery, reviews, faq, marquee, packageCards, styledGrid -%}
+{{ hero(home.hero, false, site.calendlyUrl) }}
 
 {{ marquee(["Weddings", "Proposals", "Engagements", "Bridal showers", "Baby showers", "Christenings", "Graduations", "Milestone birthdays"]) }}
 
@@ -94,7 +94,7 @@ permalink: /index.html
 <section class="section" id="about">
   <div class="wrap split">
     <div class="split__media reveal">
-      {% image home.founder.image, home.founder.imageAlt, "(max-width: 860px) 100vw, 560px" %}
+      {% image home.founder.image, home.founder.imageAlt, "(max-width: 860px) 100vw, 560px", "", true, "", "3/4" %}
       <div class="frame" aria-hidden="true"></div>
     </div>
     <div class="reveal">
@@ -102,8 +102,8 @@ permalink: /index.html
       <h2>{{ home.founder.heading }}</h2>
       {{ home.founder.text | paras | safe }}
       {% if home.founder.signature %}<p class="signature">{{ home.founder.signature }}</p>{% endif %}
-      <div class="btn-row" style="margin-top:1.6rem">
-        <a class="btn" href="#contact">{{ home.founder.button }}</a>
+      <div class="btn-row btn-row--links">
+        <a class="btn btn--ghost" href="/about.html">{{ home.founder.button or "Read our story" }}</a>
       </div>
     </div>
   </div>
@@ -150,36 +150,12 @@ permalink: /index.html
       <h2>{{ home.packages.heading }}</h2>
       <p class="lead">{{ home.packages.intro }}</p>
     </div>
-    <div class="packages">
-      {%- for p in home.packages.items %}
-      <article class="package{% if p.featured %} package--featured{% endif %} reveal">
-        {% if p.featured %}<span class="package__badge">Recommended</span>{% endif %}
-        <span class="package__tier">{{ p.tier }}</span>
-        <h3>{{ p.name }}</h3>
-        <p class="package__tag">{{ p.tagline }}</p>
-        <ul>
-          {%- for f in p.features %}<li>{{ f }}</li>{% endfor %}
-        </ul>
-        <a class="btn{% if not p.featured %} btn--ghost{% endif %}" href="#contact">{{ p.price or "Enquire for pricing" }}</a>
-      </article>
-      {%- endfor %}
-    </div>
-    {% if home.packages.pricingNote %}
+    {{ packageCards(home.packages, "#contact") }}
     <div class="pricing-note reveal">
       <span class="eyebrow">How pricing works</span>
-      <p>{{ home.packages.pricingNote }}</p>
-      {% if site.calendlyUrl %}<a class="text-link" href="{{ site.calendlyUrl }}" target="_blank" rel="noopener">Book a free call to get your quote</a>{% endif %}
+      {% if home.packages.pricingNote %}<p>{{ home.packages.pricingNote }}</p>{% endif %}
+      <a class="text-link" href="/packages.html">Compare the packages side by side</a>
     </div>
-    {% endif %}
-    {% if home.packages.addons.length %}
-    <div class="addons reveal">
-      <span class="eyebrow">{{ home.packages.addonsEyebrow }}</span>
-      <p class="lead narrow">{{ home.packages.addonsIntro }}</p>
-      <ul>
-        {%- for a in home.packages.addons %}<li>{{ a }}</li>{% endfor %}
-      </ul>
-    </div>
-    {% endif %}
   </div>
 </section>
 
@@ -206,16 +182,7 @@ permalink: /index.html
       <h2>{{ home.styled.heading }}</h2>
       {% if home.styled.intro %}<p class="lead">{{ home.styled.intro }}</p>{% endif %}
     </div>
-    <div class="styled">
-      {%- for s in home.styled.items %}
-      <a class="styled__item reveal" href="{{ s.link or '/#contact' }}">
-        <div class="styled__img">{% image s.image, s.alt, "(max-width: 700px) 100vw, 400px" %}</div>
-        <span class="styled__type">{{ s.type }}</span>
-        <h3>{{ s.title }}</h3>
-        <p>{{ s.text }}</p>
-      </a>
-      {%- endfor %}
-    </div>
+    {{ styledGrid(home.styled.items) }}
   </div>
 </section>
 {% endif %}
@@ -235,9 +202,10 @@ permalink: /index.html
     <span class="eyebrow">{{ home.instagram.eyebrow }}</span>
     <p class="insta__handle">{{ site.instagramHandle }}</p>
     <p class="lead">{{ home.instagram.text }}</p>
-    <div class="btn-row" style="justify-content:center">
+    <div class="btn-row btn-row--center">
       <a class="btn" href="{{ site.instagramUrl }}" target="_blank" rel="noopener">Follow on Instagram</a>
       <a class="btn btn--ghost" href="{{ site.tiktokUrl }}" target="_blank" rel="noopener">Follow on TikTok</a>
+      {% if site.pinterestUrl %}<a class="btn btn--ghost" href="{{ site.pinterestUrl }}" target="_blank" rel="noopener">Follow on Pinterest</a>{% endif %}
     </div>
   </div>
   {% if home.instagram.posts and home.instagram.posts.length %}
@@ -289,6 +257,9 @@ permalink: /index.html
         {%- endif %}
         <li><span>Instagram</span><a href="{{ site.instagramUrl }}" target="_blank" rel="noopener">{{ site.instagramHandle }}</a></li>
         <li><span>TikTok</span><a href="{{ site.tiktokUrl }}" target="_blank" rel="noopener">{{ site.tiktokHandle }}</a></li>
+        {%- if site.pinterestUrl %}
+        <li><span>Pinterest</span><a href="{{ site.pinterestUrl }}" target="_blank" rel="noopener">{{ site.pinterestHandle }}</a></li>
+        {%- endif %}
         <li><span>Based in</span>London, planning across the UK</li>
       </ul>
       {% if home.contact.review and home.contact.review.quote %}

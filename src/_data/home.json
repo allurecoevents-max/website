@@ -1,6 +1,6 @@
 {
   "seoTitle": "Allure & Co Events | London Proposal & Wedding Planner",
-  "seoDescription": "Allure & Co Events is a London proposal and wedding planner. One planner from the proposal to the wedding day, plus engagement parties, showers and celebrations across the UK. Book a free consultation.",
+  "seoDescription": "London proposal and wedding planner. One planner from the proposal to the wedding day, plus engagement parties, showers and celebrations across the UK. Book a free consultation.",
   "hero": {
     "eyebrow": "London proposals, showers & weddings",
     "heading": "From the proposal",
@@ -8,9 +8,9 @@
     "text": "One planner for every moment. Styled with editorial detail and planned down to the last minute, so you can be fully present on the day.",
     "image": "/images/img-010.jpg",
     "imageAlt": "Wedding reception styled with white florals and candlelight",
-    "button": "Book a free consultation",
-    "secondButton": "View packages",
-    "secondButtonLink": "#packages"
+    "button": "Send an enquiry",
+    "secondButton": "",
+    "secondButtonLink": ""
   },
   "trust": [
     "Free consultation",
@@ -28,12 +28,12 @@
     "eyebrow": "Your journey with us",
     "heading": "One planner,",
     "headingItalic": "every moment",
-    "intro": "Most couples meet a new planner for every milestone. With us, you keep the same one from the question to the 'I do', so we already know your story, your style and your favourite flowers.",
+    "intro": "A new planner for every milestone means telling your story from the beginning each time. With us, you keep the same one from the question to the 'I do', so we already know your story, your style and your favourite flowers.",
     "stages": [
       {
         "title": "The proposal",
         "text": "A surprise they'll never forget, designed around your story and set up while they're none the wiser.",
-        "image": "/images/img-018.jpg",
+        "image": "/images/rose-heart.jpg",
         "imageAlt": "Candlelit proposal with a floral heart",
         "link": "/proposals.html"
       },
@@ -72,9 +72,9 @@
     "heading": "Hello from the founder",
     "image": "/images/img-009.jpg",
     "imageAlt": "Watercolour tablescape with illustrated place cards",
-    "text": "My love for event planning was born from a deeply personal moment. After planning my own events and wedding, I realised something unexpected: I loved the planning even more than the day itself. That feeling told me everything I needed to know.\n\nNow I bring that same passion and obsessive attention to detail to every client. When you work with Allure & Co, you work with me personally, from our first call to your final dance. Based in London, I plan events across the UK and beyond, always with one goal: that you get to enjoy every single moment.",
+    "text": "After planning my own events and my own wedding, I realised something unexpected: I loved the planning even more than the day itself. That feeling told me everything I needed to know.\n\nWhen you work with Allure & Co, you work with me personally, from our first call to your final dance.",
     "signature": "",
-    "button": "Book a call with me"
+    "button": "Read our story"
   },
   "process": {
     "eyebrow": "The process",
@@ -132,12 +132,16 @@
   "packages": {
     "eyebrow": "Packages",
     "heading": "Choose your planning journey",
-    "intro": "Every event is unique, so every package is tailored. All enquiries start with a free consultation to find the right fit, and flexible payment plans are available.",
+    "intro": "Three levels of help, from the final weeks to the whole journey. Every one is tailored to you, and starts with a free consultation.",
+    "showPrices": false,
     "items": [
       {
         "tier": "Package one",
         "name": "Final Touch",
         "tagline": "You plan it, we bring it to life",
+        "bestFor": "your venue and suppliers are booked, and you want someone calm running the day.",
+        "fromPrice": "",
+        "priceNote": "",
         "price": "Enquire for pricing",
         "featured": false,
         "features": [
@@ -153,6 +157,9 @@
         "tier": "Package two",
         "name": "Signature",
         "tagline": "Guidance through every step",
+        "bestFor": "you enjoy planning, and want an expert beside you while you do it.",
+        "fromPrice": "",
+        "priceNote": "",
         "price": "Enquire for pricing",
         "featured": true,
         "features": [
@@ -167,6 +174,9 @@
         "tier": "Package three",
         "name": "Luxe",
         "tagline": "From first vision to final dance",
+        "bestFor": "you're short on time, or you'd love to hand the whole thing over.",
+        "fromPrice": "",
+        "priceNote": "",
         "price": "Enquire for pricing",
         "featured": false,
         "features": [
@@ -176,6 +186,42 @@
           "Full event design and coordination",
           "Full logistics management"
         ]
+      }
+    ],
+    "other": [
+      {
+        "name": "Proposal planning",
+        "tagline": "You bring the ring, we do the rest",
+        "text": "One private, personal moment, designed around your story and kept completely secret.",
+        "features": [
+          "Concept, location and private space booking",
+          "Florals, candles, signs and styling",
+          "A hidden photographer or videographer",
+          "Discreet setup and pack-down",
+          "The Proposal-to-Wedding Pass, included"
+        ],
+        "link": "/proposals.html",
+        "linkText": "See proposal planning",
+        "enquire": "Proposal",
+        "fromPrice": "",
+        "priceNote": ""
+      },
+      {
+        "name": "Showers & parties",
+        "tagline": "So the host enjoys the day too",
+        "text": "Baby showers, bridal showers, engagements, christenings, graduations and birthdays.",
+        "features": [
+          "Styling only, or full planning",
+          "Theme, colours and table details",
+          "Balloons, florals and backdrops",
+          "Cake, catering and supplier booking",
+          "Setup and pack-down"
+        ],
+        "link": "/celebrations.html",
+        "linkText": "See celebrations",
+        "enquire": "",
+        "fromPrice": "",
+        "priceNote": ""
       }
     ],
     "addonsEyebrow": "Add-ons & mini planning",
@@ -203,7 +249,7 @@
     "intro": "Real photos of setups we styled ourselves.",
     "items": [
       {
-        "image": "/images/img-018.jpg",
+        "image": "/images/rose-heart.jpg",
         "alt": "Rose and ivy heart arch with a neon Will you marry me sign, red heart balloons, candles and rose petals",
         "type": "Proposal",
         "title": "The rose heart",
@@ -256,7 +302,7 @@
   },
   "instagram": {
     "eyebrow": "Follow along",
-    "text": "Behind-the-scenes setups, planning tips and the little details, on Instagram and TikTok.",
+    "text": "Behind-the-scenes setups, planning tips and the little details, on Instagram, TikTok and Pinterest.",
     "posts": [
       { "image": "/images/insta-1.jpg", "link": "https://www.instagram.com/allurecoevents/reel/DZYIzQnRrMB/", "caption": "Proposal setup with a rose heart arch, candles and red balloons" },
       { "image": "/images/insta-2.jpg", "link": "https://www.instagram.com/allurecoevents/reel/DZYHJyDxFDN/", "caption": "Rooftop proposal dome with fairy lights and a candlelit path" },
@@ -299,10 +345,10 @@
     ]
   },
   "contact": {
-    "eyebrow": "Book a free consultation",
+    "eyebrow": "Send an enquiry",
     "heading": "Let's start planning",
     "text": "Tell us a little about your event and we'll get back to you within 24 hours to arrange your free, no-obligation consultation.",
-    "calendlyHeading": "Book your free consultation call",
+    "calendlyHeading": "Book your free call",
     "review": { "name": "", "event": "", "quote": "" }
   }
 }

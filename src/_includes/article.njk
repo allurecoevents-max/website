@@ -1,28 +1,53 @@
 ---
 layout: base.njk
 ---
-<article class="section">
+{%- from "macros.njk" import guide, bookButtons -%}
+{%- set parts = content | headings -%}
+<article class="section article">
   <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">/</span><a href="/journal.html">Journal</a><span aria-hidden="true">/</span><a href="/journal.html#{{ category | lower }}">{{ category }}</a>
+    </nav>
     <header class="article-head">
-      <span class="eyebrow">Journal · {{ category }}</span>
       <h1>{{ title }}</h1>
-      <p class="article-meta">{{ subtitle }}{% if readTime %} · {{ readTime }}{% endif %}</p>
+      <p class="article-sub">{{ subtitle }}</p>
+      <p class="article-meta">{% if page.date %}<time datetime="{{ page.date | isoDate }}">{{ page.date | niceDate }}</time>{% endif %}{% if readTime %} · {{ readTime }}{% endif %}</p>
     </header>
-    {% if image %}{% image image, imageAlt, "(max-width: 1000px) 100vw, 1000px", "article-cover", false %}{% endif %}
+    {% if image %}{% image image, imageAlt, "(max-width: 1000px) 100vw, 1000px", "article-cover", false, "16/9", "16/9" %}{% endif %}
     <div class="prose">
       {% if intro %}<p class="lead">{{ intro }}</p>{% endif %}
-      {{ content | safe }}
+      {% if parts.length > 3 %}
+      <nav class="contents" aria-label="In this guide">
+        <p class="contents__title">In this guide</p>
+        <ol>
+          {%- for h in parts %}<li><a href="#{{ h.id }}">{{ h.text | safe }}</a></li>{% endfor %}
+        </ol>
+      </nav>
+      {% endif %}
+      {{ content | headingIds | safe }}
 
       <div class="article-cta">
         <span class="eyebrow">{{ ctaEyebrow or "Free, no-obligation consultation" }}</span>
         <h2>{{ ctaHeading or "Let's start planning" }}</h2>
         {% if ctaText %}<p>{{ ctaText }}</p>{% endif %}
-        <div class="btn-row" style="justify-content:center">
-          <a class="btn" href="/#contact">{{ ctaButton or "Book a free consultation" }}</a>
-          {% if site.calendlyUrl %}<a class="btn btn--ghost" href="{{ site.calendlyUrl }}" target="_blank" rel="noopener">Book a 30-min call</a>{% endif %}
-          {% if ctaLink %}<a class="btn btn--ghost" href="{{ ctaLink }}">{{ ctaLinkText }}</a>{% endif %}
-        </div>
+        {{ bookButtons(site.calendlyUrl) }}
+        {% if ctaLink %}<p class="article-cta__more"><a class="text-link" href="{{ ctaLink }}">{{ ctaLinkText }}</a></p>{% endif %}
       </div>
     </div>
   </div>
 </article>
+
+<section class="section section--cream">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Journal</span>
+      <h2>Keep reading</h2>
+    </div>
+    <div class="guides guides--three">
+      {%- for post in collections.articles | moreGuides(page.url, category, relatedGuides) %}
+      {{ guide(post) }}
+      {%- endfor %}
+    </div>
+    <p class="guides__all reveal"><a class="text-link" href="/journal.html">See every guide</a></p>
+  </div>
+</section>

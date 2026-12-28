@@ -1,22 +1,21 @@
 ---
 title: Christmas & New Year proposals
 order: 1
-seoTitle: Christmas & New Year's Eve Proposal Planner London
+seoTitle: "Christmas & New Year Proposal Planner London"
 seoDescription: Plan a Christmas or New Year's Eve proposal in London. Candlelit setups, private suites, florals and a hidden photographer, all kept secret. Book a free consultation.
 hero:
   eyebrow: Christmas & New Year proposals · London
   heading: Ask them this
   headingItalic: Christmas
   text: Candlelight, fairy lights and the one question that makes the season unforgettable. We design and set up your Christmas or New Year's Eve proposal, and keep it completely secret.
-  image: /images/img-018.jpg
+  image: /images/rose-heart.jpg
   imageAlt: Candlelit proposal with a floral heart
-  button: Plan my Christmas proposal
 intro:
   eyebrow: Festive proposals
   heading: The most magical time
   headingItalic: to say yes
   text: |-
-    December is the most popular month of the year to propose, and it's easy to see why. The city is lit up, families are together and there's a feeling of celebration everywhere. It's also the busiest time for venues, florists and photographers, so the earlier you plan, the more choice you have.
+    December is the most popular month of the year to propose, and it's easy to see why. The city is lit up, families are together and there's a feeling of celebration everywhere. It's also a busy time for venues, florists and photographers, so the earlier you plan, the more choice you have.
 
     Tell us about your partner and your story, and we'll design a proposal around it: a candlelit room waiting at home after a winter walk, a private hotel suite with roses and fairy lights, or a midnight surprise as the New Year arrives. We handle the setup, the timing and the little details, so all you have to do is ask.
   image: /images/img-014.jpg
@@ -24,7 +23,7 @@ intro:
 steps:
   eyebrow: How it works
   heading: Your festive proposal, step by step
-  intro: Most Christmas proposals come together in two to four weeks. Here's what happens.
+  intro: Here's what happens, from your first message to the yes.
   items:
     - title: A secret first call
       text: We talk through your partner, your story, your budget and the date. Only ever with you.
@@ -66,7 +65,7 @@ faq:
     - question: How late can I book a Christmas proposal?
       answer: We recommend booking by early December, as venues, florists and photographers get busy quickly. If your date is closer, get in touch anyway and we'll tell you honestly what's possible.
     - question: Can you plan a proposal on Christmas Day or New Year's Eve?
-      answer: Yes. Christmas Day and New Year's Eve are our most requested dates, and some venues and suppliers charge more for them. We'll go through the options and costs in your free consultation.
+      answer: Yes. Some venues and suppliers charge more for Christmas Day and New Year's Eve, and some close. We'll go through the options and costs in your free consultation.
     - question: Can the proposal be at home?
       answer: Absolutely. Home proposals are some of the most personal. We'll set everything up while you're out, then you bring your partner home to the surprise.
     - question: What happens after the yes?
@@ -74,6 +73,5 @@ faq:
 cta:
   heading: Planning to ask this Christmas?
   text: Tell us your idea and we'll reply within 24 hours.
-  button: Plan my Christmas proposal
   image: /images/img-010.jpg
 ---

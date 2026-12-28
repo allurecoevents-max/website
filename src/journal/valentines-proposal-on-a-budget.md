@@ -1,5 +1,6 @@
 ---
 title: "How to plan a beautiful Valentine's proposal on a budget"
+seoTitle: "Valentine's Proposal on a Budget, London"
 date: 2026-11-24
 category: Proposals
 subtitle: Where to spend, where to save, and what really matters
@@ -12,7 +13,6 @@ intro: A proposal doesn't need a huge budget to be unforgettable. What your part
 ctaEyebrow: Planning a Valentine's proposal?
 ctaHeading: Let's make it unforgettable
 ctaText: Tell us your idea and your budget. We'll suggest what's possible and reply within 24 hours.
-ctaButton: Plan my proposal
 ctaLink: /valentines-proposals-london.html
 ctaLinkText: Valentine's proposals
 ---
@@ -22,7 +22,7 @@ Before you look at a single venue, decide on one number you're comfortable with,
 
 ## Avoid the 14 February premium
 
-Restaurants, hotels and florists are at their busiest on Valentine's Day itself, and some charge more for it. Proposing on the 13th, the weekend before or the weekend after can feel just as romantic, with more choice and calmer suppliers. Your partner will still know exactly why you chose that week.
+Restaurants, hotels and florists are very busy on Valentine's Day itself, and some charge more for it. Proposing on the 13th, the weekend before or the weekend after can feel just as romantic, with more choice and calmer suppliers. Your partner will still know exactly why you chose that week.
 
 ## Where it's worth spending
 
@@ -34,7 +34,7 @@ Restaurants, hotels and florists are at their busiest on Valentine's Day itself,
 
 - **Propose at home.** A living room transformed with candles, petals and flowers is personal, private and free of venue fees.
 - **Use a place that's free to visit.** A favourite park, the spot where you first met or a quiet garden at golden hour. Check the rules on decorations and permits first.
-- **Seasonal flowers.** Roses are at their most expensive in February. Seasonal flowers like tulips, ranunculus and anemones look beautiful and often cost less.
+- **Seasonal flowers.** Roses usually cost more in the run-up to Valentine's Day. Seasonal flowers like tulips, ranunculus and anemones look beautiful and often cost less.
 - **Dinner afterwards at home.** Book a private chef or order from your favourite restaurant instead of a fixed Valentine's menu.
 
 ## Simple ideas that still feel special
@@ -47,7 +47,7 @@ Restaurants, hotels and florists are at their busiest on Valentine's Day itself,
 
 ## Plan early
 
-Whatever your budget, the earlier you plan, the more you save. Four to six weeks ahead gives you the best choice of photographers and flowers, and time to compare prices. Last-minute bookings around Valentine's Day almost always cost more.
+Whatever your budget, the earlier you plan, the more you save. Four to six weeks ahead gives you the best choice of photographers and flowers, and time to compare prices. Last-minute bookings around Valentine's Day can cost more. For the planning itself, our [step-by-step guide to a surprise proposal](/journal-surprise-proposal-london.html) takes you from the idea to the day.
 
 ## Should you hire a planner?
 

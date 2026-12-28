@@ -3,7 +3,7 @@ title: Proposals
 order: 2
 enquiryType: Proposal
 cardText: A private, unforgettable moment they'll say yes to, styled and kept secret.
-cardImage: /images/img-018.jpg
+cardImage: /images/rose-heart.jpg
 cardImageAlt: Candlelit proposal setup with a floral heart
 seoTitle: Proposal Planner London
 seoDescription: Surprise proposal planning in London and across the UK. Venue, styling, florals and a hidden photographer, all kept secret. Book a free consultation.
@@ -12,9 +12,8 @@ hero:
   heading: The moment they
   headingItalic: say yes
   text: Private, personal and completely secret. We design and set up a proposal they'll remember for the rest of their lives.
-  image: /images/img-018.jpg
+  image: /images/rose-heart.jpg
   imageAlt: Candlelit indoor proposal with a floral heart arch
-  button: Plan my proposal
 intro:
   eyebrow: Proposal planning
   heading: You bring the ring,
@@ -53,7 +52,7 @@ included:
     - Discreet setup and pack-down
     - A detailed plan so the timing is perfect
 gallery:
-  - image: /images/img-018.jpg
+  - image: /images/rose-heart.jpg
     alt: Floral heart proposal setup
     size: wide
   - image: /images/img-007.jpg
@@ -90,6 +89,5 @@ faq:
 cta:
   heading: Let's plan the perfect moment
   text: Tell us your idea and we'll reply within 24 hours.
-  button: Plan my proposal
   image: /images/img-010.jpg
 ---

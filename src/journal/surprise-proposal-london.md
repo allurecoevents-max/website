@@ -6,13 +6,12 @@ subtitle: A step-by-step guide
 readTime: 6 minute read
 description: A step-by-step guide to planning a surprise proposal in London, covering the setting, the date, a rain plan, a photographer and keeping it secret.
 cardText: A step-by-step guide, from choosing the setting to keeping the secret.
-image: /images/img-018.jpg
-imageAlt: Candlelit proposal setup with a floral heart
+image: /images/journal-blossom-walkway.jpg
+imageAlt: Walkway lined with white blossom trees and candles
 intro: "You've got the ring, or you're about to. Now comes the part that keeps people up at night: how do you actually ask? Here's how we plan proposals in London, step by step, so the moment feels effortless and stays a secret."
 ctaEyebrow: Planning a proposal?
 ctaHeading: Let's make it unforgettable
 ctaText: Tell us your idea and we'll reply within 24 hours with a free, no-obligation consultation.
-ctaButton: Plan my proposal
 ctaLink: /proposals.html
 ctaLinkText: Our proposal service
 ---
@@ -70,3 +69,5 @@ Most surprises are spoiled by small things: a shared calendar, a bank notificati
 ## 8. Then, just be present
 
 On the day, the only job you should have is the question. That's exactly what a proposal planner is for: we find the place, style it, coordinate the photographer and handle the setup and pack-down, so all you have to do is ask.
+
+Planning around a special date? We have ideas for [Christmas and New Year](/journal-christmas-proposal-ideas-london.html) and for [Valentine's Day](/journal-valentines-proposal-ideas-london.html). Or hand the whole thing to us: see [how we plan proposals](/proposals.html).

@@ -13,7 +13,6 @@ hero:
   text: Baby showers, bridal showers, christenings, graduations and birthdays, styled with the same care we give a wedding.
   image: /images/img-016.jpg
   imageAlt: Bridal shower table styled with florals
-  button: Plan my celebration
 intro:
   eyebrow: Celebrations
   heading: Every milestone deserves
@@ -22,7 +21,7 @@ intro:
 steps:
   eyebrow: How it works
   heading: Your celebration, step by step
-  intro: Most showers and parties come together in four to eight weeks. Here's what happens.
+  intro: Here's what happens, from your first message to the day itself.
   items:
     - title: A quick call
       text: Tell us who it's for, the date, the number of guests and the feeling you want.
@@ -41,7 +40,7 @@ types:
     imageAlt: Pastel shower table with balloons and florals
   - title: Bridal showers & engagements
     text: A beautiful start to the wedding journey with the people who matter most.
-    image: /images/img-018.jpg
+    image: /images/rose-heart.jpg
     imageAlt: Rose heart arch with candles and red balloons
   - title: Christenings
     text: Meaningful, family-centred celebrations for your little one.
@@ -75,6 +74,5 @@ included:
 cta:
   heading: Let's celebrate together
   text: Tell us about your event and we'll reply within 24 hours.
-  button: Plan my celebration
   image: /images/img-010.jpg
 ---

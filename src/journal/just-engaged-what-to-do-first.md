@@ -1,5 +1,6 @@
 ---
 title: "Just engaged? What to do first (and what can wait)"
+seoTitle: "Just Engaged? What to Do First"
 date: 2026-12-01
 category: Weddings
 subtitle: A calm first-month plan for newly engaged couples in London
@@ -12,7 +13,6 @@ intro: Congratulations! Lots of couples get engaged over Christmas and New Year,
 ctaEyebrow: Newly engaged?
 ctaHeading: Start your planning calmly
 ctaText: Book a free consultation and we'll map out your first steps together, at your pace. We reply within 24 hours.
-ctaButton: Book a free call
 ctaLink: /weddings.html
 ctaLinkText: Wedding planning
 ---
@@ -36,13 +36,13 @@ These three decisions shape almost everything else, so have them together before
 
 ## Week 4: dates and a shortlist
 
-- **Pick a season and two or three possible dates.** Popular London venues and Saturdays in summer often book well over a year ahead, so flexibility helps. A Friday, a Sunday or a winter date can open up more choice and better value.
-- **Shortlist three venues.** Look at capacity, location for your guests, what's included and whether they allow your own suppliers. Then visit your favourites in person.
+- **Pick a season and two or three possible dates.** Popular London venues and summer Saturdays can book up a year or more ahead, so flexibility helps. A Friday, a Sunday or a winter date can open up more choice and better value.
+- **Shortlist three venues.** Look at capacity, location for your guests, what's included and whether they allow your own suppliers. Then visit your favourites in person. Our guide to [choosing a wedding venue in London](/journal-choose-wedding-venue-london.html) has the questions to ask.
 - **Book the venue first.** Most other bookings (photographer, caterer, florist) depend on your date and venue, so this is the one to secure before anything else.
 
 ## What can safely wait
 
-- **The dress or suit.** Usually something to start looking at around nine to twelve months before, not in week one.
+- **The dress or suit.** Dresses are usually ordered around six to nine months before the wedding, so start looking a little before that, not in week one.
 - **Favours, signage and small details.** These come much later, once the big pieces are in place.
 - **The final guest list.** Your rough number is enough for now.
 - **Wedding Instagram-scrolling at midnight.** Save ideas to one Pinterest board, then step away. Inspiration is more useful once you know your venue and budget.

@@ -8,15 +8,14 @@ hero:
   heading: Make this Valentine's
   headingItalic: the one
   text: Roses, candlelight and a question they'll never forget. We design and set up your Valentine's Day proposal in London, and keep every detail secret.
-  image: /images/img-018.jpg
+  image: /images/rose-heart.jpg
   imageAlt: Candlelit proposal with a floral heart
-  button: Plan my Valentine's proposal
 intro:
   eyebrow: Valentine's proposals
   heading: The most romantic day
   headingItalic: of the year
   text: |-
-    Valentine's Day is one of the busiest days of the year for proposals in London. Restaurants are fully booked, florists are at full stretch and the best photographers are reserved weeks ahead. Planning early is the difference between a moment that feels yours and one that feels rushed.
+    Valentine's Day is a favourite day to propose, and a busy one for London's restaurants, florists and photographers. Planning early is the difference between a moment that feels yours and one that feels rushed.
 
     We start with your story. Then we find the setting, design the styling and plan the timing, whether that's a rooftop dome with city views, a private dining room filled with roses or a quiet garden at golden hour. On the day we set everything up, hide the photographer and handle any surprises, so all you have to do is ask.
   image: /images/img-014.jpg
@@ -64,7 +63,7 @@ faq:
   heading: Good to know
   items:
     - question: When should I book a Valentine's proposal?
-      answer: Four to six weeks ahead is ideal, so early January at the latest. 14 February books up quickly, so if you're flexible, the days just before or after are calmer and often easier to plan.
+      answer: Four to six weeks ahead is ideal, so early January at the latest. 14 February is a busy night, so if you're flexible, the days just before or after are calmer and often easier to plan.
     - question: Is it cheaper to propose on a day other than 14 February?
       answer: Often, yes. Some venues and suppliers charge more on the day itself. We'll show you the options either side in your free consultation.
     - question: Can you keep it secret if we live together?
@@ -74,6 +73,5 @@ faq:
 cta:
   heading: Planning to ask this Valentine's?
   text: Tell us your idea and we'll reply within 24 hours.
-  button: Plan my Valentine's proposal
   image: /images/img-010.jpg
 ---

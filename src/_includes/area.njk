@@ -2,7 +2,7 @@
 layout: base.njk
 ---
 {%- from "macros.njk" import hero as heroSection, split, included as includedSection, reviews as reviewsSection, faq as faqSection, cta as ctaSection -%}
-{{ heroSection(hero) }}
+{{ heroSection(hero, true, site.calendlyUrl) }}
 
 {% call split(intro, true) %}
   {% if towns and towns.length %}
