@@ -283,9 +283,12 @@
     const src = has ? state.picture : picUrl(v, 1100, 825);
     if (img.getAttribute("src") !== src) img.src = src;
     img.alt = has ? `A preview of your ${occ.label.toLowerCase()}` : `${v.label}`;
+    cap.hidden = fresh; // nothing over the picture, so they can see all of it
     cap.textContent = has ? (fresh ? "Your event" : "Your last design") : `${occ.label} · ${v.label}`;
     btn.textContent = has ? "Create it again ✨" : "Create my event ✨";
     btn.disabled = busy;
+    $("dz-board").classList.toggle("has-picture", has);
+    $("dz-see").hidden = !has;
     if (!busy) note.textContent = !has ? "Make your choices, then press Create to see your event come to life." : fresh ? "An AI preview of your design. Your real event is styled by us, just for you." : "You've changed your choices. Press Create to update the picture.";
     $("dz-picture").value = !has ? "Not created" : state.picture.startsWith("data:") ? (fresh ? "Created on the website for this design" : "Created for an earlier version of this design") : state.picture;
   }
@@ -324,6 +327,34 @@
     } finally { clearInterval(tick); load.hidden = true; }
   }
   if ($("dz-create")) $("dz-create").addEventListener("click", createEvent);
+
+  /* The whole venue, full screen, next to a list of everything they chose */
+  const viewer = $("dz-view");
+  function openViewer() {
+    if (!viewer || !viewer.showModal || !state.picture) return;
+    // If they've changed their choices since the picture was made, list what is in the picture, not the new choices
+    let d = state;
+    if (state.picFor) try { d = JSON.parse(state.picFor); } catch (e) {}
+    const occ = byId(D.occasions, d.occasion), bd = byId(D.backdrops, d.backdrop);
+    $("dz-view-img").src = state.picture;
+    $("dz-view-img").alt = `A preview of your ${occ.label.toLowerCase()} in the whole venue`;
+    $("dz-view-title").textContent = `${occ.label}, ${d.guests} guest${d.guests > 1 ? "s" : ""}`;
+    $("dz-view-list").replaceChildren(...[
+      byId(D.venues, d.venue).label, byId(D.palettes, d.palette).label,
+      `${byId(D.flowerLevels, d.level).label} ${byId(D.flowers, d.flower).label.toLowerCase()}`,
+      byId(D.tables, d.table).label, byId(D.chairs, d.chair).label, bd.id === "none" ? "" : bd.label,
+      ...(d.extras || []).map((id) => byId(D.extras, id).label)
+    ].filter(Boolean).map((t) => el("li", "", t)));
+    viewer.showModal();
+    viewer.scrollTop = 0;
+  }
+  if (viewer) {
+    $("dz-see").addEventListener("click", openViewer);
+    $("dz-event-img").addEventListener("click", openViewer);
+    $("dz-view-close").addEventListener("click", () => viewer.close());
+    $("dz-view-send").addEventListener("click", () => viewer.close());
+    viewer.addEventListener("click", (e) => { if (e.target === viewer) viewer.close(); });
+  }
 
   function renderBoard() {
     const board = $("dz-board");

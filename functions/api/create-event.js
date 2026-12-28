@@ -65,14 +65,20 @@ function buildPrompt(d) {
   const guests = Math.max(occ.minGuests, Math.min(occ.maxGuests, parseInt(d.guests, 10) || occ.defaultGuests));
   const extras = (Array.isArray(d.extras) ? d.extras : []).map((x) => EXTRA[x]).filter(Boolean).slice(0, 6);
   const scale = guests <= 2 ? "an intimate set-up for two" : guests <= 30 ? `an intimate set-up for ${guests} guests` : `a set-up for ${guests} guests`;
-  // Small events: one table only, framed close, so the model doesn't fill the room with extra tables.
-  const view = guests <= 2
-    ? "A single small table set for exactly two people is the only table in the space, framed close so the table and its styling fill the picture."
-    : guests <= 12
-      ? `One single table set for ${guests} guests is the only table in the space, framed to show that table and its styling.`
-      : "Wide-angle view of the whole room.";
+  // The customer should see the whole venue with everything they chose in it (owner, 28 Dec 2026), so the view comes first.
+  // Kept short: a long description gets cut off at the end by the picture maker.
+  const inside = d.venue === "garden" || d.venue === "rooftop" ? "with the whole floor and everything around it in view" : "floor to ceiling and wall to wall";
+  const shot = `Very wide-angle photograph of the whole venue, taken from the entrance and standing well back: ${VENUE[d.venue] || VENUE.ballroom}, ${inside}.`;
+  // Small events: one table only, so the model doesn't fill the room with extra tables.
+  const view = d.table === "lounge" ? "All of the furniture is in view, with space around it."
+    : guests <= 2
+      ? "The single small table for two stands in the middle and is the only table, with open floor all around it."
+      : guests <= 12
+        ? `That one table stands in the middle and is the only table, with open floor around it.`
+        : "All of the tables are in view, from front to back.";
   return [
-    `Professional event photography of a beautifully styled ${occ.label.toLowerCase()}, ${scale}, in ${VENUE[d.venue] || VENUE.ballroom}.`,
+    shot,
+    `Professional event photography of a beautifully styled ${occ.label.toLowerCase()}, ${scale}.`,
     `Colour palette: ${PALETTE[d.palette] || PALETTE["blush-sage"]}.`,
     d.table === "lounge" ? `Furniture: ${TABLE.lounge}.`
       : guests <= 12
@@ -80,11 +86,11 @@ function buildPrompt(d) {
         ? `Exactly one ${(TABLE[d.table] || TABLE.round).replace(/^(round|long banquet) tables/, (m, k) => `${k} table`)}, with exactly ${guests} ${CHAIR[d.chair] || CHAIR.chiavari} around it.`
         : `${TABLE[d.table] || TABLE.round} with ${CHAIR[d.chair] || CHAIR.chiavari}.`,
     `${LEVEL[d.level] || LEVEL.lush} centrepieces of ${FLOWER[d.flower] || FLOWER.roses} in the palette colours.`,
-    BACKDROP[d.backdrop] || "",
-    extras.length ? `Also: ${extras.join(", ")}.` : "",
+    BACKDROP[d.backdrop] ? `${BACKDROP[d.backdrop]} It stands at the far end, in full view.` : "",
+    extras.length ? `Also in view: ${extras.join(", ")}.` : "",
     view,
     // This model has no negative prompt, so describe what should be there: plain, unbranded surfaces.
-    "Luxury London event styling, warm and inviting lighting, photorealistic, magazine quality, before guests arrive, no people. Plain blank walls and clean unbranded surfaces, with no signs, lettering or logos anywhere.",
+    "Grand, luxurious London event styling, warm and inviting lighting, photorealistic, magazine quality, before guests arrive, no people. Plain blank walls and clean unbranded surfaces, with no signs, lettering or logos anywhere.",
   ].filter(Boolean).map((s) => s[0].toUpperCase() + s.slice(1)).join(" ");
 }
 

@@ -45,6 +45,7 @@ description: Design your proposal, party, shower or wedding online. Choose your 
         </div>
         <div class="dz__eventbar">
           <button type="button" class="btn dz__create" id="dz-create">Create my event ✨</button>
+          <button type="button" class="btn btn--ghost dz__see" id="dz-see" hidden>See the whole venue</button>
           <p class="dz__eventnote" id="dz-event-note" role="status"></p>
         </div>
       </div>
@@ -62,6 +63,22 @@ description: Design your proposal, party, shower or wedding online. Choose your 
       </div>
       <p class="dz__credit">{{ designer.photoNote }}</p>
     </aside>
+
+    <dialog class="dz-view" id="dz-view" aria-labelledby="dz-view-title">
+      <div class="dz-view__in" tabindex="-1" autofocus>
+        <img id="dz-view-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+        <div class="dz-view__side">
+          <span class="eyebrow">Your event</span>
+          <h2 id="dz-view-title"></h2>
+          <ul id="dz-view-list"></ul>
+          <p class="dz__note">This is an AI preview of your design. Your real event is styled by us, just for you.</p>
+          <div class="dz-view__btns">
+            <a class="btn" href="#dz-send" id="dz-view-send">Send my design</a>
+            <button type="button" class="btn btn--ghost" id="dz-view-close">Close</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
 
     <div class="dz__steps">
       <fieldset class="dz__step" id="dz-step-occasion">

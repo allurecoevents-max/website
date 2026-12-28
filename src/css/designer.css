@@ -97,6 +97,28 @@
 .dz__create:disabled { opacity: .6; cursor: wait; }
 .dz__eventnote { margin: 0; flex: 1; min-width: 200px; font-size: .88rem; color: var(--ink-soft); line-height: 1.45; }
 
+/* Once their picture is made, show all of it. The picture is square, so nothing is trimmed off the ceiling or the floor. */
+.dz__event.has-picture .dz__eventimg { aspect-ratio: 1; max-height: calc(100vh - 340px); min-height: 340px; width: 100%; background: var(--cream); }
+.dz__eventcap[hidden] { display: none; }
+.dz__event.has-picture .dz__eventimg img { object-fit: contain; cursor: zoom-in; }
+.dz__see[hidden] { display: none; }
+.dz-view { width: min(1240px, 94vw); max-width: none; max-height: 94vh; margin: auto; padding: 0; border: 0; background: var(--ivory); color: var(--ink); overflow: auto; }
+.dz-view::backdrop { background: rgba(20, 16, 13, .82); }
+.dz-view__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); }
+.dz-view__in > img { display: block; width: 100%; height: min(94vh, 900px); object-fit: contain; background: var(--cream); }
+.dz-view__in:focus { outline: none; }
+.dz-view__side { padding: clamp(22px, 3vw, 40px); align-self: center; }
+.dz-view h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); margin: .3em 0 .6em; }
+.dz-view ul { list-style: none; margin: 0 0 18px; padding: 0; }
+.dz-view li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.dz-view__btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+@media (max-width: 900px) {
+  .dz__event.has-picture .dz__eventimg { max-height: none; min-height: 0; }
+  .dz-view { width: 100vw; max-height: 100dvh; margin: 0 auto; }
+  .dz-view__in { grid-template-columns: minmax(0, 1fr); }
+  .dz-view__in > img { height: auto; aspect-ratio: 1; }
+}
+
 /* Photos on option cards */
 .dz__thumb { display: block; width: calc(100% + 28px); max-width: none; margin: -12px -14px 8px; aspect-ratio: 36 / 26; height: auto; object-fit: cover; background: var(--cream); }
 .dz__thumb--none { background: repeating-linear-gradient(45deg, var(--cream), var(--cream) 8px, var(--ivory) 8px, var(--ivory) 16px); }
