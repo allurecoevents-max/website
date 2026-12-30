@@ -200,7 +200,7 @@
 <div class="styled">
   {%- for s in items %}
   <a class="styled__item reveal" href="{{ s.link or '/#contact' }}">
-    <div class="styled__img">{% image s.image, s.alt, "(max-width: 700px) 100vw, 400px", "", true, "", "3/4" %}</div>
+    <div class="styled__img">{% if loop.first %}{% image s.image, s.alt, "(max-width: 700px) 92vw, 400px", "", true, "", "3/4" %}{% else %}{% image s.image, s.alt, "(max-width: 700px) 46vw, 400px", "", true, "", "3/4" %}{% endif %}</div>
     <span class="styled__type">{{ s.type }}</span>
     <h3>{{ s.title }}</h3>
     <p>{{ s.text }}</p>

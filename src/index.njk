@@ -37,7 +37,7 @@ permalink: /index.html
       {%- for st in home.journey.stages %}
       <li class="journey__item reveal">
         <a href="{{ st.link or '#contact' }}">
-          <div class="journey__img">{% image st.image, st.imageAlt, "(max-width: 960px) 50vw, 300px", "", true, "3/4", "4/5" %}</div>
+          <div class="journey__img">{% image st.image, st.imageAlt, "(max-width: 960px) 50vw, 300px", "", true, "3/4", "4/5", "46vw" %}</div>
           <h3>{{ st.title }}</h3>
           <p>{{ st.text }}</p>
         </a>

@@ -87,8 +87,8 @@ export default function (eleventyConfig) {
     return { srcset: srcset.join(", "), width: w, height: h };
   };
 
-  // {% image photo, "description", "sizes", "class", lazy, "4/5 on phones", "3/4 everywhere" %}
-  eleventyConfig.addShortcode("image", (src, alt = "", sizes = "100vw", cls = "", lazy = true, phoneRatio = "", ratio = "") => {
+  // {% image photo, "description", "sizes", "class", lazy, "4/5 on phones", "3/4 everywhere", "50vw: its width on phones" %}
+  eleventyConfig.addShortcode("image", (src, alt = "", sizes = "100vw", cls = "", lazy = true, phoneRatio = "", ratio = "", phoneSizes = "100vw") => {
     if (!src) return "";
     const attrs = [
       cls && `class="${cls}"`,
@@ -100,7 +100,7 @@ export default function (eleventyConfig) {
     const phone = phoneRatio && copies(src, phoneRatio);
     return (
       `<picture>` +
-      (phone ? `<source media="(max-width: 860px)" type="image/webp" srcset="${phone.srcset}" sizes="100vw">` : "") +
+      (phone ? `<source media="(max-width: 860px)" type="image/webp" srcset="${phone.srcset}" sizes="${phoneSizes}">` : "") +
       `<source type="image/webp" srcset="${main.srcset}" sizes="${sizes}">` +
       `<img src="${escapeHtml(src)}" width="${main.width}" height="${main.height}" ${attrs}></picture>`
     );
