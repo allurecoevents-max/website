@@ -18,8 +18,8 @@ intro:
     Kent has more than its share of castles, and several of them hold weddings. They're beautiful, but most are open to visitors in the day, so when you can arrive, set up and have the place to yourselves really matters.
     
     We ask those questions before you book, then build the day around the answers.
-  image: /images/journal-ceremony-aisle.jpg
-  imageAlt: "Outdoor ceremony aisle lined with flowers, leading to a stone archway"
+  image: /images/img-010.jpg
+  imageAlt: "Draped ballroom with crystal chandeliers and white flowers"
 venues:
   heading: "Three Kent castles to look at"
   intro: "Each one suits a different size of wedding."

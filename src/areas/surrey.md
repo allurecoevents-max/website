@@ -8,8 +8,8 @@ hero:
   heading: "Wedding and event planner"
   headingItalic: "in Surrey"
   text: "We find the place, book the suppliers and run the day, from Guildford to Egham."
-  image: /images/journal-blossom-walkway.jpg
-  imageAlt: "Walkway lined with white blossom trees and candles"
+  image: /images/journal-ceremony-aisle.jpg
+  imageAlt: "Outdoor ceremony aisle lined with flowers, leading to a stone archway"
 intro:
   eyebrow: "Planning in Surrey"
   heading: "Planning a wedding"
