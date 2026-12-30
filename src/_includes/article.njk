@@ -11,7 +11,7 @@ layout: base.njk
     <header class="article-head">
       <h1>{{ title }}</h1>
       <p class="article-sub">{{ subtitle }}</p>
-      <p class="article-meta">{% if page.date %}<time datetime="{{ page.date | isoDate }}">{{ page.date | niceDate }}</time>{% endif %}{% if readTime %} · {{ readTime }}{% endif %}</p>
+      <p class="article-meta">{% if page.date %}<time datetime="{{ page.date | isoDate }}">{{ page.date | niceDate }}</time>{% endif %}{% if readTime %} · {{ readTime }}{% endif %}<br>By {{ site.name }}{% if checked %} · Rules checked {{ checked }}{% endif %}</p>
     </header>
     {% if image %}{% image image, imageAlt, "(max-width: 1000px) 100vw, 1000px", "article-cover", false, "16/9", "16/9" %}{% endif %}
     <div class="prose">

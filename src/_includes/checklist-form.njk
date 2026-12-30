@@ -1,0 +1,22 @@
+{#- Free wedding checklist: visitors leave their email and get the PDF straight away. -#}
+<section class="section guide-band">
+  <div class="wrap guide">
+    <div class="guide__text reveal">
+      <span class="eyebrow">{{ home.checklist.eyebrow }}</span>
+      <h2>{{ home.checklist.heading }}</h2>
+      <p>{{ home.checklist.text }}</p>
+    </div>
+    <form class="inline-form guide__form reveal" action="https://formspree.io/f/{{ site.formspreeId }}" method="POST" data-ajax data-success="/thank-you.html?checklist=1">
+      <input type="hidden" name="_subject" value="Checklist download request">
+      <input type="hidden" name="page" value="{{ page.url }}">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="hp" for="cl-name">First name</label>
+      <input id="cl-name" type="text" name="firstName" placeholder="First name" required autocomplete="given-name">
+      <label class="hp" for="cl-email">Email</label>
+      <input id="cl-email" type="email" name="email" placeholder="Email address" required autocomplete="email">
+      <button class="btn" type="submit">{{ home.checklist.button }}</button>
+      <p class="form-status" role="status"></p>
+      <p class="form-note">We'll only use your email to follow up about your plans. See our <a href="/privacy.html">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>

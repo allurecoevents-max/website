@@ -11,17 +11,17 @@ imageAlt: Red room with a large red floral arrangement and candles
 intro: Valentine's Day is made for romance, which is exactly why so many people choose it to propose. It's also a busy night for London's restaurants and hotels, so the best Valentine's proposals are planned well ahead and feel personal rather than predictable. Here's how to get it right in London.
 ctaEyebrow: Planning a Valentine's proposal?
 ctaHeading: Let's start planning now
-ctaText: Tell us your idea and we'll reply within 24 hours.
+ctaText: The first call is free, and we only ever contact you.
 ctaLink: /proposals.html
 ctaLinkText: Our proposal service
 ---
 ## Why book early
 
-Restaurants, hotels, florists and photographers are all busy around 14 February, and roses usually cost more in the run-up to it. Planning early means you get the setting, the flowers and the photographer you actually want.
+Restaurants, hotels, florists and photographers are all busy around 14 February. Planning early means you get the setting, the flowers and the photographer you actually want.
 
 ## 1. A private room, not a busy restaurant
 
-A crowded restaurant on Valentine's night is noisy and public, and the next table is probably proposing too. A private dining room, or a restaurant booked for an early or late sitting, gives you the same romance with none of the audience.
+A crowded restaurant on Valentine's night is noisy and public, and you may not be the only ones proposing. A private dining room, or a restaurant booked for an early or late sitting, gives you the same romance with none of the audience.
 
 ## 2. A candlelit suite with a city view
 
@@ -37,7 +37,7 @@ Go back to where it all started: the restaurant, the bar or the walk from your f
 
 ## 5. At home, transformed
 
-Come home to a living room you don't recognise: hundreds of candles, petals, flowers and a personalised sign. Relaxed, private and you can celebrate in your pyjamas afterwards.
+Come home to a living room you don't recognise: LED candles, petals, flowers and a personalised sign. Relaxed, private and you can celebrate in your pyjamas afterwards.
 
 ## 6. Propose on a different day
 

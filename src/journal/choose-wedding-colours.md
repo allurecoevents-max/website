@@ -11,7 +11,7 @@ imageAlt: Watercolour tablescape with illustrated place cards
 intro: Your colours tie everything together, from the flowers and tablescapes to the invitations and what everyone wears. Choosing them can feel surprisingly hard, so here's a simple method, plus palette ideas for every season.
 ctaEyebrow: Want help with your colours?
 ctaHeading: Let's design your day together
-ctaText: Tell us about your plans and the colours you love, and we'll reply within 24 hours.
+ctaText: Tell us about your plans and the colours you love. The first call is free.
 ctaLink: /weddings.html
 ctaLinkText: Our wedding planning
 ---

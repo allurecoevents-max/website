@@ -1,6 +1,6 @@
 ---
 title: "Wedding planner or on-the-day coordinator: which do you need?"
-seoTitle: "Wedding Planner or On-the-Day Coordinator?"
+seoTitle: "Wedding Planner or Coordinator?"
 date: 2026-10-31
 category: Weddings
 subtitle: A simple guide for couples

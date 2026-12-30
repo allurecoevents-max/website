@@ -1,25 +1,27 @@
 ---
 title: Christmas & New Year proposals
 order: 1
-seoTitle: "Christmas & New Year Proposal Planner London"
-seoDescription: Plan a Christmas or New Year's Eve proposal in London. Candlelit setups, private suites, florals and a hidden photographer, all kept secret. Book a free consultation.
+seoTitle: "Christmas Proposal Planner London"
+seoDescription: Plan a Christmas or New Year's Eve proposal in London. We find the place, style it and keep it secret. Book a free consultation.
 hero:
   eyebrow: Christmas & New Year proposals · London
   heading: Ask them this
   headingItalic: Christmas
-  text: Candlelight, fairy lights and the one question that makes the season unforgettable. We design and set up your Christmas or New Year's Eve proposal, and keep it completely secret.
+  text: We find the place, set it up with candles and fairy lights, and keep it secret until you ask.
   image: /images/rose-heart.jpg
   imageAlt: Candlelit proposal with a floral heart
 intro:
   eyebrow: Festive proposals
-  heading: The most magical time
-  headingItalic: to say yes
+  heading: A Christmas or New Year proposal,
+  headingItalic: planned in secret
   text: |-
-    December is the most popular month of the year to propose, and it's easy to see why. The city is lit up, families are together and there's a feeling of celebration everywhere. It's also a busy time for venues, florists and photographers, so the earlier you plan, the more choice you have.
+    December came out as the most popular month for proposals in one UK survey. It's also a busy time for venues, florists and photographers, so the earlier you plan, the more choice you have.
 
-    Tell us about your partner and your story, and we'll design a proposal around it: a candlelit room waiting at home after a winter walk, a private hotel suite with roses and fairy lights, or a midnight surprise as the New Year arrives. We handle the setup, the timing and the little details, so all you have to do is ask.
+    It could be a candlelit room at home after a winter walk, a private hotel suite with roses and fairy lights, or a surprise at midnight on New Year's Eve. Tell us what your partner would love and we'll set it up.
   image: /images/img-014.jpg
   imageAlt: Candlelit rooftop dome set up for a proposal
+  sourceText: The Hensol Castle survey, reported by County Wedding Magazines
+  sourceLink: https://www.county.wedding/wedding-news/26698/most-popular-day-for-marriage-proposals-revealed
 steps:
   eyebrow: How it works
   heading: Your festive proposal, step by step
@@ -30,9 +32,9 @@ steps:
     - title: The plan
       text: We suggest the setting, styling and timing, plus a believable reason to get your partner there.
     - title: Setup day
-      text: We arrive early and set everything up while your partner is none the wiser.
+      text: We arrive early and set everything up while your partner is somewhere else.
     - title: The yes
-      text: You walk in, ask the question, and a hidden photographer captures it. We pack down afterwards.
+      text: You walk in and ask. If you've added a photographer, they're already hidden nearby. We pack everything away afterwards.
 included:
   eyebrow: Festive ideas
   heading: Ideas we love for December
@@ -43,7 +45,7 @@ included:
     - A rooftop dome with blankets and city views
     - A New Year's Eve countdown proposal
     - A midnight surprise at home, with champagne
-    - A hidden photographer to capture the moment
+    - A hidden photographer, if you'd like one
     - A celebration with family straight afterwards
 related:
   eyebrow: Keep reading
@@ -63,7 +65,7 @@ faq:
   heading: Good to know
   items:
     - question: How late can I book a Christmas proposal?
-      answer: We recommend booking by early December, as venues, florists and photographers get busy quickly. If your date is closer, get in touch anyway and we'll tell you honestly what's possible.
+      answer: Four to six weeks gives you the most choice. If your date is closer, get in touch anyway and we'll tell you honestly what's possible.
     - question: Can you plan a proposal on Christmas Day or New Year's Eve?
       answer: Yes. Some venues and suppliers charge more for Christmas Day and New Year's Eve, and some close. We'll go through the options and costs in your free consultation.
     - question: Can the proposal be at home?
@@ -72,6 +74,6 @@ faq:
       answer: Whatever you'd like, from a quiet dinner to a family celebration. And if you'd like us to plan the wedding too, your Proposal-to-Wedding Pass gives you 10% off wedding planning and a free planning session.
 cta:
   heading: Planning to ask this Christmas?
-  text: Tell us your idea and we'll reply within 24 hours.
+  text: The first call is free, and we only ever contact you.
   image: /images/img-010.jpg
 ---

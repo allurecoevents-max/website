@@ -1,5 +1,6 @@
 ---
 title: How much does a wedding planner cost in London?
+seoTitle: "Wedding Planner Cost in London"
 date: 2026-11-13
 category: Weddings
 subtitle: What you pay for, and how to compare quotes

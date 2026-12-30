@@ -1,6 +1,6 @@
 ---
 title: "Baby shower planning timeline: what to do and when"
-seoTitle: "Baby Shower Planning Timeline & Checklist"
+seoTitle: "Baby Shower Planning Checklist"
 date: 2026-10-30
 category: Celebrations
 subtitle: A week-by-week checklist

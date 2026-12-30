@@ -4,58 +4,58 @@ order: 3
 cardText: Baby showers, bridal showers, christenings, graduations and milestone birthdays.
 cardImage: /images/img-016.jpg
 cardImageAlt: Bridal shower table setting with florals
-seoTitle: Baby Shower, Christening & Party Planner London
+seoTitle: Baby Shower & Party Planner London
 seoDescription: Baby showers, bridal showers, christenings, graduations and milestone birthdays planned and styled in London and across the UK.
 hero:
   eyebrow: Celebrations · London & UK
-  heading: Life's milestones,
-  headingItalic: beautifully marked
-  text: Baby showers, bridal showers, christenings, graduations and birthdays, styled with the same care we give a wedding.
+  heading: Baby showers, bridal showers
+  headingItalic: and birthdays in London
+  text: Christenings and graduations too. We style the room, book the suppliers and set it all up.
   image: /images/img-016.jpg
   imageAlt: Bridal shower table styled with florals
 intro:
   eyebrow: Celebrations
-  heading: Every milestone deserves
-  headingItalic: a moment
-  text: Whether it's an intimate brunch at home or a full venue celebration, we take care of the styling, suppliers and setup so the host gets to enjoy the day too.
+  heading: Tell us
+  headingItalic: who it's for
+  text: It can be brunch at home or a party in a venue. We do the styling, the suppliers and the setup, so the host gets to enjoy the day too.
 steps:
   eyebrow: How it works
   heading: Your celebration, step by step
   intro: Here's what happens, from your first message to the day itself.
   items:
     - title: A quick call
-      text: Tell us who it's for, the date, the number of guests and the feeling you want.
+      text: Tell us who it's for, the date and how many guests.
     - title: The design
       text: We send a theme, colours and styling ideas, plus a clear quote before you commit.
     - title: Setup
       text: We arrive before the guests to style the space, from the backdrop to the table details.
     - title: Enjoy it
-      text: The host gets to relax and celebrate. We pack everything down afterwards.
+      text: The host enjoys the party. We pack everything away afterwards.
 typesEyebrow: What we celebrate
 typesHeading: Celebrations we plan
 types:
   - title: Baby showers
-    text: Soft, elegant celebrations of new beginnings, from intimate brunches to full themed events.
-    image: /images/img-016.jpg
-    imageAlt: Pastel shower table with balloons and florals
+    text: Pastel tables, balloons and a cake table, at home or in a venue.
+    image: /images/pink-blossom-room.jpg
+    imageAlt: Party room with a pink blossom tree and round tables
   - title: Bridal showers & engagements
-    text: A beautiful start to the wedding journey with the people who matter most.
-    image: /images/rose-heart.jpg
-    imageAlt: Rose heart arch with candles and red balloons
+    text: A party for the people who've been waiting for the news.
+    image: /images/img-016.jpg
+    imageAlt: Bridal shower table styled by us, with pastel balloons, flowers and peach napkins
   - title: Christenings
-    text: Meaningful, family-centred celebrations for your little one.
+    text: Lunch and styling after the service, for family of all ages.
     image: /images/img-007.jpg
     imageAlt: Elegant table setting
   - title: Graduations
-    text: Marking years of hard work with elegance and joy.
+    text: A proper party for the person who did the work.
     image: /images/img-010.jpg
     imageAlt: Candlelit ballroom with chandeliers and round tables
   - title: Milestone birthdays
-    text: From candlelit dinners for ten to grand 30th, 40th and 50th parties.
+    text: From dinner for ten to a big 30th, 40th or 50th.
     image: /images/img-008.webp
     imageAlt: Glass greenhouse venue with green velvet chairs
   - title: Something else?
-    text: Anniversaries, dinners, launches. If it's worth celebrating, we'd love to hear about it.
+    text: Anniversaries, dinners, launches. Tell us what it is.
     image: /images/img-009.jpg
     imageAlt: Styled tablescape
 included:
@@ -72,7 +72,7 @@ included:
     - Setup and pack-down
     - On-the-day coordination
 cta:
-  heading: Let's celebrate together
-  text: Tell us about your event and we'll reply within 24 hours.
+  heading: Tell us about your party
+  text: The first call is free, with no obligation.
   image: /images/img-010.jpg
 ---

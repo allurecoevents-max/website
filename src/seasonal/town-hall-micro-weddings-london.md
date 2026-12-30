@@ -2,23 +2,23 @@
 title: Town hall & micro weddings
 order: 3
 enquiryType: Wedding
-seoTitle: Town Hall & Micro Wedding Planner London
-seoDescription: Small wedding, big feeling. Town hall, registry office and micro weddings in London planned and styled for up to 40 guests, including weekday weddings. Book a free consultation.
+seoTitle: Small & Town Hall Wedding Planner
+seoDescription: Town hall, registry office and micro weddings in London planned and styled for up to 40 guests, including weekday weddings. Book a free consultation.
 hero:
   eyebrow: Town hall & micro weddings · London
   heading: Small wedding,
   headingItalic: big feeling
-  text: A registry office ceremony, a long lunch with the people you love and not a single detail to worry about. We plan and style intimate London weddings for up to 40 guests.
+  text: A registry office ceremony and a long lunch afterwards. We plan and style small London weddings for up to 40 guests.
   image: /images/img-009.jpg
   imageAlt: Watercolour tablescape with illustrated place cards
 intro:
   eyebrow: Intimate weddings
-  heading: Everything that matters,
-  headingItalic: nothing you don't need
+  heading: A small wedding,
+  headingItalic: properly organised
   text: |-
-    A smaller wedding can be everything you want: a town hall ceremony, a private dining room, a weekday date and only their closest people. It's personal, relaxed and often far kinder to the budget.
+    It could be a town hall ceremony, a private dining room, a weekday date and only your closest people.
 
-    But a small wedding still has a lot of moving parts, and there's usually no venue coordinator to hold it together. That's where we come in. We help you choose the ceremony and celebration spaces, book the right suppliers, style the table, and run the day so you can simply enjoy it.
+    There's still a lot to book, and often no venue coordinator to look after it. We help you choose the ceremony and the place to celebrate, book the suppliers, style the table and run the day.
   image: /images/img-007.jpg
   imageAlt: Elegant styled table setting
 steps:
@@ -73,6 +73,6 @@ faq:
       answer: Often, yes. Many venues and suppliers have lower prices from Monday to Thursday, and you'll usually have more choice of dates.
 cta:
   heading: Planning a small wedding?
-  text: Tell us your plans and we'll reply within 24 hours.
+  text: Tell us your plans. The first call is free.
   image: /images/img-010.jpg
 ---

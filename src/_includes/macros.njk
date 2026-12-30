@@ -37,6 +37,7 @@
     {% if s.eyebrow %}<span class="eyebrow">{{ s.eyebrow }}</span>{% endif %}
     <h2>{{ heading(s.heading, s.headingItalic, true) }}</h2>
     <div class="lead">{{ s.text | paras | safe }}</div>
+    {% if s.sourceLink %}<p class="source">Source: <a href="{{ s.sourceLink }}" target="_blank" rel="noopener">{{ s.sourceText }}</a></p>{% endif %}
     {{ caller() if caller }}
   </div>
 </section>
@@ -53,6 +54,7 @@
       {% if s.eyebrow %}<span class="eyebrow">{{ s.eyebrow }}</span>{% endif %}
       <h2>{{ heading(s.heading, s.headingItalic, true) }}</h2>
       {{ s.text | paras | safe }}
+      {% if s.sourceLink %}<p class="source">Source: <a href="{{ s.sourceLink }}" target="_blank" rel="noopener">{{ s.sourceText }}</a></p>{% endif %}
       {{ caller() if caller }}
     </div>
     {% if s.image and reverse %}
@@ -178,6 +180,18 @@
     <a class="btn{% if not p.featured %} btn--ghost{% endif %}" href="{{ link }}">{% if packages.showPrices and p.fromPrice %}Get my quote{% else %}{{ p.price or "Enquire for pricing" }}{% endif %}<span class="visually-hidden"> for the {{ p.name }} package</span></a>
   </article>
   {%- endfor %}
+</div>
+{% endmacro %}
+
+{# Where our planning starts, with what it doesn't cover. The numbers live in designer.json. #}
+{% macro priceStrip(prices) %}
+<div class="prices reveal">
+  <ul>
+    {%- for p in prices.list %}
+    <li><span>{{ p.label }}</span><strong><small>from</small> {{ p.from }}</strong></li>
+    {%- endfor %}
+  </ul>
+  <p>{{ prices.note }}</p>
 </div>
 {% endmacro %}
 

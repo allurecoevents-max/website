@@ -1,5 +1,6 @@
 ---
 title: "Engagement party ideas: how to celebrate in style"
+seoTitle: "Engagement Party Ideas"
 date: 2026-11-13
 category: Celebrations
 subtitle: From intimate dinners to big celebrations

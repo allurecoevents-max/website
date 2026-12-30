@@ -2,7 +2,7 @@
 layout: base.njk
 permalink: /index.html
 ---
-{%- from "macros.njk" import hero, heading, gallery, reviews, faq, marquee, packageCards, styledGrid -%}
+{%- from "macros.njk" import hero, heading, reviews, faq, marquee, styledGrid, priceStrip -%}
 {{ hero(home.hero, false, site.calendlyUrl) }}
 
 {{ marquee(["Weddings", "Proposals", "Engagements", "Bridal showers", "Baby showers", "Christenings", "Graduations", "Milestone birthdays"]) }}
@@ -13,40 +13,20 @@ permalink: /index.html
   </ul>
 </div>
 
-<nav class="chooser" aria-label="What are you planning?">
+{% if home.styled and home.styled.items.length %}
+<section class="section section--cream" id="styled-by-us">
   <div class="wrap">
-    <p class="chooser__label">What are you planning?</p>
-    <div class="chooser__grid">
-      {%- for s in collections.servicePages %}
-      <a class="chooser__item" href="{{ s.url }}">
-        <span class="chooser__num">0{{ loop.index }}</span>
-        <span class="chooser__title">{{ s.data.title }}</span>
-        <span class="chooser__text">{{ s.data.cardText }}</span>
-        <span class="chooser__arrow" aria-hidden="true">→</span>
-      </a>
-      {%- endfor %}
-      <a class="chooser__item chooser__item--cta" href="{{ site.calendlyUrl or '#contact' }}"{% if site.calendlyUrl %} target="_blank" rel="noopener"{% endif %}>
-        <span class="chooser__num">?</span>
-        <span class="chooser__title">Not sure yet?</span>
-        <span class="chooser__text">Book a free 30-minute call and we'll help you work it out.</span>
-        <span class="chooser__arrow" aria-hidden="true">→</span>
-      </a>
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ home.styled.eyebrow }}</span>
+      <h2>{{ home.styled.heading }}</h2>
+      {% if home.styled.intro %}<p class="lead">{{ home.styled.intro }}</p>{% endif %}
     </div>
-  </div>
-</nav>
-
-<section class="section">
-  <div class="wrap intro-editorial reveal">
-    <div>
-      <span class="eyebrow">{{ home.intro.eyebrow }}</span>
-      <h2>{{ heading(home.intro.heading, home.intro.headingItalic, true) }}</h2>
-    </div>
-    <p class="lead dropcap">{{ home.intro.text }}</p>
+    {{ styledGrid(home.styled.items) }}
   </div>
 </section>
+{% endif %}
 
-{% if home.journey and home.journey.stages.length %}
-<section class="section section--cream journey" id="journey">
+<section class="section journey" id="services">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">{{ home.journey.eyebrow }}</span>
@@ -57,55 +37,15 @@ permalink: /index.html
       {%- for st in home.journey.stages %}
       <li class="journey__item reveal">
         <a href="{{ st.link or '#contact' }}">
-          <div class="journey__img">{% image st.image, st.imageAlt, "(max-width: 560px) 100vw, (max-width: 960px) 50vw, 300px" %}</div>
-          <span class="journey__num">0{{ loop.index }}</span>
+          <div class="journey__img">{% image st.image, st.imageAlt, "(max-width: 960px) 50vw, 300px", "", true, "3/4", "4/5" %}</div>
           <h3>{{ st.title }}</h3>
           <p>{{ st.text }}</p>
         </a>
       </li>
       {%- endfor %}
     </ol>
+    <p class="photo-note">{{ home.journey.photoNote }}</p>
     {% if home.journey.offer %}<p class="journey__offer reveal">{{ home.journey.offer }}{% if home.journey.offerLink %}<br><a class="text-link" href="{{ home.journey.offerLink }}">{{ home.journey.offerLinkText or "Find out more" }}</a>{% endif %}</p>{% endif %}
-  </div>
-</section>
-{% endif %}
-
-<section class="section section--cream" id="services">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">{{ home.services.eyebrow }}</span>
-      <h2>{{ home.services.heading }}</h2>
-    </div>
-    <div class="cards">
-      {%- for s in collections.servicePages %}
-      <a class="card reveal" href="{{ s.url }}">
-        <div class="card__img">{% image s.data.cardImage, s.data.cardImageAlt, "(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" %}</div>
-        <div class="card__body">
-          <h3>{{ s.data.title }}</h3>
-          <p>{{ s.data.cardText }}</p>
-          <span class="card__more">Explore {{ s.data.title | lower }}</span>
-        </div>
-      </a>
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section" id="about">
-  <div class="wrap split">
-    <div class="split__media reveal">
-      {% image home.founder.image, home.founder.imageAlt, "(max-width: 860px) 100vw, 560px", "", true, "", "3/4" %}
-      <div class="frame" aria-hidden="true"></div>
-    </div>
-    <div class="reveal">
-      <span class="eyebrow">{{ home.founder.eyebrow }}</span>
-      <h2>{{ home.founder.heading }}</h2>
-      {{ home.founder.text | paras | safe }}
-      {% if home.founder.signature %}<p class="signature">{{ home.founder.signature }}</p>{% endif %}
-      <div class="btn-row btn-row--links">
-        <a class="btn btn--ghost" href="/about.html">{{ home.founder.button or "Read our story" }}</a>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -121,27 +61,9 @@ permalink: /index.html
       <div class="step reveal"><span class="step__num">{{ "0" if loop.index < 10 }}{{ loop.index }}</span><h3>{{ step.title }}</h3><p>{{ step.text }}</p></div>
       {%- endfor %}
     </div>
+    {% if home.process.note %}<p class="steps__note reveal">{{ home.process.note }}</p>{% endif %}
   </div>
 </section>
-
-{% if home.whyUs and home.whyUs.items.length %}
-<section class="section why-us">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">{{ home.whyUs.eyebrow }}</span>
-      <h2>{{ home.whyUs.heading }}</h2>
-    </div>
-    <div class="why-us__grid">
-      {%- for item in home.whyUs.items %}
-      <div class="why-us__item reveal">
-        <h3>{{ item.title }}</h3>
-        <p>{{ item.text }}</p>
-      </div>
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-{% endif %}
 
 <section class="section" id="packages">
   <div class="wrap">
@@ -150,63 +72,46 @@ permalink: /index.html
       <h2>{{ home.packages.heading }}</h2>
       <p class="lead">{{ home.packages.intro }}</p>
     </div>
-    {{ packageCards(home.packages, "#contact") }}
-    <div class="pricing-note reveal">
-      <span class="eyebrow">How pricing works</span>
-      {% if home.packages.pricingNote %}<p>{{ home.packages.pricingNote }}</p>{% endif %}
-      <a class="text-link" href="/packages.html">Compare the packages side by side</a>
+    <ul class="levels reveal">
+      {%- for p in home.packages.items %}
+      <li><strong>{{ p.name }}</strong><span>{{ p.tagline }}</span></li>
+      {%- endfor %}
+    </ul>
+    {{ priceStrip(prices) }}
+    <p class="reveal"><a class="btn btn--ghost" href="/packages.html">Compare the packages</a></p>
+  </div>
+</section>
+
+{%- set homeReviews ={ eyebrow: home.reviews.eyebrow, heading: home.reviews.heading, items: home.reviews.items, link: "/reviews.html", linkText: "Read all reviews" } -%}
+{{ reviews(homeReviews) }}
+
+<section class="section section--cream founder" id="about">
+  <div class="wrap split">
+    <div class="split__media reveal">
+      {% image home.founder.image, home.founder.imageAlt, "(max-width: 860px) 100vw, 560px", "", true, "", "3/4" %}
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">{{ home.founder.eyebrow }}</span>
+      <h2>{{ home.founder.heading }}</h2>
+      {{ home.founder.text | paras | safe }}
+      <p><a class="text-link" href="/about.html">{{ home.founder.button or "Read our story" }}</a></p>
     </div>
   </div>
 </section>
 
 {% include "guide-form.njk" %}
 
-{%- set homeReviews ={ eyebrow: home.reviews.eyebrow, heading: home.reviews.heading, items: home.reviews.items, link: "/reviews.html", linkText: "Read all reviews" } -%}
-{{ reviews(homeReviews) }}
-
-{% if site.hitchedUrl or site.googleReviewsUrl %}
-<div class="find-us">
-  <div class="wrap">
-    <span class="eyebrow">Find us on</span>
-    {% if site.googleReviewsUrl %}<a href="{{ site.googleReviewsUrl }}" target="_blank" rel="noopener">Google <span aria-hidden="true">↗</span></a>{% endif %}
-    {% if site.hitchedUrl %}<a href="{{ site.hitchedUrl }}" target="_blank" rel="noopener">Hitched <span aria-hidden="true">↗</span></a>{% endif %}
-  </div>
-</div>
-{% endif %}
-
-{% if home.styled and home.styled.items.length %}
-<section class="section section--cream" id="styled-by-us">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">{{ home.styled.eyebrow }}</span>
-      <h2>{{ home.styled.heading }}</h2>
-      {% if home.styled.intro %}<p class="lead">{{ home.styled.intro }}</p>{% endif %}
-    </div>
-    {{ styledGrid(home.styled.items) }}
-  </div>
-</section>
-{% endif %}
-
-<section class="section" id="gallery">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">{{ home.gallery.eyebrow }}</span>
-      <h2>{{ home.gallery.heading }}</h2>
-    </div>
-    {{ gallery(home.gallery.images) }}
-  </div>
-</section>
-
-<section class="section section--cream insta" id="instagram">
+<section class="section insta" id="instagram">
   <div class="wrap narrow reveal">
     <span class="eyebrow">{{ home.instagram.eyebrow }}</span>
-    <p class="insta__handle">{{ site.instagramHandle }}</p>
-    <p class="lead">{{ home.instagram.text }}</p>
-    <div class="btn-row btn-row--center">
-      <a class="btn" href="{{ site.instagramUrl }}" target="_blank" rel="noopener">Follow on Instagram</a>
-      <a class="btn btn--ghost" href="{{ site.tiktokUrl }}" target="_blank" rel="noopener">Follow on TikTok</a>
-      {% if site.pinterestUrl %}<a class="btn btn--ghost" href="{{ site.pinterestUrl }}" target="_blank" rel="noopener">Follow on Pinterest</a>{% endif %}
-    </div>
+    <h2 class="insta__handle">{{ site.instagramHandle }}</h2>
+    <p class="insta__links">
+      <a class="text-link" href="{{ site.instagramUrl }}" target="_blank" rel="noopener">Instagram</a>
+      <a class="text-link" href="{{ site.tiktokUrl }}" target="_blank" rel="noopener">TikTok</a>
+      {% if site.pinterestUrl %}<a class="text-link" href="{{ site.pinterestUrl }}" target="_blank" rel="noopener">Pinterest</a>{% endif %}
+      {% if site.hitchedUrl %}<a class="text-link" href="{{ site.hitchedUrl }}" target="_blank" rel="noopener">Hitched</a>{% endif %}
+      {% if site.googleReviewsUrl %}<a class="text-link" href="{{ site.googleReviewsUrl }}" target="_blank" rel="noopener">Google</a>{% endif %}
+    </p>
   </div>
   {% if home.instagram.posts and home.instagram.posts.length %}
   <div class="wrap insta-grid reveal">
@@ -219,26 +124,6 @@ permalink: /index.html
   {% endif %}
 </section>
 
-<section class="section section--ink">
-  <div class="wrap magnet">
-    <div class="reveal">
-      <span class="eyebrow">{{ home.checklist.eyebrow }}</span>
-      <h2>{{ home.checklist.heading }}</h2>
-      <p class="lead">{{ home.checklist.text }}</p>
-    </div>
-    <form class="inline-form reveal" action="https://formspree.io/f/{{ site.formspreeId }}" method="POST" data-ajax data-success="/thank-you.html?checklist=1">
-      <input type="hidden" name="_subject" value="Checklist download request">
-      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="hp" for="cl-name">First name</label>
-      <input id="cl-name" type="text" name="firstName" placeholder="First name" required autocomplete="given-name">
-      <label class="hp" for="cl-email">Email</label>
-      <input id="cl-email" type="email" name="email" placeholder="Email address" required autocomplete="email">
-      <button class="btn btn--light" type="submit">{{ home.checklist.button }}</button>
-      <p class="form-status" role="status"></p>
-    </form>
-  </div>
-</section>
-
 {{ faq(home.faq, false, "faq") }}
 
 <section class="section section--cream" id="contact">
@@ -247,21 +132,6 @@ permalink: /index.html
       <span class="eyebrow">{{ home.contact.eyebrow }}</span>
       <h2>{{ home.contact.heading }}</h2>
       <p class="lead">{{ home.contact.text }}</p>
-      <ul class="contact-list">
-        <li><span>Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-        {%- if site.phone %}
-        <li><span>Call</span><a href="tel:{{ site.phoneInternational }}">{{ site.phone }}</a></li>
-        {%- endif %}
-        {%- if site.whatsappNumber %}
-        <li><span>WhatsApp</span><a href="https://wa.me/{{ site.whatsappNumber }}" target="_blank" rel="noopener">Message us on WhatsApp</a></li>
-        {%- endif %}
-        <li><span>Instagram</span><a href="{{ site.instagramUrl }}" target="_blank" rel="noopener">{{ site.instagramHandle }}</a></li>
-        <li><span>TikTok</span><a href="{{ site.tiktokUrl }}" target="_blank" rel="noopener">{{ site.tiktokHandle }}</a></li>
-        {%- if site.pinterestUrl %}
-        <li><span>Pinterest</span><a href="{{ site.pinterestUrl }}" target="_blank" rel="noopener">{{ site.pinterestHandle }}</a></li>
-        {%- endif %}
-        <li><span>Based in</span>London, planning across the UK</li>
-      </ul>
       {% if home.contact.review and home.contact.review.quote %}
       <figure class="contact-review">
         <div class="quote__stars" aria-label="5 stars">★★★★★</div>
@@ -289,22 +159,29 @@ permalink: /index.html
       <div class="field"><label for="f-email">Email *</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
       <div class="field"><label for="f-phone">Phone or WhatsApp</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"></div>
       <div class="field">
-        <label for="f-contact">Best way to reach you</label>
-        <select id="f-contact" name="contactBy">
-          <option>Email</option><option>Phone call</option><option>WhatsApp</option>
-        </select>
-      </div>
-
-      <div class="field">
         <label for="f-date">Date</label>
         <input id="f-date" type="date" name="eventDate">
         <label class="check"><input type="checkbox" name="dateFlexible" value="Not set yet" id="f-flex"> Not set yet / flexible</label>
       </div>
+      <div class="field full" data-show-for="Proposal">
+        <label for="f-secret">Is there anything we should know to keep it a secret?</label>
+        <input id="f-secret" name="secretNotes" placeholder="e.g. text me after 6pm">
+      </div>
+      <div class="field full"><label for="f-vision">Tell us a little about it</label><textarea id="f-vision" name="vision" placeholder="Who it's for, where, and anything you've seen and loved"></textarea></div>
+
+      <details class="full more">
+        <summary>Add more details (optional)</summary>
+        <div class="form">
       <div class="field">
         <label for="f-area">Where?</label>
         <input id="f-area" name="location" placeholder="e.g. Central London, at home">
       </div>
-
+      <div class="field">
+        <label for="f-contact">Best way to reach you</label>
+        <select id="f-contact" name="contactBy">
+          <option value="">No preference</option><option>Email</option><option>Phone call</option><option>WhatsApp</option>
+        </select>
+      </div>
       <div class="field" data-show-for="Wedding">
         <label for="f-venue">Have you booked a venue?</label>
         <select id="f-venue" name="venueBooked">
@@ -321,10 +198,6 @@ permalink: /index.html
           <option>Not sure yet</option>
         </select>
       </div>
-      <div class="field full" data-show-for="Proposal">
-        <label for="f-secret">Is there anything we should know to keep it a secret?</label>
-        <input id="f-secret" name="secretNotes" placeholder="e.g. text me after 6pm">
-      </div>
       <div class="field" data-hide-for="Proposal">
         <label for="f-guests">Number of guests</label>
         <select id="f-guests" name="guestCount">
@@ -333,7 +206,7 @@ permalink: /index.html
         </select>
       </div>
       <div class="field" data-budget-field>
-        <label for="f-budget">Budget for our part</label>
+        <label for="f-budget">Budget for planning and styling</label>
         <select id="f-budget" name="budgetRange" data-budgets='{"Proposal":["Under £500","£500–£1,000","£1,000–£2,500","£2,500+","Not sure yet"],"Wedding":["Under £2,000","£2,000–£5,000","£5,000–£15,000","£15,000+","Not sure yet"],"default":["Under £500","£500–£1,500","£1,500–£3,000","£3,000+","Not sure yet"]}'>
           <option value="">Please choose</option>
           <option>Not sure yet</option>
@@ -341,14 +214,13 @@ permalink: /index.html
       </div>
 
       <div class="field full">
-        <label for="f-inspo">Share your inspiration (optional)</label>
+        <label for="f-inspo">Share your inspiration</label>
         <input id="f-inspo" name="inspiration" inputmode="url" placeholder="Pinterest or Instagram link">
       </div>
       <div class="field full">
-        <label for="f-comfort">Access or comfort needs (optional)</label>
+        <label for="f-comfort">Access or comfort needs</label>
         <input id="f-comfort" name="comfortNeeds" placeholder="e.g. step-free access, a quiet space">
       </div>
-      <div class="field full"><label for="f-vision">Tell us a little about it</label><textarea id="f-vision" name="vision" placeholder="The feeling you want, colours, ideas, anything you've seen and loved..."></textarea></div>
       <div class="field full">
         <label for="f-heard">How did you hear about us?</label>
         <select id="f-heard" name="heardAbout">
@@ -357,6 +229,9 @@ permalink: /index.html
           <option>A venue or supplier</option><option>A friend or family member</option><option>Other</option>
         </select>
       </div>
+        </div>
+      </details>
+
       <div class="full enquiry__send">
         <button class="btn" type="submit">Send my enquiry</button>
         <p class="enquiry__promise">Free and no obligation · We reply within 24 hours</p>
@@ -364,6 +239,15 @@ permalink: /index.html
       <p class="form-note full">By sending this form you agree to us contacting you about your enquiry. See our <a href="/privacy.html">privacy policy</a>.</p>
       <p class="form-status" role="status"></p>
     </form>
+    <ul class="contact-list reveal">
+      {%- if site.whatsappNumber %}
+      <li><span>WhatsApp</span><a href="https://wa.me/{{ site.whatsappNumber }}" target="_blank" rel="noopener">Message us on WhatsApp</a></li>
+      {%- endif %}
+      {%- if site.phone %}
+      <li><span>Call</span><a href="tel:{{ site.phoneInternational }}">{{ site.phone }}</a></li>
+      {%- endif %}
+      <li><span>Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+    </ul>
   </div>
   <div class="wrap calendly-wrap" data-calendly hidden>
     <div class="section-head" style="margin-bottom:28px">

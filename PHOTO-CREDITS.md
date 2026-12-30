@@ -12,5 +12,6 @@ Kept here for our records. Free to use under the Pexels licence (https://www.pex
 - `journal-red-room.jpg`: Uday Ahir, https://www.pexels.com/photo/40547661/
 - `journal-christmas-room.jpg`: Valeria Boltneva, https://www.pexels.com/photo/29465907/
 - `journal-planning-table.jpg`: Filip Sestrenek, https://www.pexels.com/photo/15190969/
+- `pink-blossom-room.jpg` (cropped): Matheus Bertelli, https://www.pexels.com/photo/17023017/ (checked 28 December 2026)
 
 Never describe a stock photo as our own work.

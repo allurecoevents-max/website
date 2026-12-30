@@ -89,7 +89,7 @@ layout: base.njk
 </section>
 {% endif %}
 
-{% include "guide-form.njk" %}
+{% if emailForm == "checklist" %}{% include "checklist-form.njk" %}{% else %}{% include "guide-form.njk" %}{% endif %}
 
 {{ faqSection(faq) }}
 

@@ -3,7 +3,7 @@ layout: base.njk
 permalink: /design-your-event.html
 title: Design your event
 seoTitle: "Design Your Proposal, Party or Wedding"
-description: Design your proposal, party, shower or wedding online. Choose your venue, colours, flowers, tables, chairs and extras, see it come to life with an estimated price, and send it to us.
+description: "Design your proposal, party or wedding online. Pick the venue, colours, flowers and tables, see a picture with a rough price, then send it to us."
 ---
 <link rel="stylesheet" href="/css/designer.css">
 {%- macro pic(o, w, h) -%}
@@ -58,6 +58,7 @@ description: Design your proposal, party, shower or wedding online. Choose your 
         <div>
           <span class="dz__label">Estimated price</span>
           <strong id="dz-total" class="dz__total">£0</strong>
+          <small class="dz__not">Not included: venue hire, food and drink</small>
         </div>
         <a class="btn dz__jump" href="#dz-send">Send my design</a>
       </div>
@@ -178,7 +179,7 @@ description: Design your proposal, party, shower or wedding online. Choose your 
         <form class="form dz__form" action="https://formspree.io/f/{{ site.formspreeId }}" method="POST" data-ajax data-success="/thank-you.html?design=1">
           <div class="full">
             <h3>Send your design to Allure &amp; Co</h3>
-            <p>We'll look at your design and come back to you within 24 hours to arrange a free consultation.</p>
+            <p>We'll look at your design and reply within 24 hours to arrange a free call.</p>
           </div>
           <input type="hidden" name="_subject" id="dz-subject" value="New event design">
           <input type="hidden" name="Design" id="dz-design">

@@ -1,57 +1,66 @@
 ---
 title: Surrey
 order: 1
-seoTitle: Wedding & Event Planner Surrey
-seoDescription: Wedding and event planner covering Surrey, including Guildford, Woking, Epsom and Reigate. Weddings, proposals and celebrations. Free consultation.
+seoTitle: "Wedding & Event Planner in Surrey"
+seoDescription: "Wedding and event planner for Surrey, from Guildford to Egham. Three real venues to look at, what to ask, and how we help. Book a free call."
 hero:
-  eyebrow: Surrey wedding & event planner
-  heading: Weddings & celebrations
-  headingItalic: in Surrey
-  text: Country houses, gardens and rolling hills, just outside London. We plan weddings, proposals and celebrations across Surrey.
+  eyebrow: "Weddings, proposals & parties"
+  heading: "Wedding and event planner"
+  headingItalic: "in Surrey"
+  text: "We find the place, book the suppliers and run the day, from Guildford to Egham."
   image: /images/img-008.webp
-  imageAlt: Glass greenhouse venue with green velvet chairs
+  imageAlt: "Glasshouse party tables with green velvet chairs, draping and hanging lights"
 intro:
-  eyebrow: Planning in Surrey
-  heading: Countryside settings,
-  headingItalic: London-level detail
+  eyebrow: "Planning in Surrey"
+  heading: "Planning a wedding"
+  headingItalic: "in Surrey"
   text: |-
-    Surrey is lovely if you want a countryside feel without travelling far from London. Its country houses, barns, gardens and hotels suit everything from a relaxed summer wedding to a grand winter celebration.
-
-    Countryside venues bring their own planning challenges: guest transport, timings for travel, outdoor weather plans and suppliers who know the venue. We take care of all of it, so you and your guests simply arrive and enjoy.
-  image: /images/img-008.webp
-  imageAlt: Glass greenhouse venue with green velvet chairs
-towns:
-  - Guildford
-  - Woking
-  - Epsom
-  - Reigate
-  - Dorking
-  - Farnham
-  - Cobham
-  - Weybridge
-included:
-  eyebrow: What we plan in Surrey
-  heading: How we can help
+    Surrey has country houses, barns and hotels within reach of London, so you can have gardens and space without asking your guests to travel far.
+    
+    Most of the work here is in the joins: getting everyone there and home, a plan for the weather, and a clear order for the day when the ceremony and the party are in different rooms. That's the part we look after.
+  image: /images/journal-planning-table.jpg
+  imageAlt: "Long table with white flowers, greenery and candles"
+venues:
+  heading: "Three Surrey venues to look at"
+  intro: "All three have rooms for the ceremony and the party."
   items:
-    - Country house and garden weddings
-    - Surprise proposals in the countryside
-    - Engagement parties and bridal showers
-    - Baby showers and christenings
-    - Milestone birthdays and anniversaries
-    - Venue sourcing and site visits
-    - Guest transport and travel timings
-    - On-the-day coordination
+    - name: "Loseley Park"
+      where: "Near Guildford"
+      text: "A family estate with two very different rooms for a ceremony: the oak-panelled Great Hall in the house, and a 17th-century Tithe Barn."
+      tip: "The Tithe Barn has level access with no steps, which helps with older guests, wheelchairs and prams."
+      link: https://loseleypark.co.uk/weddings/
+    - name: "Botleys Mansion"
+      where: "Chertsey"
+      text: "A white country mansion you hire just for your wedding, with ceremony rooms inside and a garden ceremony outside. The glass-roofed Atrium is the big room."
+      tip: "How many guests fit depends on which rooms you use, so give them your numbers for the ceremony, the meal and the evening separately."
+      link: https://bijouweddingvenues.co.uk/venue/botleys-mansion/
+    - name: "Great Fosters"
+      where: "Egham"
+      text: "A historic hotel in 50 acres of gardens. You can marry in the Orangery and eat in the Tithe Barn, which dates from the 1390s."
+      tip: "Garden ceremonies run from May to September, and a live band can only play in the Orangery. Ask about both early on."
+      link: https://alexanderhotels.co.uk/great-fosters/weddings/
+included:
+  eyebrow: "What we plan in Surrey"
+  heading: "How we can help in Surrey"
+  items:
+    - "Finding and visiting venues with you"
+    - "Coaches and cars between the station, the venue and hotels"
+    - "A wet-weather plan for garden ceremonies"
+    - "Flowers, tables and lighting for barns and big halls"
+    - "Proposals in a private garden or room"
+    - "Engagement parties, showers and christenings"
+    - "Running the day, from setup to pack-down"
 faq:
   heading: "Planning in Surrey: FAQ"
   items:
-    - question: Do you charge extra to travel to Surrey?
-      answer: Travel outside London may carry a small additional fee depending on the location. We'll always tell you upfront during your free consultation, with no surprises later.
-    - question: Can you help us find a venue in Surrey?
-      answer: Yes. Venue sourcing is included in our Luxe package and available as an add-on. We'll shortlist venues that fit your guest count, style and budget, and come with you on visits.
-    - question: What about guests travelling from London?
-      answer: We'll plan timings around travel and can help arrange coaches or cars, so getting there is easy for everyone.
+    - question: "Do you charge extra to travel to Surrey?"
+      answer: "There may be a small travel fee, depending on where the venue is. We'll tell you what it is before you book."
+    - question: "Can you help us find a venue in Surrey?"
+      answer: "Yes. Finding venues is part of our Luxe package, and you can add it to the others. We'll shortlist places that fit your guest numbers and your style, and visit them with you."
+    - question: "How will our guests get there from London?"
+      answer: "We plan the timings around trains and traffic, and can book coaches or cars so nobody has to drive home."
 cta:
-  heading: Planning an event in Surrey?
-  text: Tell us about your plans and we'll reply within 24 hours.
+  heading: "Planning something in Surrey?"
+  text: "Tell us your date and the place, if you have one. The first call is free."
   image: /images/img-010.jpg
 ---
