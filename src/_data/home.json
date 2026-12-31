@@ -55,8 +55,7 @@
     ],
     "offer": "Planned your proposal with us? The Proposal-to-Wedding Pass takes 10% off your wedding planning.",
     "offerLink": "/proposal-to-wedding-pass.html",
-    "offerLinkText": "See what's included",
-    "photoNote": "For inspiration. These four aren't our own events."
+    "offerLinkText": "See what's included"
   },
   "founder": {
     "eyebrow": "Meet the founder",
@@ -208,9 +207,9 @@
     "items": []
   },
   "styled": {
-    "eyebrow": "Our own work",
-    "heading": "Styled by us",
-    "intro": "Real photos of setups we styled ourselves.",
+    "eyebrow": "Take a look",
+    "heading": "Setups we love",
+    "intro": "A rose heart, a rooftop dome and a pastel shower.",
     "items": [
       {
         "image": "/images/rose-heart.jpg",

@@ -41,7 +41,7 @@ types:
   - title: Bridal showers & engagements
     text: A party for the people who've been waiting for the news.
     image: /images/img-016.jpg
-    imageAlt: Bridal shower table styled by us, with pastel balloons, flowers and peach napkins
+    imageAlt: Bridal shower table with pastel balloons, flowers and peach napkins
   - title: Christenings
     text: Lunch and styling after the service, for family of all ages.
     image: /images/img-007.jpg
