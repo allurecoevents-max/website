@@ -1,18 +1,18 @@
 ---
 title: How to plan a surprise proposal in London
+seoTitle: "How to Plan a Surprise Proposal"
 date: 2026-11-01
 category: Proposals
 subtitle: A step-by-step guide
 readTime: 6 minute read
 description: A step-by-step guide to planning a surprise proposal in London, covering the setting, the date, a rain plan, a photographer and keeping it secret.
 cardText: A step-by-step guide, from choosing the setting to keeping the secret.
-image: /images/img-018.jpg
-imageAlt: Candlelit proposal setup with a floral heart
-intro: "You've got the ring, or you're about to. Now comes the part that keeps people up at night: how do you actually ask? Here's how we plan proposals in London, step by step, so the moment feels effortless and stays a secret."
+image: /images/journal-blossom-walkway.jpg
+imageAlt: Walkway lined with white blossom trees and candles
+intro: "You've got the ring, or you're about to. Now comes the part that keeps people up at night: how do you actually ask? Here's how we plan proposals in London, step by step, so it stays a secret until you ask."
 ctaEyebrow: Planning a proposal?
-ctaHeading: Let's make it unforgettable
-ctaText: Tell us your idea and we'll reply within 24 hours with a free, no-obligation consultation.
-ctaButton: Plan my proposal
+ctaHeading: Let's plan it together
+ctaText: The first call is free, and we only ever contact you.
 ctaLink: /proposals.html
 ctaLinkText: Our proposal service
 ---
@@ -31,7 +31,7 @@ Your answers decide almost everything else. A private person will hate a crowd w
 
 The hardest part of a surprise is getting them to the right place, at the right time, looking how they'd like to look in the photos. Anniversaries, birthdays, a "work dinner" or a weekend away all give you a natural cover story.
 
-Popular dates like Valentine's Day, Christmas and New Year's Eve book up early, both for venues and photographers. If you have one of those in mind, start planning several weeks ahead.
+Popular dates like Valentine's Day, Christmas and New Year's Eve book up early, both for venues and photographers. If you have one of those in mind, start four to six weeks ahead.
 
 ## 3. Choose the type of setting
 
@@ -43,7 +43,7 @@ London gives you a lot of choice. The main options are:
 - **Garden or park:** romantic, but public spaces can have rules about setups and photography.
 - **At home:** personal and relaxed, and you're not watching the clock.
 
-> **Check permissions early.** Many venues, parks and landmarks have rules about decorations, candles and professional photographers. Always check what's allowed before you fall in love with a spot.
+> **Check permissions early.** Many venues, parks and landmarks have rules about decorations, candles and professional photographers. Always check what's allowed before you fall in love with a spot. Our guide to [where to propose in London](/journal-where-to-propose-in-london.html) lists the rules for some of the best-known places.
 
 ## 4. Always have a plan B
 
@@ -70,3 +70,5 @@ Most surprises are spoiled by small things: a shared calendar, a bank notificati
 ## 8. Then, just be present
 
 On the day, the only job you should have is the question. That's exactly what a proposal planner is for: we find the place, style it, coordinate the photographer and handle the setup and pack-down, so all you have to do is ask.
+
+Planning around a special date? We have ideas for [Christmas and New Year](/journal-christmas-proposal-ideas-london.html) and for [Valentine's Day](/journal-valentines-proposal-ideas-london.html). Or hand the whole thing to us: see [how we plan proposals](/proposals.html).

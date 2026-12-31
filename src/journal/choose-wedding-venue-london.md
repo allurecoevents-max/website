@@ -8,10 +8,9 @@ description: How to choose a wedding venue in London, with the questions to ask 
 cardText: The questions to ask on every viewing, and the hidden costs to check.
 image: /images/img-010.jpg
 imageAlt: Ballroom reception with chandeliers and white florals
-intro: Your venue shapes almost every other decision, from your date and guest list to your budget and style. London has thousands of options, which is exciting and overwhelming in equal measure. Here's how we help couples narrow it down.
+intro: Your venue shapes almost every other decision, from your date and guest list to your budget and style. London has thousands of options, which is exciting and overwhelming in equal measure. Here's how to narrow it down.
 ctaHeading: Want help finding the right venue?
 ctaText: Venue sourcing is part of our Luxe package. We shortlist venues that fit your style, numbers and budget, and come with you on viewings.
-ctaButton: Book a free consultation
 ctaLink: /weddings.html
 ctaLinkText: Our wedding planning
 ---
@@ -29,7 +28,7 @@ These three numbers will rule out most venues straight away, which is exactly wh
 
 - **Hotels:** everything in one place, including rooms for guests. Often good value as a package.
 - **Historic buildings and private members' clubs:** character and grandeur, usually with strict rules on suppliers and decor.
-- **Restaurants:** intimate and food-led, ideal for smaller weddings.
+- **Restaurants:** intimate and food-led, ideal for [smaller weddings](/town-hall-micro-weddings-london.html).
 - **Warehouses and blank spaces:** a canvas you style from scratch. Beautiful, but you'll need to bring in more suppliers.
 - **Gardens and rooftops:** stunning in summer, but always ask about the wet-weather plan.
 
@@ -58,3 +57,5 @@ If you can, view the venue at the same time of day and year as your wedding. Lig
 ## Book the venue first
 
 Once you've found the one, book it. Most other suppliers will ask for your date and venue before they confirm, and the most popular venues can book up well in advance.
+
+Just got engaged? Our [calm first-month plan](/journal-just-engaged-what-to-do-first.html) shows what to do first and what can wait. And if you're weighing up some help, here's [what a wedding planner costs in London](/journal-wedding-planner-cost-london.html).

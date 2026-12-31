@@ -1,18 +1,18 @@
 ---
 title: How much does a wedding planner cost in London?
+seoTitle: "Wedding Planner Cost in London"
 date: 2026-11-13
 category: Weddings
 subtitle: What you pay for, and how to compare quotes
 readTime: 6 minute read
 description: What a wedding planner costs in the UK and London, how planners charge, what changes the price, and how to compare quotes fairly.
 cardText: How planners charge, what changes the price, and how to compare quotes.
-image: /images/img-010.jpg
-imageAlt: Wedding reception styled with white florals and candlelight
+image: /images/journal-planning-table.jpg
+imageAlt: Long wedding table with white flowers, greenery and candles
 intro: It's one of the first questions couples ask, and one of the hardest to find a straight answer to. Here's how wedding planners in the UK price their work, what affects the cost in London, and how to compare quotes so you're paying for what you actually need.
 ctaHeading: Get a clear quote for your wedding
 ctaText: Tell us about your plans and we'll recommend the right level of help, with a clear price and no obligation.
-ctaButton: Book a free consultation
-ctaLink: /#packages
+ctaLink: /packages.html
 ctaLinkText: See our packages
 ---
 ## The short answer
@@ -30,7 +30,7 @@ That average covers everything from a few hours of on-the-day help to a year of 
 | Running the day | Planner | Planner | Planner |
 | Relative cost | Lowest | Middle | Highest |
 
-On-the-day coordination is the most affordable because the planner joins near the end. Full planning costs the most because it covers the whole journey: many planners estimate a full wedding takes a few hundred hours to organise.
+On-the-day coordination is the most affordable because the planner joins near the end. Full planning costs the most because it covers the whole journey: Bridebook puts it at 200 to 300 hours of planning.
 
 ## How planners charge
 
@@ -66,4 +66,4 @@ Two quotes can look very different simply because they include different things.
 
 If you're both busy, planning from outside London, or simply want to enjoy your engagement, help is usually worth it. If you love planning, on-the-day coordination gives you a calm day without paying for months of support.
 
-Every Allure & Co package is tailored, so we'll give you a clear price after a free consultation, along with an honest view on which level of help you need.
+Every [Allure & Co package](/packages.html) is tailored, so we'll give you a clear price after a free consultation, along with an honest view on which level of help you need.

@@ -61,7 +61,17 @@ document.addEventListener("DOMContentLoaded", () => {
   // visitor scrolls near the booking section, which keeps the page fast.
   // (The <body> also carries data-calendly for the settings, so target the section itself.)
   const cal = document.querySelector(".calendly-wrap[data-calendly]");
-  if (cal && CALENDLY_URL) {
+  if (cal && CALENDLY_URL && window.matchMedia("(max-width: 860px)").matches) {
+    // On phones the calendar is taller than the screen, so a button opens it instead
+    const link = document.createElement("a");
+    link.className = "btn btn--ghost";
+    link.href = CALENDLY_URL;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = "See free times";
+    cal.appendChild(link);
+    cal.hidden = false;
+  } else if (cal && CALENDLY_URL) {
     const widget = document.createElement("div");
     widget.className = "calendly-inline-widget";
     widget.dataset.url = CALENDLY_URL + (CALENDLY_URL.includes("?") ? "&" : "?") + "hide_gdpr_banner=1&primary_color=1d1916";
@@ -181,7 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
           return;
         }
         status.classList.add("ok");
-        status.textContent = form.dataset.thanks || "Thank you! We'll be in touch within 24 hours.";
+        status.textContent = form.dataset.thanks || "Thank you! We'll be in touch soon.";
       } catch (err) {
         status.classList.add("err");
         status.textContent = `Sorry, something went wrong. Please email us at ${settings.email}.`;

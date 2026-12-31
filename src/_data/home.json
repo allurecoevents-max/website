@@ -1,144 +1,110 @@
 {
   "seoTitle": "Allure & Co Events | London Proposal & Wedding Planner",
-  "seoDescription": "Allure & Co Events is a London proposal and wedding planner. One planner from the proposal to the wedding day, plus engagement parties, showers and celebrations across the UK. Book a free consultation.",
+  "seoDescription": "London proposal and wedding planner. One planner from the proposal to the wedding day, plus showers and parties. Book a free call.",
   "hero": {
     "eyebrow": "London proposals, showers & weddings",
     "heading": "From the proposal",
     "headingItalic": "to the wedding day.",
-    "text": "One planner for every moment. Styled with editorial detail and planned down to the last minute, so you can be fully present on the day.",
+    "text": "London proposal, party and wedding planner. One planner for every moment.",
     "image": "/images/img-010.jpg",
     "imageAlt": "Wedding reception styled with white florals and candlelight",
-    "button": "Book a free consultation",
-    "secondButton": "View packages",
-    "secondButtonLink": "#packages"
+    "button": "Send an enquiry",
+    "secondButton": "",
+    "secondButtonLink": ""
   },
   "trust": [
     "Free consultation",
-    "Reply within 24 hours",
-    "Flexible payment plans",
+    "One planner throughout",
+    "Payment plans",
     "London & across the UK"
   ],
-  "intro": {
-    "eyebrow": "Our story",
-    "heading": "An eye for the details",
-    "headingItalic": "others miss",
-    "text": "Allure & Co is a London event planning studio for weddings, intimate gatherings and milestones worth marking. We design every occasion with creativity, care and a quiet touch of magic, and we take the stress off your plate so the day feels effortless from your side of it."
-  },
   "journey": {
-    "eyebrow": "Your journey with us",
+    "eyebrow": "What we plan",
     "heading": "One planner,",
     "headingItalic": "every moment",
-    "intro": "Most couples meet a new planner for every milestone. With us, you keep the same one from the question to the 'I do', so we already know your story, your style and your favourite flowers.",
+    "intro": "You tell us what you'd love. We find the place, book the people, style it and run the day.",
     "stages": [
       {
         "title": "The proposal",
-        "text": "A surprise they'll never forget, designed around your story and set up while they're none the wiser.",
-        "image": "/images/img-018.jpg",
-        "imageAlt": "Candlelit proposal with a floral heart",
+        "text": "We find the place, set it up and keep it secret. You bring the ring.",
+        "image": "/images/journal-blossom-walkway.jpg",
+        "imageAlt": "Walkway lined with white blossom trees and candles",
         "link": "/proposals.html"
       },
       {
         "title": "The engagement party",
-        "text": "Celebrate the yes with the people you love, styled to set the tone for what's coming.",
+        "text": "A party for everyone who's been waiting for the news.",
         "image": "/images/img-008.webp",
         "imageAlt": "Party tables in a glasshouse with green velvet chairs and draping",
         "link": "/celebrations.html"
       },
       {
-        "title": "The shower",
-        "text": "A shower styled down to the last petal, so the guest of honour can simply enjoy it.",
-        "image": "/images/img-016.jpg",
-        "imageAlt": "Bridal shower table styled with florals",
+        "title": "Showers & birthdays",
+        "text": "Baby showers, bridal showers, christenings, graduations and birthdays.",
+        "image": "/images/pink-blossom-room.jpg",
+        "imageAlt": "Party room with tall pink blossom trees and round tables",
         "link": "/celebrations.html"
       },
       {
         "title": "The wedding day",
-        "text": "Everything we've learned about you, brought together for the biggest day of all.",
+        "text": "By now we know your style, your families and your favourite flowers.",
         "image": "/images/img-007.jpg",
         "imageAlt": "Long garden wedding table with sage linen and white flowers",
         "link": "/weddings.html"
       }
     ],
-    "offer": "Planned your proposal with us? Your Proposal-to-Wedding Pass gives you 10% off wedding planning, a free planning session and more.",
+    "offer": "Planned your proposal with us? The Proposal-to-Wedding Pass takes 10% off your wedding planning.",
     "offerLink": "/proposal-to-wedding-pass.html",
-    "offerLinkText": "See what's included"
-  },
-  "services": {
-    "eyebrow": "What we plan",
-    "heading": "Events we love to create"
+    "offerLinkText": "See what's included",
+    "photoNote": "For inspiration. These four aren't our own events."
   },
   "founder": {
     "eyebrow": "Meet the founder",
     "heading": "Hello from the founder",
     "image": "/images/img-009.jpg",
     "imageAlt": "Watercolour tablescape with illustrated place cards",
-    "text": "My love for event planning was born from a deeply personal moment. After planning my own events and wedding, I realised something unexpected: I loved the planning even more than the day itself. That feeling told me everything I needed to know.\n\nNow I bring that same passion and obsessive attention to detail to every client. When you work with Allure & Co, you work with me personally, from our first call to your final dance. Based in London, I plan events across the UK and beyond, always with one goal: that you get to enjoy every single moment.",
+    "text": "I planned my own wedding and found I loved the planning even more than the day itself. That's how Allure & Co started.\n\nWhen you work with us, you work with me, from the first call to the end of the day.",
     "signature": "",
-    "button": "Book a call with me"
+    "button": "Read our story"
   },
   "process": {
     "eyebrow": "The process",
     "heading": "How it works",
-    "intro": "From your first message to your final dance, here's exactly what to expect.",
+    "intro": "Here's what happens after you get in touch.",
     "steps": [
       {
-        "title": "Enquire",
-        "text": "Fill in the form or message us on WhatsApp. We reply within 24 hours."
+        "title": "Say hello",
+        "text": "Fill in the form or message us on WhatsApp."
       },
       {
-        "title": "Free consultation",
-        "text": "We talk through your vision, ideas, budget and everything that matters to you."
+        "title": "Free call",
+        "text": "30 minutes to talk about your ideas, your date and what you'd like help with."
       },
       {
         "title": "We plan",
-        "text": "We handle every detail: venues, suppliers, timelines, styling and logistics."
+        "text": "You get a written quote first. Then we book the venue and suppliers and keep it all on time."
       },
       {
-        "title": "You enjoy",
-        "text": "On the day you relax and soak it all in. We take care of everything else."
+        "title": "The day",
+        "text": "We set up, run the timings and pack away. You enjoy it."
       }
-    ]
-  },
-  "whyUs": {
-    "eyebrow": "Why Allure & Co",
-    "heading": "What you can count on",
-    "items": [
-      {
-        "title": "One dedicated planner",
-        "text": "The same person from your first call to your final dance. No hand-offs, no repeating yourself."
-      },
-      {
-        "title": "A reply within 24 hours",
-        "text": "Every enquiry gets a personal reply within a day, and you will always know what happens next."
-      },
-      {
-        "title": "The right suppliers",
-        "text": "Florists, venues, photographers and caterers, researched for you and matched to your style and budget."
-      },
-      {
-        "title": "Flexible payment plans",
-        "text": "Spread the cost in a way that works for you, agreed upfront in writing."
-      },
-      {
-        "title": "Calm, inclusive planning",
-        "text": "Every couple and every family is welcome. Tell us about access needs, quiet spaces or traditions at the start, and we'll plan around them."
-      },
-      {
-        "title": "London-based, UK-wide",
-        "text": "Rooted in London, planning across Surrey, Kent, Essex and beyond."
-      }
-    ]
+    ],
+    "note": "One person plans your event and is there on the day. Tell us about access needs, quiet spaces or family traditions at the start, and we'll plan around them."
   },
   "packages": {
-    "eyebrow": "Packages",
-    "heading": "Choose your planning journey",
-    "intro": "Every event is unique, so every package is tailored. All enquiries start with a free consultation to find the right fit, and flexible payment plans are available.",
+    "eyebrow": "Packages & prices",
+    "heading": "Three ways to plan a wedding",
+    "intro": "From the final weeks to the whole journey. Every one starts with a free consultation.",
+    "showPrices": true,
     "items": [
       {
         "tier": "Package one",
         "name": "Final Touch",
-        "tagline": "You plan it, we bring it to life",
-        "price": "Enquire for pricing",
+        "tagline": "You plan it, we run the day",
+        "bestFor": "your venue and suppliers are booked, and you want someone calm running the day.",
+        "fromPrice": "",
+        "priceNote": "",
+        "price": "Ask for a quote",
         "featured": false,
         "features": [
           "Starts 8–12 weeks before your day",
@@ -152,8 +118,11 @@
       {
         "tier": "Package two",
         "name": "Signature",
-        "tagline": "Guidance through every step",
-        "price": "Enquire for pricing",
+        "tagline": "You plan it, with us beside you",
+        "bestFor": "you enjoy planning, and want an expert beside you while you do it.",
+        "fromPrice": "",
+        "priceNote": "",
+        "price": "Ask for a quote",
         "featured": true,
         "features": [
           "Everything in Final Touch",
@@ -166,8 +135,11 @@
       {
         "tier": "Package three",
         "name": "Luxe",
-        "tagline": "From first vision to final dance",
-        "price": "Enquire for pricing",
+        "tagline": "We plan it with you, start to finish",
+        "bestFor": "you're short on time, or you'd love to hand the whole thing over.",
+        "fromPrice": "",
+        "priceNote": "",
+        "price": "Ask for a quote",
         "featured": false,
         "features": [
           "Everything in Signature",
@@ -176,6 +148,44 @@
           "Full event design and coordination",
           "Full logistics management"
         ]
+      }
+    ],
+    "other": [
+      {
+        "name": "Proposal planning",
+        "tagline": "One private moment, planned around the two of you",
+        "text": "We find the place, set it up and keep it secret. You bring the ring.",
+        "features": [
+          "Concept, location and private space booking",
+          "Flowers, candles and signs chosen, booked and set up",
+          "A hidden photographer or videographer, if you'd like one",
+          "Discreet setup and pack-down",
+          "The Proposal-to-Wedding Pass, included"
+        ],
+        "link": "/proposals.html",
+        "linkText": "See proposal planning",
+        "enquire": "Proposal",
+        "fromPrice": "",
+        "priceNote": "",
+        "fromKey": 0
+      },
+      {
+        "name": "Showers & parties",
+        "tagline": "So the host enjoys the day too",
+        "text": "Baby showers, bridal showers, engagements, christenings, graduations and birthdays.",
+        "features": [
+          "Styling only, or full planning",
+          "Theme, colours and table details",
+          "Balloons, flowers and backdrops booked and set up",
+          "Cake, catering and supplier booking",
+          "Setup and pack-down"
+        ],
+        "link": "/celebrations.html",
+        "linkText": "See celebrations",
+        "enquire": "",
+        "fromPrice": "",
+        "priceNote": "",
+        "fromKey": 1
       }
     ],
     "addonsEyebrow": "Add-ons & mini planning",
@@ -188,7 +198,7 @@
       "DIY setup assistance",
       "Event website assistance"
     ],
-    "pricingNote": "Every package is tailored to your plans, so we quote after your free consultation. You get a clear written quote before you commit, and flexible payment plans are available."
+    "pricingNote": "Your price depends on your guest numbers, the place and how much you'd like us to do. You get a clear written quote before you commit, and we can agree a payment plan."
   },
   "reviews": {
     "eyebrow": "Kind words",
@@ -203,7 +213,7 @@
     "intro": "Real photos of setups we styled ourselves.",
     "items": [
       {
-        "image": "/images/img-018.jpg",
+        "image": "/images/rose-heart.jpg",
         "alt": "Rose and ivy heart arch with a neon Will you marry me sign, red heart balloons, candles and rose petals",
         "type": "Proposal",
         "title": "The rose heart",
@@ -228,57 +238,55 @@
       }
     ]
   },
-  "gallery": {
-    "eyebrow": "Inspiration",
-    "heading": "Styles we love",
-    "images": [
-      {
-        "image": "/images/img-036.jpg",
-        "alt": "Burgundy drapes with a hand-lettered wedding welcome sign",
-        "size": "normal"
-      },
-      {
-        "image": "/images/img-010.jpg",
-        "alt": "Ballroom reception with chandeliers and white florals",
-        "size": "normal"
-      },
-      {
-        "image": "/images/img-008.webp",
-        "alt": "Glass greenhouse venue with green velvet chairs",
-        "size": "normal"
-      },
-      {
-        "image": "/images/img-009.jpg",
-        "alt": "Watercolour tablescape with illustrated place cards",
-        "size": "normal"
-      }
-    ]
-  },
   "instagram": {
     "eyebrow": "Follow along",
-    "text": "Behind-the-scenes setups, planning tips and the little details, on Instagram and TikTok.",
+    "text": "",
     "posts": [
-      { "image": "/images/insta-1.jpg", "link": "https://www.instagram.com/allurecoevents/reel/DZYIzQnRrMB/", "caption": "Proposal setup with a rose heart arch, candles and red balloons" },
-      { "image": "/images/insta-2.jpg", "link": "https://www.instagram.com/allurecoevents/reel/DZYHJyDxFDN/", "caption": "Rooftop proposal dome with fairy lights and a candlelit path" },
-      { "image": "/images/insta-3.webp", "link": "https://www.instagram.com/allurecoevents/p/DZkq05vqz_h/", "caption": "We are Allure & Co Events: weddings, proposals and baby showers" },
-      { "image": "/images/insta-4.jpg", "link": "https://www.instagram.com/allurecoevents/reel/DZP8WTXqFod/", "caption": "Our services: proposals, baby showers, weddings and more" },
-      { "image": "/images/insta-5.webp", "link": "https://www.instagram.com/allurecoevents/p/DZXeWhuigrC/", "caption": "Our packages: Final Touch, Signature and Luxe" },
-      { "image": "/images/insta-6.webp", "link": "https://www.instagram.com/allurecoevents/p/DaLXbWECnA1/", "caption": "5 things your wedding planner does that you don't see" }
+      {
+        "image": "/images/insta-1.jpg",
+        "link": "https://www.instagram.com/allurecoevents/reel/DZYIzQnRrMB/",
+        "caption": "Proposal setup with a rose heart arch, candles and red balloons"
+      },
+      {
+        "image": "/images/insta-2.jpg",
+        "link": "https://www.instagram.com/allurecoevents/reel/DZYHJyDxFDN/",
+        "caption": "Rooftop proposal dome with fairy lights and a candlelit path"
+      },
+      {
+        "image": "/images/insta-3.webp",
+        "link": "https://www.instagram.com/allurecoevents/p/DZkq05vqz_h/",
+        "caption": "We are Allure & Co Events: weddings, proposals and baby showers"
+      },
+      {
+        "image": "/images/insta-4.jpg",
+        "link": "https://www.instagram.com/allurecoevents/reel/DZP8WTXqFod/",
+        "caption": "Our services: proposals, baby showers, weddings and more"
+      },
+      {
+        "image": "/images/insta-5.webp",
+        "link": "https://www.instagram.com/allurecoevents/p/DZXeWhuigrC/",
+        "caption": "Our packages: Final Touch, Signature and Luxe"
+      },
+      {
+        "image": "/images/insta-6.webp",
+        "link": "https://www.instagram.com/allurecoevents/p/DaLXbWECnA1/",
+        "caption": "5 things your wedding planner does that you don't see"
+      }
     ]
   },
   "checklist": {
     "eyebrow": "Free download",
-    "heading": "The ultimate wedding planning checklist",
-    "text": "Every task, month by month, from 12+ months out to the final week, so nothing falls through the cracks.",
+    "heading": "The wedding planning checklist",
+    "text": "What to book and when, from 12 months before to the last week.",
     "button": "Send it to me"
   },
   "faq": {
     "eyebrow": "Good to know",
-    "heading": "Frequently asked questions",
+    "heading": "Questions people ask us",
     "items": [
       {
         "question": "How far in advance should I book?",
-        "answer": "For weddings, we recommend getting in touch 6 to 12 months ahead. For smaller celebrations like birthdays or baby showers, a few months is usually plenty. We always try our best to fit in last-minute enquiries, so get in touch whatever your timeline."
+        "answer": "For full wedding planning, 9 to 12 months before your date is ideal. For on-the-day help, 2 to 3 months. For a proposal, four to six weeks gives you the most choice. For showers and parties, a few months is usually plenty. If your date is sooner than that, just ask."
       },
       {
         "question": "Do you travel outside of London?",
@@ -286,23 +294,27 @@
       },
       {
         "question": "Do you offer payment plans?",
-        "answer": "Yes. Events are a big investment, so we offer flexible payment plans tailored to your budget. We'll go through the options in your free consultation."
+        "answer": "Yes. We agree the amounts and dates with you in writing before you book."
       },
       {
         "question": "What happens in the free consultation?",
-        "answer": "It's a relaxed, no-obligation conversation where we get to know you and your vision, talk through your budget and timeline, and recommend the package that fits best."
+        "answer": "It's a relaxed 30-minute call, with no obligation. We talk about your ideas, your date and your budget, and tell you which kind of help would suit you."
       },
       {
         "question": "Can you work with my existing suppliers?",
-        "answer": "Absolutely. Our packages are a starting point. We'll happily coordinate with suppliers you've already booked, or find new ones where you need them."
+        "answer": "Yes. We'll happily work with the suppliers you've already booked and find the rest where you need them."
       }
     ]
   },
   "contact": {
-    "eyebrow": "Book a free consultation",
+    "eyebrow": "Send an enquiry",
     "heading": "Let's start planning",
-    "text": "Tell us a little about your event and we'll get back to you within 24 hours to arrange your free, no-obligation consultation.",
-    "calendlyHeading": "Book your free consultation call",
-    "review": { "name": "", "event": "", "quote": "" }
+    "text": "Tell us a little about your event. The first call is free, with no obligation.",
+    "calendlyHeading": "Book your free call",
+    "review": {
+      "name": "",
+      "event": "",
+      "quote": ""
+    }
   }
 }

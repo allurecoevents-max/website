@@ -1,18 +1,18 @@
 ---
 title: "From proposal to wedding: why one planner for both makes sense"
+seoTitle: "One Planner, From Proposal to Wedding"
 date: 2026-11-20
 category: Proposals
 subtitle: Keeping the same planner from the question to the "I do"
 readTime: 4 minute read
-description: Why more London couples keep one planner from the proposal to the wedding day, what it changes, and what to ask before you book.
+description: Why keep one planner from the proposal to the wedding day, what it changes, and what to ask before you book.
 cardText: What changes when the planner who knows your proposal also plans your wedding.
-image: /images/img-018.jpg
+image: /images/rose-heart.jpg
 imageAlt: Candlelit proposal with a floral heart
-intro: Most couples meet a new planner for every milestone. One person helps with the proposal, someone else styles the engagement party, and by the time wedding planning starts, you're telling your story from the beginning again. There's another way, and it's the reason Allure & Co exists.
+intro: Plan each milestone with someone new, and one person helps with the proposal, someone else styles the engagement party, and by the time wedding planning starts, you're telling your story from the beginning again. There's another way, and it's the reason Allure & Co exists.
 ctaEyebrow: Planning a proposal or a wedding?
 ctaHeading: One planner for every moment
 ctaText: Tell us where you are in your story and we'll take it from there. Every proposal we plan comes with our Proposal-to-Wedding Pass, including 10% off wedding planning.
-ctaButton: Book a free consultation
 ctaLink: /proposals.html
 ctaLinkText: Our proposal planning service
 ---

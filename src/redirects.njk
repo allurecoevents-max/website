@@ -2,7 +2,9 @@
 permalink: /_redirects
 eleventyExcludeFromCollections: true
 ---
-{%- if not home.reviews.items.length -%}
+/journal-valentines-proposal-on-a-budget.html /journal-valentines-proposal-at-home 301
+/journal-valentines-proposal-on-a-budget /journal-valentines-proposal-at-home 301
+{% if not home.reviews.items.length -%}
 /reviews.html / 302
 /reviews / 302
 {% endif -%}

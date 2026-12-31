@@ -2,15 +2,33 @@
 layout: base.njk
 ---
 {%- from "macros.njk" import hero as heroSection, split, included as includedSection, reviews as reviewsSection, faq as faqSection, cta as ctaSection -%}
-{{ heroSection(hero) }}
+{{ heroSection(hero, true, site.calendlyUrl) }}
 
-{% call split(intro, true) %}
-  {% if towns and towns.length %}
-  <ul class="towns">
-    {%- for t in towns %}<li>{{ t }}</li>{% endfor %}
-  </ul>
-  {% endif %}
-{% endcall %}
+{{ split(intro, true) }}
+
+{% if venues and venues.items %}
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ venues.eyebrow or "Real places" }}</span>
+      <h2>{{ venues.heading }}</h2>
+      {% if venues.intro %}<p class="lead">{{ venues.intro }}</p>{% endif %}
+    </div>
+    <div class="places">
+      {%- for v in venues.items %}
+      <article class="place reveal">
+        <h3>{{ v.name }}</h3>
+        <p class="place__where">{{ v.where }}</p>
+        <p>{{ v.text }}</p>
+        <p><strong>Good to know:</strong> {{ v.tip }}</p>
+        <p><a class="text-link" href="{{ v.link }}" target="_blank" rel="noopener">Venue's website<span class="visually-hidden"> for {{ v.name }}</span></a></p>
+      </article>
+      {%- endfor %}
+    </div>
+    <p class="photo-note">Details are from each venue's own website, December 2026, and can change. We're not partners of these venues, and the photos on this page are for inspiration.</p>
+  </div>
+</section>
+{% endif %}
 
 {{ includedSection(included) }}
 

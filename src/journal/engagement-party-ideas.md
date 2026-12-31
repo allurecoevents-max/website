@@ -1,5 +1,6 @@
 ---
 title: "Engagement party ideas: how to celebrate in style"
+seoTitle: "Engagement Party Ideas"
 date: 2026-11-13
 category: Celebrations
 subtitle: From intimate dinners to big celebrations
@@ -12,14 +13,13 @@ intro: You've said yes, the ring is on, and everyone wants to celebrate with you
 ctaEyebrow: Planning an engagement party?
 ctaHeading: Let's make it beautiful
 ctaText: From styling and setup to full planning, we'll take care of the details so you can enjoy the night.
-ctaButton: Plan my celebration
 ctaLink: /celebrations.html
 ctaLinkText: Our celebrations service
 ---
 ## Decide a few things first
 
 - **Who's hosting?** Traditionally a parent or close family member hosts, but many couples now host their own.
-- **When?** Most engagement parties happen within a few months of the proposal, while the excitement is fresh.
+- **When?** Within a few months of the proposal is lovely, while the excitement is fresh, but there's no rule.
 - **Who's invited?** A simple rule: only invite people you plan to invite to the wedding. It avoids awkward conversations later.
 - **Gifts?** Engagement gifts aren't expected. If guests ask, a simple "your company is the gift" on the invitation works well.
 
@@ -51,4 +51,6 @@ Your own space, beautifully transformed: balloons, florals, a styled food table 
 - A **memory table** with photos of you both growing up.
 - A **guest book** or cards where people leave advice for the marriage.
 
-Whatever you choose, keep it personal. The best engagement parties feel like the two of you.
+Choosing a colour theme? Our guide to [choosing your wedding colours](/journal-choose-wedding-colours.html) works for parties too.
+
+Whatever you choose, keep it personal. The best engagement parties feel like the two of you. And if you'd rather be a guest at your own party, see [how we plan celebrations](/celebrations.html).

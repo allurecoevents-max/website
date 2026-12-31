@@ -8,17 +8,16 @@ description: How to choose a wedding colour palette, with a simple step-by-step 
 cardText: A simple method for finding a palette that feels like you, plus seasonal ideas.
 image: /images/img-009.jpg
 imageAlt: Watercolour tablescape with illustrated place cards
-intro: Your colours tie everything together, from the flowers and tablescapes to the invitations and what everyone wears. Choosing them can feel surprisingly hard, so here's the simple method we use with couples, plus palette ideas for every season.
+intro: Your colours tie everything together, from the flowers and tablescapes to the invitations and what everyone wears. Choosing them can feel surprisingly hard, so here's a simple method, plus palette ideas for every season.
 ctaEyebrow: Want help with your colours?
 ctaHeading: Let's design your day together
-ctaText: Styling and colour palettes are part of every package. Tell us about your plans and we'll reply within 24 hours.
-ctaButton: Book a free consultation
+ctaText: Tell us about your plans and the colours you love. The first call is free.
 ctaLink: /weddings.html
 ctaLinkText: Our wedding planning
 ---
 ## Start with your venue
 
-Your venue already has colours: the walls, the floors, the curtains, the garden. Work with them rather than against them. A grand ballroom with gold details suits rich, warm tones. A glasshouse or garden suits greenery and soft whites. A modern warehouse is a blank canvas for bolder choices.
+Your venue already has colours: the walls, the floors, the curtains, the garden. Work with them rather than against them. (Still looking? Start with our guide to [choosing a wedding venue in London](/journal-choose-wedding-venue-london.html).) A grand ballroom with gold details suits rich, warm tones. A glasshouse or garden suits greenery and soft whites. A modern warehouse is a blank canvas for bolder choices.
 
 > **Tip:** take photos of your venue at the time of day you'll marry. The light changes how every colour looks.
 
@@ -61,4 +60,4 @@ You don't need your colours on everything. They work best repeated in a few plac
 
 ## Need a second opinion?
 
-Choosing colours is one of the most enjoyable parts of planning, and it helps to have someone who has seen how palettes look on the day. We'd love to help you create yours.
+Choosing colours is one of the most enjoyable parts of planning, and it helps to have a second pair of eyes. Styling is part of our [wedding planning](/weddings.html), and we'd love to help you create yours.

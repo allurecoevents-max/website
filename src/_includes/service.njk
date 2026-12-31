@@ -1,8 +1,8 @@
 ---
 layout: base.njk
 ---
-{%- from "macros.njk" import hero as heroSection, split, included as includedSection, gallery as gallerySection, reviews as reviewsSection, faq as faqSection, cta as ctaSection -%}
-{{ heroSection(hero) }}
+{%- from "macros.njk" import hero as heroSection, relatedLinks, split, included as includedSection, gallery as gallerySection, reviews as reviewsSection, faq as faqSection, cta as ctaSection -%}
+{{ heroSection(hero, true, site.calendlyUrl) }}
 
 {{ split(intro) }}
 
@@ -35,7 +35,7 @@ layout: base.njk
     <div class="cards">
       {%- for t in types %}
       <div class="card reveal">
-        <div class="card__img">{% image t.image, t.imageAlt, "(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px" %}</div>
+        <div class="card__img">{% image t.image, t.imageAlt, "(max-width: 600px) 100vw, (max-width: 960px) 50vw, 380px", "", true, "", "3/4" %}</div>
         <div class="card__body"><h3>{{ t.title }}</h3><p>{{ t.text }}</p></div>
       </div>
       {%- endfor %}
@@ -84,20 +84,12 @@ layout: base.njk
       <span class="eyebrow">{{ related.eyebrow or "Keep reading" }}</span>
       <h2>{{ related.heading or "You might also like" }}</h2>
     </div>
-    <div class="related reveal">
-      {%- for r in related.items %}
-      <a class="related__item" href="{{ r.link }}">
-        <span class="related__title">{{ r.title }}</span>
-        {% if r.text %}<span class="related__text">{{ r.text }}</span>{% endif %}
-        <span class="related__arrow" aria-hidden="true">→</span>
-      </a>
-      {%- endfor %}
-    </div>
+    {{ relatedLinks(related.items) }}
   </div>
 </section>
 {% endif %}
 
-{% include "guide-form.njk" %}
+{% if emailForm == "checklist" %}{% include "checklist-form.njk" %}{% else %}{% include "guide-form.njk" %}{% endif %}
 
 {{ faqSection(faq) }}
 

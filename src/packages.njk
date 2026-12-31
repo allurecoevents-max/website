@@ -1,0 +1,180 @@
+---
+layout: base.njk
+permalink: /packages.html
+title: Packages
+seoTitle: Wedding & Proposal Planning Packages
+description: "Compare our wedding planning packages, proposal planning and party styling in London. See what's included, where prices start and how quotes work."
+notAService: true
+hero:
+  eyebrow: Packages & pricing
+  heading: As much help
+  headingItalic: as you'd like
+  text: Three wedding packages, plus proposal planning and party styling. Here's what each one includes, and how we work out your price.
+  image: /images/packages-palace.jpg
+  imageAlt: Blush palace room with a crystal chandelier, slim gold chairs and white rose centrepieces
+compare:
+  eyebrow: Side by side
+  heading: Which one is right for you?
+  intro: The main difference is how much of the work you'd like to keep, and how much you'd like to hand over.
+  rows:
+    - { item: When we start, a: 8 to 12 weeks before, b: Part-way through, c: Soon after you're engaged }
+    - { item: Finding the venue and suppliers, a: You, b: "You, with our recommendations", c: Us }
+    - { item: Budget, a: You, b: "You, with guidance from us", c: "Us, with you" }
+    - { item: Design and styling, a: You, b: "You, with advice from us", c: "Us, with you" }
+    - { item: Planning meetings, a: Venue walkthrough, b: Regular check-ins, c: Unlimited }
+    - { item: Timeline and running order, a: Us, b: Us, c: Us }
+    - { item: Running the day, a: Us, b: Us, c: Us }
+quote:
+  eyebrow: How pricing works
+  heading: How your quote works
+  intro: No two events are the same, so we quote for yours once we know what you'd like.
+  steps:
+    - title: Tell us your plans
+      text: Your date, place, rough guest numbers and what you'd like help with. A few lines is plenty.
+    - title: Free consultation
+      text: A relaxed call to talk through your ideas and budget, with no obligation.
+    - title: A clear written quote
+      text: You see what's included and what it costs before you commit to anything.
+    - title: Pay in stages
+      text: We agree the amounts and dates with you in writing before you book.
+changes:
+  heading: What changes the price
+  items:
+    - How many guests you're expecting
+    - The location, and any travel outside London
+    - How many suppliers there are to manage
+    - How much design and styling you'd like
+    - How soon the date is
+separate:
+  heading: What's paid separately
+  text: Venue hire, flowers, decor hire, food and drink and other suppliers aren't part of our planning fee. They're passed on to you at cost, so you can always see where your money goes.
+pricingFaq:
+  eyebrow: Good to know
+  heading: Questions about pricing
+  items:
+    - question: Is the starting price what I'll pay?
+      answer: It's where our planning fee starts. Yours depends on your guest numbers, the place and how much you'd like us to do. You get a clear written quote after your free consultation, before you commit to anything.
+    - question: Can I mix and match?
+      answer: Yes. The packages are a starting point. If you're between two, tell us what you'd like to keep and what you'd like to hand over, and we'll shape one around you.
+    - question: I've already booked some suppliers. Is that a problem?
+      answer: Not at all. We'll happily work with the suppliers you've booked and help you find the rest where you need them.
+    - question: Do you offer payment plans?
+      answer: Yes. We agree the amounts and dates with you in writing before you book.
+    - question: Do you charge for travel outside London?
+      answer: Travel outside London may carry a small additional fee depending on the location. We'll always tell you upfront during your free consultation.
+cta:
+  heading: Ready for a clear price?
+  text: Tell us your date and your plans, and we'll send you a written quote after a free call.
+  image: /images/img-007.jpg
+---
+{%- from "macros.njk" import hero as heroSection, packageCards, priceStrip, faq as faqSection, cta as ctaSection -%}
+{{ heroSection(hero, true, site.calendlyUrl) }}
+
+<nav class="jump" aria-label="On this page">
+  <div class="wrap">
+    <a href="#wedding-packages">Wedding packages</a>
+    <a href="#compare">Compare</a>
+    <a href="#proposals-parties">Proposals &amp; parties</a>
+    <a href="#quote">How pricing works</a>
+  </div>
+</nav>
+
+<section class="section" id="wedding-packages">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Wedding packages</span>
+      <h2>{{ home.packages.heading }}</h2>
+      <p class="lead">{{ home.packages.intro }}</p>
+    </div>
+    {{ packageCards(home.packages, "/?type=Wedding#contact") }}
+    {{ priceStrip(prices) }}
+  </div>
+</section>
+
+<section class="section section--cream" id="compare">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ compare.eyebrow }}</span>
+      <h2>{{ compare.heading }}</h2>
+      <p class="lead">{{ compare.intro }}</p>
+    </div>
+    <div class="compare compare--packages reveal">
+      <table>
+        <thead><tr><td></td><th scope="col">Final Touch</th><th scope="col">Signature</th><th scope="col">Luxe</th></tr></thead>
+        <tbody>
+          {%- for r in compare.rows %}
+          <tr><th scope="row">{{ r.item }}</th><td data-label="Final Touch">{{ r.a }}</td><td data-label="Signature">{{ r.b }}</td><td data-label="Luxe">{{ r.c }}</td></tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="compare__note reveal">Still deciding? Read <a href="/journal-wedding-planner-vs-coordinator.html">planner or on-the-day coordinator: which do you need?</a></p>
+  </div>
+</section>
+
+<section class="section" id="proposals-parties">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Proposals &amp; parties</span>
+      <h2>Not planning a wedding?</h2>
+    </div>
+    <div class="offers">
+      {%- for o in home.packages.other %}
+      <article class="offer reveal">
+        <h3>{{ o.name }}</h3>
+        <p class="package__tag">{{ o.tagline }}</p>
+        <p>{{ o.text }}</p>
+        {% if home.packages.showPrices and o.fromKey is defined %}<p class="package__price"><span>Planning from</span> {{ prices.list[o.fromKey].from }}</p>{% endif %}
+        <ul class="included included--one">
+          {%- for f in o.features %}<li>{{ f }}</li>{% endfor %}
+        </ul>
+        <div class="btn-row btn-row--links">
+          <a class="btn btn--ghost" href="/{% if o.enquire %}?type={{ o.enquire | urlencode }}{% endif %}#contact">Ask for a quote<span class="visually-hidden"> for {{ o.name | lower }}</span></a>
+          <a class="text-link" href="{{ o.link }}">{{ o.linkText }}</a>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+    <div class="addons reveal">
+      <span class="eyebrow">{{ home.packages.addonsEyebrow }}</span>
+      <p>{{ home.packages.addonsIntro }}</p>
+      <ul>{% for a in home.packages.addons %}<li>{{ a }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--ink" id="quote">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ quote.eyebrow }}</span>
+      <h2>{{ quote.heading }}</h2>
+      <p class="lead">{{ quote.intro }}</p>
+    </div>
+    <div class="steps">
+      {%- for step in quote.steps %}
+      <div class="step reveal"><span class="step__num">0{{ loop.index }}</span><h3>{{ step.title }}</h3><p>{{ step.text }}</p></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap price-notes">
+    <div class="reveal">
+      <h2 class="h3">{{ changes.heading }}</h2>
+      <ul class="included included--one">{% for i in changes.items %}<li>{{ i }}</li>{% endfor %}</ul>
+    </div>
+    <div class="reveal">
+      <h2 class="h3">{{ separate.heading }}</h2>
+      <p>{{ separate.text }}</p>
+      <h2 class="h3">Planned your proposal with us?</h2>
+      <p>Your <a href="/proposal-to-wedding-pass.html">Proposal-to-Wedding Pass</a> takes 10% off our wedding planning fee, and off styling for your engagement party and bridal shower.</p>
+    </div>
+  </div>
+</section>
+
+{% include "guide-form.njk" %}
+
+{{ faqSection(pricingFaq, false, "pricing-faq") }}
+
+{{ ctaSection(cta, site.calendlyUrl) }}

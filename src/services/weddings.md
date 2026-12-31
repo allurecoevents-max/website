@@ -2,27 +2,27 @@
 title: Weddings
 order: 1
 enquiryType: Wedding
-cardText: Full planning, partial planning or on-the-day coordination for your perfect day.
+emailForm: checklist
+cardText: Full planning, partial planning or on-the-day coordination.
 cardImage: /images/img-010.jpg
 cardImageAlt: Ballroom wedding reception with chandeliers and white flowers
 seoTitle: Wedding Planner London
 seoDescription: London wedding planner offering full planning, partial planning and on-the-day coordination across the UK. Book a free consultation with Allure & Co Events.
 hero:
   eyebrow: Wedding planning · London & UK
-  heading: Your wedding,
+  heading: London wedding planning,
   headingItalic: beautifully handled
-  text: From the first venue visit to the last dance, we plan every detail so you can simply be present with the people you love.
+  text: We find the venue, book the suppliers and run the day. You get to enjoy it.
   image: /images/img-008.webp
   imageAlt: Glasshouse wedding reception with green drapes, chandeliers and hanging lights
-  button: Book a free consultation
 intro:
   eyebrow: Wedding planning
-  heading: Planned with precision,
-  headingItalic: felt with love
+  heading: What it's like
+  headingItalic: to plan with us
   text: |-
-    Planning a wedding is hundreds of decisions, dozens of suppliers and a timeline that has to work to the minute. We take that weight off you. Whether you want us from day one or just to run the day itself, you get one calm, organised person who knows every detail of your plan.
+    There's a lot to decide and a lot of people to book. You get one person who keeps track of all of it, whether you want us from the start or only to run the day.
 
-    We plan weddings of every size, from intimate London dinners to grand ballroom celebrations and multi-day cultural weddings, always tailored to your style and your budget.
+    We can plan any size, from a small London dinner to a ballroom wedding or a celebration over several days.
   image: /images/img-010.jpg
   imageAlt: Ballroom reception with chandeliers and white florals
 steps:
@@ -31,30 +31,30 @@ steps:
   intro: Whichever package you choose, here's how we work together.
   items:
     - title: Free consultation
-      text: We talk through your vision, guest list, budget and date, and recommend the right level of help.
+      text: We talk about your ideas, guest list, budget and date, and tell you which kind of help would suit you.
     - title: Your plan
-      text: You get a clear written quote and a timeline. From then on, you always know what happens next.
+      text: You get a clear written quote and a timeline, so you know what happens next.
     - title: We plan together
-      text: Venues, suppliers, styling and logistics, with regular check-ins so nothing is missed.
+      text: We book the venue and suppliers, plan the styling and check in with you regularly.
     - title: Your day
-      text: We run everything on the day, from setup to the last dance, so you can simply enjoy it.
+      text: We set up, run the timings and look after your suppliers until the end of the night.
 related:
   eyebrow: Keep reading
   heading: More ways we can help
   items:
     - title: Town hall & micro weddings
-      text: Small wedding, big feeling, for up to 40 guests.
+      text: For up to 40 guests, planned and styled.
       link: /town-hall-micro-weddings-london.html
     - title: Proposal-to-Wedding Pass
       text: Planned your proposal with us? Save 10% on your wedding.
       link: /proposal-to-wedding-pass.html
     - title: How much does a wedding planner cost?
-      text: What London couples pay, and what you get.
+      text: What planners charge, and what you get.
       link: /journal-wedding-planner-cost-london.html
 compare:
   eyebrow: Already have a venue coordinator?
   heading: Venue coordinator or wedding planner?
-  intro: Many venues include a coordinator, and they're brilliant at what they do. But their job is the venue. Ours is your whole day.
+  intro: Many venues include a coordinator, and they're good at what they do. But they look after the venue. We look after your whole day.
   leftLabel: Venue coordinator
   rightLabel: Allure & Co
   rows:
@@ -69,7 +69,7 @@ compare:
       right: Florist, photographer, music, cake, transport and more
     - item: Your timeline for the whole day
       left: Venue timings only
-      right: Morning to last dance, shared with every supplier
+      right: Morning to the end of the night, shared with every supplier
     - item: Styling and setup
       left: Rarely
       right: Yes, including your personal details
@@ -94,7 +94,7 @@ included:
     - Ceremony and reception setup supervision
     - On-the-day coordination of guests and suppliers
   button: Compare packages
-  buttonLink: /#packages
+  buttonLink: /packages.html
 gallery:
   - image: /images/img-010.jpg
     alt: Luxury wedding reception ballroom
@@ -108,24 +108,23 @@ gallery:
   - image: /images/img-008.webp
     alt: Greenhouse wedding venue
     size: wide
-  - image: /images/img-016.jpg
-    alt: Table styled with pastel flowers, candles and peach napkins
+  - image: /images/packages-palace.jpg
+    alt: Blush palace room with a crystal chandelier and slim gold chairs
     size: wide
 faq:
   eyebrow: Wedding FAQ
-  heading: Questions couples ask
+  heading: Good questions to ask
   items:
     - question: When should we book a wedding planner?
-      answer: Ideally 9 to 12 months before your wedding for full planning, so we can help secure the best venues and suppliers. For on-the-day coordination, 2 to 3 months ahead is usually fine.
+      answer: For full planning, 9 to 12 months before your date is ideal. For on-the-day help, 2 to 3 months. If your date is sooner than that, just ask.
     - question: What's the difference between full planning and on-the-day coordination?
       answer: With full planning (Luxe) we're with you from the beginning, covering venue, suppliers, design and logistics. With on-the-day coordination (Final Touch) you plan everything, and we join you 8 to 12 weeks before the day to check every detail, confirm your suppliers and run the day smoothly.
     - question: Do you plan cultural and multi-day weddings?
-      answer: Yes. We love planning weddings that bring traditions together, and we'll make sure every ceremony and custom is given the care it deserves.
+      answer: Yes. Tell us about each ceremony and custom at the start, and we'll plan the timings, the rooms and the suppliers around them.
     - question: Do you offer payment plans?
-      answer: Yes, we offer flexible payment plans. We'll talk through options in your free consultation.
+      answer: Yes. We agree the amounts and dates with you in writing before you book.
 cta:
   heading: Let's plan your wedding together
-  text: Tell us about your day and we'll reply within 24 hours.
-  button: Book a free consultation
-  image: /images/img-036.jpg
+  text: Tell us your date and what you'd like help with. The first call is free.
+  image: /images/packages-palace.jpg
 ---
