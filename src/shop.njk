@@ -2,135 +2,215 @@
 layout: base.njk
 permalink: /shop.html
 title: Shop
-seoTitle: The Complete Wedding Planner & Checklist | Shop | Allure & Co Events
-description: The Complete Wedding Planner & Checklist from Allure & Co Events. 160 pages, 58 sections, UK A4, with free Hen Party and Bridal Shower planners. Instant download.
-ogImage: /images/shop/planner-cover.jpg
-# Hidden until the Stripe links are in: kept out of Google, the sitemap and the menu.
-# To launch: set noindex to false, add "Shop" to navItems in _includes/base.njk.
-noindex: true
-product:
-  name: The Complete Wedding Planner & Checklist
-  fullPrice: "14.99"
-  salePrice: "9.99"
-  # Paste each colour's Stripe payment link here (buy.stripe.com/...). Empty = "Coming soon".
-  colours:
-    - id: blush
-      label: Blush
-      swatch: "#e8b4b0"
-      stripe: ""
-    - id: sage
-      label: Sage
-      swatch: "#9caf88"
-      stripe: ""
-    - id: navy
-      label: Navy
-      swatch: "#2f3e5c"
-      stripe: ""
-  images:
-    - src: /images/shop/planner-cover.jpg
-      alt: The Complete Wedding Planner and Checklist, with bonus Hen Party and Bridal Shower planners
-    - src: /images/shop/planner-sheet-a.jpg
-      alt: Inside the planner, budget tracker, guest list, vision board, timeline and 12-month roadmap
-    - src: /images/shop/planner-sheet-b.jpg
-      alt: Planner sections and formats, GoodNotes, iPad, printable
-  includes:
-    - 160 pages, 58 planning sections, UK A4
-    - Budget tracker, guest list and RSVP, seating chart
-    - 12-month checklist and wedding-day timeline
-    - Vendor, venue, floral, photography and beauty planners
-    - Honeymoon planner and vision board
-    - "Bonus: Hen Party Planner and Bridal Shower Planner"
-  formats:
-    - GoodNotes and iPad (digital, with tabs)
-    - Fillable PDF
-    - Editable Canva pages
-    - Printable at home, as many times as you like
+seoTitle: UK Wedding Planner, 219 Pages | Shop | Allure & Co Events
+description: A 219-page wedding planner for UK weddings, in navy, blush or sage. Type in it, write on a tablet or print it. Comes with a spreadsheet and hen party and bridal shower planners.
+ogImage: /images/shop/planners-share.jpg
+imageAlt: The wedding planner covers in sage, blush and navy, with painted flowers
+# To launch: 1. paste each colour's Stripe payment link below, 2. set "shopLive" to true in _data/site.json.
+# In Stripe, turn on the box that makes people agree to the terms before they pay (see "Good to know" below).
+# The planner PDFs and spreadsheets must never go in this repository: it is public.
+# The pictures come from etsy-planner/tools-shop-pictures.py in the allure repository.
+pack:
+  price: "9.99"
+  laterPrice: "14.99"
+  offerEnds: 31 August 2027
+colours:
+  - { id: blush, label: Blush, swatch: "#e2a5a3", stripe: "" }   # buy.stripe.com/... Empty = "Coming soon"
+  - { id: navy, label: Navy, swatch: "#26427f", stripe: "" }
+  - { id: sage, label: Sage, swatch: "#8ba083", stripe: "" }
+files:
+  - { img: wedding, name: Wedding planner to type in, text: "219 pages. The budget pages add themselves up.", alt: "Wedding planner cover with painted flowers" }
+  - { img: after, name: Wedding planner for tablets and printing, text: "The same 219 pages, to write on with a tablet pen or print at home.", alt: "The first page of the After section, with a painted suitcase and sun hat" }
+  - { img: spreadsheet, name: Spreadsheet, text: "For Excel or Google Sheets. Type your date in once and it works out your deadlines.", alt: "Three pages of the spreadsheet, filled in with a made-up wedding" }
+  - { img: hen, name: Hen party planner, text: "32 pages for whoever got asked to organise it.", alt: "Hen party planner cover with painted flowers, champagne and two glasses" }
+  - { img: shower, name: Bridal shower planner, text: "28 pages, with games people don't hate.", alt: "Bridal shower planner cover with painted flowers and a stack of presents" }
+inside:
+  - { img: money, name: Every section starts like this }
+  - { img: deadlines, name: Your deadlines }
+  - { img: budget, name: The budget }
+  - { img: month, name: "A page for every month of 2027 and 2028" }
+  - { img: guests, name: The guest list }
+  - { img: tables, name: The table plan }
+  - { img: notice, name: Giving notice }
+  - { img: the-day, name: "The day, hour by hour" }
+  - { img: bingo, name: Hen party bingo }
+  - { img: games, name: Bridal shower games }
 ---
+{%- set first = colours[0].id -%}
 <style>
-  .shop { display:grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: start; }
-  .shop__main { width:100%; height:auto; border-radius: 12px; display:block; }
-  .shop__thumbs { display:flex; gap:.6rem; margin-top:.8rem; }
-  .shop__thumbs button { padding:0; border:2px solid transparent; border-radius:8px; background:none; cursor:pointer; width:84px; }
-  .shop__thumbs button[aria-pressed="true"] { border-color: currentColor; }
-  .shop__thumbs img { width:100%; border-radius:6px; display:block; }
-  .shop__price { font-size:1.9rem; margin:.4rem 0 .2rem; }
-  .shop__price s { opacity:.55; font-size:1.2rem; margin-left:.5rem; }
-  .shop__offer { font-size:.95rem; opacity:.8; margin:0 0 1.2rem; }
-  .shop__colours { display:flex; gap:.6rem; margin:.5rem 0 1.4rem; flex-wrap:wrap; }
-  .shop__colours label { display:flex; align-items:center; gap:.45rem; border:1px solid rgba(0,0,0,.18); border-radius:999px; padding:.45rem .9rem; cursor:pointer; }
-  .shop__colours input { position:absolute; opacity:0; pointer-events:none; }
-  .shop__colours input:checked + label { border-color: currentColor; box-shadow: 0 0 0 1px currentColor; }
-  .shop__colours input:focus-visible + label { outline:2px solid currentColor; outline-offset:2px; }
-  .shop__dot { width:14px; height:14px; border-radius:50%; display:inline-block; }
-  .shop__buy[aria-disabled="true"] { opacity:.5; pointer-events:none; }
-  .shop ul { padding-left:1.1rem; }
-  .shop h2 { font-size:1.15rem; margin:1.6rem 0 .4rem; }
-  .shop__small { font-size:.9rem; opacity:.8; }
-  @media (max-width: 800px) { .shop { grid-template-columns: 1fr; gap: 1.8rem; } }
+  .shop-top { padding: clamp(36px, 5vw, 72px) 0 clamp(56px, 7vw, 96px); }
+  .shop-top__grid { display:grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 5vw, 72px); align-items:center; }
+  .shop-top h1 { font-size: clamp(2.5rem, 5vw, 3.9rem); }
+  .shop-fan { position:relative; aspect-ratio: 1 / .92; background: var(--cream); overflow:hidden; }
+  .shop-fan img { position:absolute; width:40%; height:auto; box-shadow: var(--shadow), 0 2px 10px rgba(29,25,22,.14); }
+  .shop-fan img:nth-child(1) { left:6%; top:22%; transform: rotate(-6deg); }
+  .shop-fan img:nth-child(2) { right:6%; top:22%; transform: rotate(6deg); }
+  .shop-fan img:nth-child(3) { left:25%; width:50%; top:11%; }
+  .shop-price { font-family: var(--serif); font-size: 2.7rem; line-height:1; margin: 1.6rem 0 .5rem; }
+  .shop-offer { color: var(--ink-soft); margin-bottom: 1.4rem; }
+  .shop-colours { border:0; padding:0; margin:0 0 1.5rem; display:flex; flex-wrap:wrap; gap:.6rem; }
+  .shop-colours legend { padding:0; margin-bottom:.6rem; }
+  .shop-colours input { position:absolute; opacity:0; pointer-events:none; }
+  .shop-colours label { display:inline-flex; align-items:center; gap:.6rem; min-height:46px; padding:.4rem 1.1rem; border:1px solid var(--line); background:var(--white); cursor:pointer; }
+  .shop-colours i { width:18px; height:18px; border-radius:50%; }
+  .shop-colours input:checked + label { border-color:var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+  .shop-colours input:focus-visible + label { outline:2px solid var(--accent); outline-offset:3px; }
+  .shop-buy[aria-disabled="true"], .shop-buy[aria-disabled="true"]:hover { background: var(--cream); color: var(--ink-soft); border-color: var(--line); cursor: default; }
+  .shop-facts { list-style:none; padding:0; margin: 1.8rem 0 0; border-top:1px solid var(--line); }
+  .shop-facts li { padding:.7rem 0; border-bottom:1px solid var(--line); }
+  .shop-row { --n:5; --g: clamp(16px, 2.4vw, 30px); display:flex; flex-wrap:wrap; justify-content:center; gap: clamp(28px, 3vw, 40px) var(--g); margin-top: 2.4rem; }
+  .shop-row > * { width: calc((100% - (var(--n) - 1) * var(--g)) / var(--n) - .1px); }
+  .shop-row img { width:100%; height:auto; box-shadow: var(--shadow); }
+  .shop-row h3 { font-size:1.3rem; margin: 1.1rem 0 .3rem; text-wrap: balance; }
+  .shop-row p { font-size:.95rem; line-height:1.5; margin:0; color: var(--ink-soft); }
+  .shop-page { display:block; padding:0; border:0; background:none; font:inherit; color:inherit; text-align:left; cursor: zoom-in; align-self:start; }
+  .shop-page span { display:block; margin-top:.8rem; font-size:.95rem; line-height:1.4; }
+  .shop-page:focus-visible { outline:2px solid var(--accent); outline-offset:6px; }
+  .shop-cols { display:grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 88px); }
+  .shop-cols ul { padding-left:1.2rem; margin:0; }
+  .shop-cols li { margin-bottom:.7rem; }
+  .shop-zoom { border:0; padding:0; background:none; max-width:min(94vw, 720px); max-height:94vh; }
+  .shop-zoom::backdrop { background: rgba(29,25,22,.8); }
+  .shop-zoom img { width:auto; max-width:100%; max-height: calc(94vh - 60px); margin:auto; }
+  .shop-zoom button { display:block; margin: 0 0 10px auto; padding:.7rem 1.4rem; }
+  @media (max-width: 960px) { .shop-row { --n:3; } }
+  @media (max-width: 760px) {
+    .shop-top__grid, .shop-cols { grid-template-columns: 1fr; }
+    .shop-row { --n:2; }
+    .shop-top .btn { width:100%; }
+  }
 </style>
 
-<section class="section">
-  <div class="wrap">
-    <div class="shop">
-      <div>
-        <img class="shop__main" id="shop-main" src="{{ product.images[0].src }}" alt="{{ product.images[0].alt }}" width="1400" height="933">
-        <div class="shop__thumbs">
-          {%- for img in product.images %}
-          <button type="button" data-src="{{ img.src }}" data-alt="{{ img.alt }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" aria-label="Show picture {{ loop.index }}"><img src="{{ img.src }}" alt="" loading="lazy"></button>
-          {%- endfor %}
-        </div>
-      </div>
-
-      <div>
-        <span class="eyebrow">Shop · Instant download</span>
-        <h1>{{ product.name }}</h1>
-        <p class="shop__price"><strong>£{{ product.salePrice }}</strong><s aria-label="Full price">£{{ product.fullPrice }}</s></p>
-        <p class="shop__offer">Launch offer: £{{ product.salePrice }} until 31 August 2027, then £{{ product.fullPrice }}.</p>
-
-        <p><strong>Choose your colour</strong></p>
-        <div class="shop__colours" role="radiogroup" aria-label="Colour">
-          {%- for c in product.colours %}
-          <input type="radio" name="colour" id="colour-{{ c.id }}" value="{{ c.id }}" data-link="{{ c.stripe }}" {{ "checked" if loop.first }}>
-          <label for="colour-{{ c.id }}"><span class="shop__dot" style="background:{{ c.swatch }}"></span>{{ c.label }}</label>
-          {%- endfor %}
-        </div>
-
-        <a class="btn shop__buy" id="shop-buy" href="#" aria-disabled="true">Coming soon</a>
-        <p class="shop__small">Secure payment by Stripe. Your download link appears straight after payment and is emailed to you.</p>
-
-        <h2>What's inside</h2>
-        <ul>{% for i in product.includes %}<li>{{ i }}</li>{% endfor %}</ul>
-
-        <h2>Every format included</h2>
-        <ul>{% for f in product.formats %}<li>{{ f }}</li>{% endfor %}</ul>
-
-        <h2>Good to know</h2>
-        <p class="shop__small">This is a digital product: nothing is posted to you. Because it downloads straight away, it can't be returned once downloaded, but if a file won't open, email us and we'll put it right. For personal use only.</p>
-
-        <h2>Want help with the real thing?</h2>
-        <p class="shop__small">We plan proposals, engagement parties, showers and weddings across London. <a href="/#contact">Send an enquiry</a>.</p>
-      </div>
+<section class="shop-top">
+  <div class="wrap shop-top__grid">
+    <div class="shop-fan">
+      <img data-shop="hen" src="/images/shop/{{ first }}-hen.webp" alt="" width="1000" height="1414">
+      <img data-shop="shower" src="/images/shop/{{ first }}-shower.webp" alt="" width="1000" height="1414">
+      <img data-shop="wedding" src="/images/shop/{{ first }}-wedding.webp" alt="The wedding planner, with the hen party and bridal shower planners behind it" width="1000" height="1414" fetchpriority="high">
+    </div>
+    <div>
+      <span class="eyebrow">Shop · Planners</span>
+      <h1>The Wedding <em class="script">Planner</em></h1>
+      <p class="lead">219 pages, made for UK weddings. Type in it, write on it with a tablet pen, or print it and scribble. It comes with a matching spreadsheet, a hen party planner and a bridal shower planner.</p>
+      <p class="shop-price">£{{ pack.price }}</p>
+      <p class="shop-offer">Launch price until {{ pack.offerEnds }}. It goes up to £{{ pack.laterPrice }} after that.</p>
+      <fieldset class="shop-colours">
+        <legend>Pick your colour</legend>
+        {%- for c in colours %}
+        <div><input type="radio" name="colour" id="colour-{{ c.id }}" value="{{ c.id }}" data-label="{{ c.label }}" data-link="{{ c.stripe }}"{{ " checked" if loop.first }}><label for="colour-{{ c.id }}"><i style="background:{{ c.swatch }}"></i>{{ c.label }}</label></div>
+        {%- endfor %}
+      </fieldset>
+      <a class="btn shop-buy" id="shop-buy" role="link" aria-disabled="true">Coming soon</a>
+      <ul class="shop-facts">
+        <li>Five files in the colour you pick, for one price</li>
+        <li>A download, so nothing comes in the post</li>
+        <li>Print it as many times as you like for your own wedding</li>
+      </ul>
     </div>
   </div>
 </section>
 
+<section class="section section--cream">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <p class="lead">Five files, all in the same colour. Send the hen and shower planners to whoever's organising those.</p>
+    <div class="shop-row">
+      {%- for p in files %}
+      <div>
+        <img data-shop="{{ p.img }}" src="/images/shop/{{ first }}-{{ p.img }}.webp" alt="{{ p.alt }}" width="1000" height="1414" loading="lazy">
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Have a look inside</h2>
+    <p class="lead">Tap a page to see it bigger.</p>
+    <div class="shop-row">
+      {%- for p in inside %}
+      <button type="button" class="shop-page" data-name="{{ p.name }}">
+        <img data-shop="{{ p.img }}" src="/images/shop/{{ first }}-{{ p.img }}.webp" alt="" width="1000" height="1414" loading="lazy">
+        <span>{{ p.name }}</span>
+      </button>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--cream">
+  <div class="wrap shop-cols">
+    <div>
+      <h2>In the wedding planner</h2>
+      <ul>
+        <li><strong>Plan:</strong> what to do each month, from twelve months out to the day before, a short version if you've got less than six, and giving notice</li>
+        <li><strong>Calendar:</strong> every month of 2027 and 2028 with UK bank holidays, and a blank month for any other year</li>
+        <li><strong>Money:</strong> the budget, payments, savings, and what other UK couples spend</li>
+        <li><strong>Guests:</strong> room for 214 guests and 20 tables, allergies, and invitation wording to copy</li>
+        <li><strong>Venue:</strong> what to ask, four visit sheets and a page to compare them</li>
+        <li><strong>Suppliers:</strong> 15 kinds, with questions and room for three quotes each</li>
+        <li><strong>Style:</strong> colours, flowers, outfits, rings and anything you're making</li>
+        <li><strong>Ceremony:</strong> readings, music, order of service and vows</li>
+        <li><strong>Party:</strong> food, how much drink to buy, playlists and speeches</li>
+        <li><strong>The day:</strong> hour by hour, who's doing what, and what happens if it rains</li>
+        <li><strong>After:</strong> thank yous, changing your name and the honeymoon</li>
+      </ul>
+    </div>
+    <div>
+      <h2>How to use it</h2>
+      <ul>
+        <li><strong>On a computer:</strong> open the type-in planner in Adobe Acrobat Reader, which is free. Click a line to type and a square to tick it.</li>
+        <li><strong>On a tablet:</strong> open the tablet planner in an app such as Goodnotes and write on it.</li>
+        <li><strong>On paper:</strong> it's A4. Print only the pages you need. Nobody needs all 219.</li>
+      </ul>
+      <h2 style="margin-top:2.4rem">Good to know</h2>
+      <ul>
+        <li>The legal pages cover England and Wales, Scotland and Northern Ireland, and were checked in December 2026. Rules and fees change, so check with your register office or place of worship before you book.</li>
+        <li>The adding up may not work in every phone or tablet app. Use the spreadsheet for sums there.</li>
+        <li>It's for your own wedding. Please don't resell it or share the files.</li>
+        <li>You normally have 14 days to change your mind about something you buy online. With a download that ends once it starts, and we'll ask you to agree to that before you pay.</li>
+        <li>If a file won't open or something's wrong, <a href="mailto:{{ site.email }}">email us</a> and we'll put it right.</li>
+        <li>We used AI tools for the pictures, and to help write and lay out the pages.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section center">
+  <div class="wrap narrow">
+    <h2>Rather have some help?</h2>
+    <p class="lead">We plan proposals, engagement parties, showers and weddings across London.</p>
+    <a class="btn btn--ghost" href="/#contact">Send an enquiry</a>
+  </div>
+</section>
+
+<dialog class="shop-zoom" id="shop-zoom" aria-label="Planner page"><button type="button" class="btn btn--light">Close</button><img src="" alt=""></dialog>
 <script>
 (function () {
-  var main = document.getElementById('shop-main');
-  document.querySelectorAll('.shop__thumbs button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      main.src = b.dataset.src; main.alt = b.dataset.alt;
-      document.querySelectorAll('.shop__thumbs button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-    });
-  });
+  // Picking a colour changes every picture on the page and where the button goes
   var buy = document.getElementById('shop-buy');
-  function update() {
-    var c = document.querySelector('input[name="colour"]:checked');
-    var link = c && c.dataset.link;
-    if (link) { buy.href = link; buy.removeAttribute('aria-disabled'); buy.textContent = 'Buy now · £{{ product.salePrice }}'; }
-    else { buy.href = '#'; buy.setAttribute('aria-disabled', 'true'); buy.textContent = 'Coming soon'; }
+  function show() {
+    var c = document.querySelector('.shop-colours input:checked');
+    if (!c) return;
+    document.querySelectorAll('img[data-shop]').forEach(function (i) {
+      var src = '/images/shop/' + c.value + '-' + i.dataset.shop + '.webp';
+      if (i.getAttribute('src') !== src) i.src = src;
+    });
+    if (c.dataset.link) { buy.href = c.dataset.link; buy.removeAttribute('aria-disabled'); buy.removeAttribute('role'); buy.textContent = 'Buy it in ' + c.dataset.label; }
+    else { buy.removeAttribute('href'); buy.setAttribute('aria-disabled', 'true'); buy.setAttribute('role', 'link'); buy.textContent = 'Coming soon'; }
   }
-  document.querySelectorAll('input[name="colour"]').forEach(function (r) { r.addEventListener('change', update); });
-  update();
+  document.querySelectorAll('.shop-colours input').forEach(function (r) { r.addEventListener('change', show); });
+  show();
+
+  var box = document.getElementById('shop-zoom');
+  if (!box || !box.showModal) return;
+  var img = box.querySelector('img');
+  document.querySelectorAll('.shop-page').forEach(function (b) {
+    b.addEventListener('click', function () { img.src = b.querySelector('img').src; img.alt = b.dataset.name; box.showModal(); });
+  });
+  box.addEventListener('click', function (e) { if (e.target !== img) box.close(); });
 })();
 </script>

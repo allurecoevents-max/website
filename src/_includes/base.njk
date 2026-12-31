@@ -16,6 +16,7 @@
   ["/packages.html", "Packages"],
   ["/design-your-event.html", "Design yours"],
   ["/portfolio.html", "Portfolio"] if collections.caseStudies.length,
+  ["/shop.html", "Shop"] if site.shopLive,
   ["/journal.html", "Journal"],
   ["/about.html", "About"]
 ] -%}
@@ -50,6 +51,9 @@
   <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/jost.woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/css/styles.css' | fresh }}">
+  {%- if site.shopLive %}
+  <style>@media (min-width:1081px) and (max-width:1260px) { .nav { gap:15px; } .nav a { letter-spacing:.07em; } .nav .btn { padding:.8rem 1rem; } }</style>
+  {%- endif %}
   {#- Structured data: helps Google understand the business, services, FAQs and articles -#}
   {%- set business = {
     "@type": "LocalBusiness",
@@ -162,6 +166,7 @@
             {%- if home.reviews.items.length %}
             <li><a href="/reviews.html">Reviews</a></li>
             {%- endif %}
+            {%- if site.shopLive %}<li><a href="/shop.html">Shop</a></li>{% endif %}
             <li><a href="/#faq">FAQ</a></li>
             <li><a href="/privacy.html">Privacy policy</a></li>
           </ul>
